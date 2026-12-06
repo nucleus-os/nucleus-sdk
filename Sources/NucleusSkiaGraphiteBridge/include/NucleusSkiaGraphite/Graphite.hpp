@@ -1,0 +1,757 @@
+// NucleusSkiaGraphite — a C++ façade over Skia Graphite. Apple targets use the
+// Metal backend; every other target uses the Vulkan backend.
+//
+// Replaces the `void *` surface of render-cxx/skia/skia_render_bridge.h
+// with concrete typed classes. `sk_sp`, `std::unique_ptr`, Skia templates, and
+// raw Skia/Vulkan headers stay private to Graphite.cpp; this header exposes only
+// Swift-friendly value types (each façade is a small handle holding a shared
+// pointer to its hidden Impl). Exceptions are disabled across the boundary;
+// failures surface as `Status` / `isValid()` rather than throws.
+//
+// The façade creates a Graphite context and records the full
+// recorder → offscreen surface → canvas → image snapshot → recording → submit path.
+// It supports a `Paint` value type (alpha, blend mode, Gaussian blur, saturation),
+// save/restore/saveLayer + clip rect/rrect, source-rect image draws, a
+// runtime-effect `Shader` (foreground vibrancy), and raster readback. The
+// A backend-texture `Image` wraps an imported DMA-BUF `VkImage` through the
+// texture registry.
+
+#pragma once
+
+#include <cstdint>
+#include <memory>
+#include <span>
+#include <string>
+#include <swift/bridging>
+
+#if defined(__has_feature) &&                                               \
+    (__has_feature(bounds_attributes) ||                                    \
+     __has_feature(bounds_safety_attributes))
+#define NUCLEUS_COUNTED_BY_OR_NULL(count)                                     \
+    __attribute__((__counted_by_or_null__(count)))
+#else
+#define NUCLEUS_COUNTED_BY_OR_NULL(count)
+#endif
+
+namespace nucleus::skia {
+
+struct GraphiteInternalAccess;
+
+#if defined(__APPLE__)
+/// The Metal device and command queue for Graphite context creation, as
+/// `CFTypeRef` values (`id<MTLDevice>`, `id<MTLCommandQueue>`). The context
+/// retains both for its lifetime; the descriptor itself borrows them.
+struct MetalContextDescriptor {
+    const void *device = nullptr;
+    const void *queue = nullptr;
+};
+#else
+/// Borrowed Vulkan handles for Graphite context creation. Every pointer is
+/// borrowed: the façade never destroys the instance, device, or queue. The
+/// extension name arrays must outlive the `makeGraphiteVulkanContext` call only.
+struct VulkanContextDescriptor {
+    void *instance = nullptr;        // VkInstance
+    void *physicalDevice = nullptr;  // VkPhysicalDevice
+    void *device = nullptr;          // VkDevice
+    void *queue = nullptr;           // VkQueue
+    uint32_t graphicsQueueIndex = 0;
+    uint32_t maxApiVersion = 0;
+    uint32_t instanceExtensionCount = 0;
+    const char *const * NUCLEUS_COUNTED_BY_OR_NULL(instanceExtensionCount)
+        instanceExtensions = nullptr;
+    uint32_t deviceExtensionCount = 0;
+    const char *const * NUCLEUS_COUNTED_BY_OR_NULL(deviceExtensionCount)
+        deviceExtensions = nullptr;
+};
+#endif
+
+#undef NUCLEUS_COUNTED_BY_OR_NULL
+
+/// Typed result of a fallible façade operation.
+enum class Status : int32_t {
+    ok = 0,
+    contextCreationFailed = 1,
+    surfaceCreationFailed = 2,
+    recordingFailed = 3,
+    submitFailed = 4,
+    invalidArgument = 5,
+};
+
+/// Exact result returned by Skia when one Recording is inserted.
+enum class RecordingInsertStatus : int32_t {
+    notAttempted = -1,
+    success = 0,
+    invalidRecording = 1,
+    promiseImageInstantiationFailed = 2,
+    addCommandsFailed = 3,
+    asyncShaderCompilesFailed = 4,
+    outOfOrderRecording = 5,
+};
+
+/// Complete result of one façade submission. `contextUsable` is false only for
+/// insertion failures whose Skia contract leaves command-buffer state
+/// unrecoverable or unknown.
+struct SubmissionResult {
+    Status status = Status::invalidArgument;
+    RecordingInsertStatus insertStatus = RecordingInsertStatus::notAttempted;
+    bool contextUsable = true;
+    std::string diagnostic;
+
+    bool isOk() const noexcept { return status == Status::ok; }
+};
+
+enum class SubmissionCallbackResult : int32_t {
+    success = 0,
+    failed = 1,
+};
+
+struct Color {
+    float r = 0;
+    float g = 0;
+    float b = 0;
+    float a = 1;
+};
+
+struct RectF {
+    float x = 0;
+    float y = 0;
+    float width = 0;
+    float height = 0;
+};
+
+/// Per-corner rounded-rect radii in destination pixels (mirrors the FramePlan
+/// `RRectMask` corner layout). All-zero radii degrade to a plain rect.
+struct RRectRadii {
+    float topLeft = 0;
+    float topRight = 0;
+    float bottomRight = 0;
+    float bottomLeft = 0;
+};
+
+/// A filled rounded rectangle with independently colored inset border edges.
+/// Border widths are measured inward from `rect`; negative widths clamp to zero.
+struct StyledRRect {
+    RectF rect;
+    RRectRadii radii;
+    Color background;
+    float borderTopWidth = 0;
+    float borderRightWidth = 0;
+    float borderBottomWidth = 0;
+    float borderLeftWidth = 0;
+    Color borderTopColor;
+    Color borderRightColor;
+    Color borderBottomColor;
+    Color borderLeftColor;
+};
+
+/// The Porter-Duff / separable blend subset the compositor uses. Mirrors the
+/// `FramePlan` quad blend modes; lowered to `SkBlendMode` at the draw call.
+enum class BlendMode : int32_t {
+    srcOver = 0,
+    src = 1,
+    multiply = 2,
+    screen = 3,
+    plus = 4,
+    overlay = 5,
+    dstIn = 6,
+    dstOut = 7,
+};
+
+class Shader;
+
+enum class PaintStyle : int32_t {
+    fill = 0,
+    stroke = 1,
+    strokeAndFill = 2,
+};
+
+enum class StrokeCap : int32_t {
+    butt = 0,
+    round = 1,
+    square = 2,
+};
+
+enum class StrokeJoin : int32_t {
+    miter = 0,
+    round = 1,
+    bevel = 2,
+};
+
+/// Value-type draw parameters for the composite. POD + an optional `Shader`
+/// reference passed alongside the draw (kept out of the struct so it stays
+/// trivially copyable across the interop boundary). `blurSigma > 0` attaches a
+/// Gaussian blur image filter; `saturation != 1` attaches a saturation color
+/// matrix — both used by the backdrop path.
+struct Paint {
+    Color color;          // default opaque black; the fill/tint color
+    float alpha = 1;      // multiplies the source alpha
+    BlendMode blend = BlendMode::srcOver;
+    bool antialias = true;
+    float blurSigma = 0;  // > 0 → Gaussian blur image filter
+    float saturation = 1; // != 1 → saturation color matrix
+    // Recolour an image by its alpha, preserving shape and dropping colour.
+    // Applies to image draws; a shape already paints in `color`.
+    bool tintsImage = false;
+    // Stroke parameters. `style` defaults to fill, which is why a command
+    // carrying only a `strokeWidth` used to paint solid.
+    PaintStyle style = PaintStyle::fill;
+    float strokeWidth = 0;
+    StrokeCap strokeCap = StrokeCap::butt;
+    StrokeJoin strokeJoin = StrokeJoin::miter;
+    float miter = 4;
+};
+
+/// Validate stable Nucleus wire values before forming façade enums. These are
+/// the only entry points paint-command rasterization uses for enum lowering;
+/// an unknown value leaves `paint` unchanged and returns false.
+bool setPaintBlend(Paint &paint, int32_t raw) noexcept;
+bool setPaintStyle(Paint &paint, int32_t raw) noexcept;
+bool setPaintStrokeCap(Paint &paint, int32_t raw) noexcept;
+bool setPaintStrokeJoin(Paint &paint, int32_t raw) noexcept;
+
+class Recorder;
+class Recording;
+class Surface;
+class Canvas;
+class RasterImage;
+class Image;
+class UploadTexture;
+
+/// An immutable CPU-decoded image. It cannot be passed to a canvas; callers
+/// must explicitly cross a recorder upload boundary to obtain an `Image`.
+class SWIFT_ESCAPABLE SWIFT_SELF_CONTAINED RasterImage {
+public:
+    struct Impl;
+    RasterImage() noexcept;
+    explicit RasterImage(std::shared_ptr<Impl> impl) noexcept;
+    bool isValid() const noexcept;
+    int32_t width() const noexcept;
+    int32_t height() const noexcept;
+    bool readPixelsRGBA(
+        std::span<uint8_t> destination [[clang::noescape]], int32_t rowBytes) const noexcept;
+
+private:
+    friend struct GraphiteInternalAccess;
+    std::shared_ptr<Impl> impl_;
+};
+
+enum class RasterDecodeStatus : uint8_t {
+    success,
+    unreadableInput,
+    unsupportedFormat,
+    invalidDimensions,
+    limitExceeded,
+    decodeFailure,
+};
+
+struct RasterDecodeResult {
+    RasterImage image;
+    RasterDecodeStatus status = RasterDecodeStatus::decodeFailure;
+
+    bool isSuccess() const noexcept {
+        return status == RasterDecodeStatus::success && image.isValid();
+    }
+};
+
+struct EncodedImageMetadata {
+    int32_t width = 0;
+    int32_t height = 0;
+    bool isVector = false;
+    RasterDecodeStatus status = RasterDecodeStatus::decodeFailure;
+
+    bool isSuccess() const noexcept {
+        return status == RasterDecodeStatus::success;
+    }
+};
+
+/// A canvas-sampleable image. Graphite render paths only receive this type;
+/// decoded CPU pixels use `RasterImage` until a recorder uploads them. This
+/// remains lifetime-unsafe in Swift because it may wrap a Vulkan image whose
+/// device and memory are owned outside this façade.
+class Image {
+public:
+    struct Impl;
+    explicit Image(std::shared_ptr<Impl> impl) noexcept;
+    bool isValid() const noexcept;
+    int32_t width() const noexcept;
+    int32_t height() const noexcept;
+
+private:
+    friend struct GraphiteInternalAccess;
+    std::shared_ptr<Impl> impl_;
+};
+
+/// A Graphite-owned, sampleable RGBA8 backend texture whose pixels can be
+/// replaced through a dedicated recorder. Copyable facade values share the
+/// texture; its backend allocation is deleted when the last value/image drops.
+class UploadTexture {
+public:
+    struct Impl;
+    explicit UploadTexture(std::shared_ptr<Impl> impl) noexcept;
+    bool isValid() const noexcept;
+    int32_t width() const noexcept;
+    int32_t height() const noexcept;
+    bool updateRGBA(std::span<const uint8_t> pixels [[clang::noescape]]) const noexcept;
+    Image image() const noexcept;
+
+private:
+    std::shared_ptr<Impl> impl_;
+};
+
+/// An SkSL runtime-effect shader (the foreground-vibrancy material). Holds an
+/// `sk_sp<SkShader>` privately; value-semantic and copyable for Swift. A shader
+/// may retain a child `Image`, so it inherits that image's external Vulkan
+/// lifetime contract and intentionally remains unsafe in Swift.
+class Shader {
+public:
+    struct Impl;
+    explicit Shader(std::shared_ptr<Impl> impl) noexcept;
+    bool isValid() const noexcept;
+
+private:
+    friend struct GraphiteInternalAccess;
+    std::shared_ptr<Impl> impl_;
+};
+
+/// How a gradient extends past its defined span.
+enum class TileMode : int32_t {
+    clamp = 0,
+    repeatTile = 1,
+    mirror = 2,
+    decal = 3,
+};
+
+/// Build a gradient shader. `colors` and `stops` are parallel arrays; an empty
+/// `stops` span distributes the colors evenly. Returned invalid when the color
+/// span has fewer than two entries or a nonempty stop span has another size.
+Shader makeLinearGradient(
+    float x0, float y0, float x1, float y1,
+    std::span<const Color> colors [[clang::noescape]],
+    std::span<const float> stops [[clang::noescape]], TileMode tile) noexcept;
+Shader makeRadialGradient(
+    float centerX, float centerY, float radius,
+    std::span<const Color> colors [[clang::noescape]],
+    std::span<const float> stops [[clang::noescape]], TileMode tile) noexcept;
+Shader makeSweepGradient(
+    float centerX, float centerY, float startAngle, float endAngle,
+    std::span<const Color> colors [[clang::noescape]],
+    std::span<const float> stops [[clang::noescape]], TileMode tile) noexcept;
+
+/// A path verb. Each verb consumes a fixed number of points from the parallel
+/// point array: `move`/`line` one, `quad` two, `cubic` three, `close` none.
+/// `arcTo` consumes three — the oval's origin, the oval's size, and
+/// `(startAngle, sweepAngle)` in degrees. There is deliberately no `drawArc`
+/// facade call: an arc is a path verb, so a spinner or a countdown ring is a
+/// stroked path rather than a bespoke primitive.
+enum class PathVerb : uint8_t {
+    move = 0,
+    line = 1,
+    quad = 2,
+    cubic = 3,
+    arcTo = 4,
+    close = 5,
+};
+
+/// An immutable geometry path. Holds an `SkPath` privately; value-semantic and
+/// copyable for Swift, following the `Shader` pattern.
+class SWIFT_ESCAPABLE SWIFT_SELF_CONTAINED Path {
+public:
+    struct Impl;
+    explicit Path(std::shared_ptr<Impl> impl) noexcept;
+    bool isValid() const noexcept;
+
+private:
+    friend struct GraphiteInternalAccess;
+    std::shared_ptr<Impl> impl_;
+};
+
+/// Build a path from a verb span plus a flat point span (two floats per point).
+/// `evenOdd` selects the even-odd fill type
+/// instead of winding. Returned invalid if the verbs consume more points than
+/// were supplied — a malformed encoding fails loudly rather than drawing
+/// partial geometry.
+Path makePath(
+    std::span<const uint8_t> verbs [[clang::noescape]],
+    std::span<const float> points [[clang::noescape]], bool evenOdd) noexcept;
+
+/// A compiled SkSL program. Compilation is the expensive half of building a
+/// runtime-effect shader and does not depend on uniform values, so it is split
+/// out and cached behind a handle: uniforms change every frame, the program
+/// does not. Holds an `sk_sp<SkRuntimeEffect>` privately.
+class SWIFT_ESCAPABLE SWIFT_SELF_CONTAINED RuntimeEffect {
+public:
+    struct Impl;
+    explicit RuntimeEffect(std::shared_ptr<Impl> impl) noexcept;
+    bool isValid() const noexcept;
+
+    /// Bind uniform floats in declaration order and produce a
+    /// drawable shader. Invalid if the uniform byte size does not match.
+    Shader makeShader(
+        std::span<const float> uniforms [[clang::noescape]]) const noexcept;
+
+    /// As `makeShader`, additionally binding `child` as the program's single
+    /// child shader (declared `uniform shader …;`).
+    Shader makeShaderWithImage(
+        std::span<const float> uniforms [[clang::noescape]],
+        const Image &child) const noexcept;
+
+private:
+    friend struct GraphiteInternalAccess;
+    std::shared_ptr<Impl> impl_;
+};
+
+/// Compile an SkSL shader source. Returns an invalid effect if it fails to
+/// compile. Compilation is GPU-independent, so this is verifiable headless.
+RuntimeEffect makeRuntimeEffect(
+    std::span<const uint8_t> sksl [[clang::noescape]]) noexcept;
+
+/// Compile an SkSL shader source and bind float uniforms in
+/// declaration order. Returns an invalid shader if the source fails to compile or
+/// the uniform byte size does not match. Compilation is GPU-independent, so this
+/// is verifiable headless.
+Shader makeRuntimeShader(
+    std::span<const uint8_t> sksl [[clang::noescape]],
+    std::span<const float> uniforms [[clang::noescape]]) noexcept;
+
+/// Like `makeRuntimeShader`, but binds `child` as the effect's single child
+/// shader (declared `uniform shader …;`) — the foreground-vibrancy material
+/// samples the backdrop content this way. Invalid if the source declares other
+/// than exactly one child, fails to compile, or the uniform size mismatches.
+Shader makeRuntimeShaderWithImage(
+    std::span<const uint8_t> sksl [[clang::noescape]],
+    std::span<const float> uniforms [[clang::noescape]], const Image &child) noexcept;
+
+using TextLayoutBorrowBody =
+    void (*)(uintptr_t paragraph, void *bodyContext);
+using TextLayoutBorrow =
+    bool (*)(
+        uint64_t handle,
+        void *bodyContext,
+        TextLayoutBorrowBody body);
+
+enum class TextLayoutBorrowInstallStatus : uint8_t {
+    installed,
+    alreadyInstalled,
+    conflictingProvider,
+    missingProvider,
+};
+
+/// Install the synchronous owning borrow used by `Canvas::drawTextLayout`.
+/// Reinstalling the same provider is idempotent; a different provider is
+/// rejected. The provider must invoke `body` synchronously while it owns the
+/// paragraph and must not retain `bodyContext`.
+TextLayoutBorrowInstallStatus installTextLayoutBorrow(
+    TextLayoutBorrow borrow) noexcept;
+bool hasTextLayoutBorrow() noexcept;
+
+/// A surface-backed canvas. Drawing commands are recorded into the surface's
+/// recorder until the next recording snap. The shared surface keeps the Skia
+/// objects alive, but not the externally owned Vulkan device, so this type
+/// intentionally remains unsafe in Swift.
+class Canvas {
+public:
+    struct Impl;
+    explicit Canvas(std::shared_ptr<Impl> impl) noexcept;
+    bool isValid() const noexcept;
+    void clear(Color color) const noexcept;
+
+    // --- Save / clip stack ---
+    void save() const noexcept;
+    void restore() const noexcept;
+    /// Begin a transparency layer bounded by `bounds` (whole canvas if
+    /// `bounds.width <= 0`), composited at `alpha` on `restore`.
+    void saveLayerAlpha(RectF bounds, float alpha) const noexcept;
+    void clipRect(RectF rect, bool antialias) const noexcept;
+    void clipRRect(RectF rect, RRectRadii radii, bool antialias) const noexcept;
+    void clipPath(const Path &path, bool antialias) const noexcept;
+    /// Intersect with `path` after mapping it through `matrix`, without
+    /// changing the canvas CTM. This preserves the resulting clip after a
+    /// command-local transform has gone out of scope.
+    void clipPathTransformed(
+        const Path &path, std::span<const float> matrix [[clang::noescape]],
+        bool antialias) const noexcept;
+
+    // --- Transform ---
+    /// Concatenate a row-major 3x3 matrix. `translate`/`scale`/`rotate` are all
+    /// expressible through this, so the facade carries only the general form.
+    void concat(std::span<const float> matrix [[clang::noescape]]) const noexcept;
+
+    // --- Draws (Paint-carrying) ---
+    void drawRect(RectF rect, Paint paint) const noexcept;
+    void drawRRect(RectF rect, RRectRadii radii, Paint paint) const noexcept;
+    /// Draw the layer visual-style primitive. The border is the area between the
+    /// outer and inset inner rounded rectangles, partitioned into four edge
+    /// regions so unequal widths and colors remain exact at the corners.
+    void drawStyledRRect(StyledRRect style, float alpha) const noexcept;
+    /// Draw `src` region of `image` into `dst`. A zero-size `src` draws the whole
+    /// image. Honors the paint's alpha, blend mode, blur, and saturation.
+    void drawImageRect(
+        const Image &image, RectF src, RectF dst, Paint paint) const noexcept;
+    /// Fill `rect` with a runtime-effect shader (vibrancy), modulated by the paint.
+    void drawShaderRect(RectF rect, const Shader &shader, Paint paint) const noexcept;
+    /// Fill or stroke `path` per the paint's style.
+    void drawPath(const Path &path, Paint paint) const noexcept;
+    /// Draw `path` with `shader` bound. Unifies gradients and SkSL effects —
+    /// both are "a Shader bound to a draw".
+    void drawPathWithShader(
+        const Path &path, const Shader &shader, Paint paint) const noexcept;
+    /// Paint the text-layout paragraph named by `handle` into `dst`. Painting
+    /// occurs synchronously inside the owning borrow installed with
+    /// `installTextLayoutBorrow`; the paragraph pointer never escapes the body.
+    /// A zero or unknown handle is ignored. Renderer composition must install a
+    /// provider before this method is reachable.
+    void drawTextLayout(uint64_t handle, RectF dst, float alpha) const noexcept;
+
+    void drawRect(RectF rect, Color color) const noexcept;
+    void drawImage(const Image &image, RectF dst, float alpha) const noexcept;
+    void drawRoundRect(RectF rect, float radius, Color color) const noexcept;
+
+private:
+    std::shared_ptr<Impl> impl_;
+};
+
+/// Make a raster RGBA8888 image from CPU pixels (tightly packed, premultiplied).
+/// Returned invalid on a size/argument error.
+RasterImage makeRasterImageRGBA(
+    int32_t width, int32_t height,
+    std::span<const uint8_t> pixels [[clang::noescape]]) noexcept;
+
+/// Read intrinsic encoded-image metadata without allocating decoded pixels.
+EncodedImageMetadata probeEncodedImageFileDescriptor(int32_t fileDescriptor) noexcept;
+EncodedImageMetadata probeEncodedImageMemory(
+    std::span<const uint8_t> bytes [[clang::noescape]]) noexcept;
+
+/// Eagerly decode an encoded image file into CPU pixels inside the positive
+/// target box. Aspect ratio is preserved and images are never enlarged.
+/// Invalid input, unsupported formats, invalid bounds, resource-limit
+/// violations, and decode failures are distinguished explicitly.
+RasterDecodeResult decodeEncodedImageFileDescriptor(
+    int32_t fileDescriptor, int32_t maxWidth, int32_t maxHeight) noexcept;
+
+/// Eagerly decode encoded image bytes already in memory under the same bounds,
+/// limits, and typed-result contract as the file entry point.
+RasterDecodeResult decodeEncodedImageMemory(
+    std::span<const uint8_t> bytes [[clang::noescape]],
+    int32_t maxWidth, int32_t maxHeight) noexcept;
+
+#if defined(__APPLE__)
+/// A borrowed `id<MTLTexture>` to wrap as a Graphite image or render target. The
+/// façade never retains it: the owner keeps the texture alive for as long as a
+/// wrapping `Image` or `Surface` is in use.
+/// One wait on a borrowed `id<MTLSharedEvent>`: the submission's GPU work
+/// starts only once the event reaches `value`.
+struct MetalEventWait {
+    const void *event = nullptr;  // id<MTLSharedEvent> (borrowed)
+    uint64_t value = 0;
+};
+
+struct MetalTextureDescriptor {
+    const void *texture = nullptr;  // id<MTLTexture> (borrowed)
+    int32_t width = 0;
+    int32_t height = 0;
+    uint64_t pixelFormat = 0;       // MTLPixelFormat
+    bool hasAlpha = true;           // premultiplied RGBA vs opaque
+};
+#else
+/// A borrowed Vulkan image to wrap as a Graphite-sampleable `Image` (an imported
+/// client DMA-BUF or a compositor render texture). The façade never owns the
+/// image or its memory — the Swift `VkOwned` owner outlives the wrap. Mirrors
+/// the fields `BackendTextures::MakeVulkan` + `VulkanTextureInfo` require.
+struct VulkanImageDescriptor {
+    void *image = nullptr;          // VkImage (borrowed)
+    void *memory = nullptr;         // VkDeviceMemory (borrow semantics; may be null for RTs)
+    uint64_t allocSize = 0;         // bound memory size (0 → indeterminate / borrowed)
+    uint32_t format = 0;            // VkFormat
+    int32_t width = 0;
+    int32_t height = 0;
+    uint32_t imageTiling = 0;       // VkImageTiling
+    uint32_t imageLayout = 0;       // current VkImageLayout
+    uint32_t imageUsageFlags = 0;   // VkImageUsageFlags
+    uint32_t sampleCount = 1;       // VkSampleCountFlagBits (1 for scanout/imports)
+    uint32_t queueFamilyIndex = 0;  // VK_QUEUE_FAMILY_FOREIGN_EXT / _IGNORED for imports
+    bool hasAlpha = true;           // premultiplied RGBA vs opaque
+};
+#endif
+
+class Surface {
+public:
+    struct Impl;
+    explicit Surface(std::shared_ptr<Impl> impl) noexcept;
+    bool isValid() const noexcept;
+    int32_t width() const noexcept;
+    int32_t height() const noexcept;
+    Canvas getCanvas() const noexcept;
+    Image snapshotImage() const noexcept;
+    /// Read the surface's pixels as tightly-packed (or `rowBytes`-strided)
+    /// RGBA8888 premultiplied. Valid for CPU raster surfaces; a GPU-backed
+    /// surface uses `GraphiteContext::beginSurfaceReadbackRGBA` instead.
+    bool readPixelsRGBA(
+        std::span<uint8_t> destination [[clang::noescape]], int32_t rowBytes) const noexcept;
+
+private:
+    friend struct GraphiteInternalAccess;
+    std::shared_ptr<Impl> impl_;
+};
+
+/// Make a CPU raster render target. Needs no Graphite context or GPU, so the
+/// drawing façade — paths, strokes, gradients, blend modes — is verifiable
+/// headless, the same property `makeRuntimeShader` already has.
+Surface makeRasterSurface(int32_t width, int32_t height) noexcept;
+
+/// An immutable recorded sequence of GPU work, produced by `Recorder::snap`.
+class Recording {
+public:
+    struct Impl;
+    explicit Recording(std::shared_ptr<Impl> impl) noexcept;
+    bool isValid() const noexcept;
+
+private:
+    friend struct GraphiteInternalAccess;
+    std::shared_ptr<Impl> impl_;
+};
+
+/// One asynchronous GPU surface readback. The Graphite context owns the GPU
+/// work; this value keeps the callback result alive until Swift consumes it.
+class SurfaceReadback {
+public:
+    struct Impl;
+    explicit SurfaceReadback(std::shared_ptr<Impl> impl) noexcept;
+    bool isValid() const noexcept;
+    bool isComplete() const noexcept;
+    Status copyPixels(
+        std::span<uint8_t> destination [[clang::noescape]], int32_t rowBytes) const noexcept;
+
+private:
+    std::shared_ptr<Impl> impl_;
+};
+
+/// Records drawing into surfaces and snaps the result into a Recording.
+class Recorder {
+public:
+    struct Impl;
+    explicit Recorder(std::shared_ptr<Impl> impl) noexcept;
+    bool isValid() const noexcept;
+    Surface makeOffscreenSurface(int32_t width, int32_t height) const noexcept;
+    /// Copy a CPU/lazy image into a Graphite-backed texture owned by this
+    /// recorder. The upload is ordered before later draws in the same recording.
+    /// Returned invalid when `image` is invalid or the texture cannot be made.
+    Image makeTextureImage(const RasterImage &image) const noexcept;
+    /// Allocate a non-renderable sampled RGBA8 texture. `updateRGBA` records its
+    /// transfer into this recorder; callers must snap and submit before sampling.
+    UploadTexture makeUploadTextureRGBA(int32_t width, int32_t height) const noexcept;
+#if defined(__APPLE__)
+    /// Wrap a borrowed Metal texture as a sampleable `Image`. Invalid on an
+    /// unusable descriptor.
+    Image wrapBackendImage(const MetalTextureDescriptor &descriptor) const noexcept;
+    /// Wrap a borrowed Metal texture as a render-target `Surface`. Invalid if
+    /// the texture is not render-target usable or its format is unsupported.
+    Surface wrapBackendSurface(const MetalTextureDescriptor &descriptor) const noexcept;
+#else
+    /// Wrap a borrowed Vulkan image as a sampleable `Image` (DMA-BUF import /
+    /// compositor render texture). Invalid on an unusable descriptor.
+    Image wrapBackendImage(const VulkanImageDescriptor &descriptor) const noexcept;
+    /// Wrap a borrowed Vulkan image as a render-target `Surface` — the GBM scanout
+    /// BO the compositor composites into and KMS flips. The façade never owns the
+    /// image or its memory; the Swift owner outlives the surface. Invalid if the
+    /// descriptor lacks `VK_IMAGE_USAGE_COLOR_ATTACHMENT_BIT`.
+    Surface wrapBackendSurface(const VulkanImageDescriptor &descriptor) const noexcept;
+#endif
+    Recording snapRecording() const noexcept;
+
+private:
+    std::shared_ptr<Impl> impl_;
+};
+
+/// The Graphite context bound to a borrowed Swift-owned Vulkan device. Owns the
+/// Skia Vulkan interface/allocator/context; never destroys the Vulkan handles.
+class GraphiteContext {
+public:
+    struct Impl;
+    explicit GraphiteContext(std::shared_ptr<Impl> impl) noexcept;
+    bool isValid() const noexcept;
+    /// Release Skia's Graphite context, Vulkan allocator, and interface while the
+    /// borrowed Vulkan device is still alive. Idempotent.
+    void reset() noexcept;
+    Recorder makeRecorder() const noexcept;
+#if !defined(__APPLE__)
+    /// Insert exactly one recording, signal the borrowed Vulkan binary
+    /// semaphore, and submit without waiting on the CPU. The Linux DRM backend
+    /// exports that semaphore as a sync_file for KMS IN_FENCE_FD.
+    SubmissionResult submitWithSemaphores(
+        const Recording &recording,
+        std::span<const uintptr_t> waitSemaphores [[clang::noescape]],
+        uintptr_t signalSemaphore,
+        uint64_t submissionSerial, bool requestGpuTiming) const noexcept;
+    /// Submit a recording that renders into a Vulkan swapchain image for
+    /// presentation (the Android WSI path): the GPU work waits on `waitSemaphore`
+    /// (the swapchain acquire) before executing and signals `signalSemaphore` (the
+    /// present wait) when done, and `targetSurface`'s image is transitioned to
+    /// `VK_IMAGE_LAYOUT_PRESENT_SRC_KHR` on `presentQueueFamily`. Does NOT sync to
+    /// the CPU — `vkQueuePresentKHR` orders against `signalSemaphore`. The semaphore
+    /// args are opaque `VkSemaphore` handle bit patterns (zero skips the signal).
+    /// Returns ok on success.
+    SubmissionResult submitForPresent(
+        const Surface &targetSurface, const Recording &recording,
+        std::span<const uintptr_t> waitSemaphores [[clang::noescape]],
+        uintptr_t signalSemaphore, uint32_t presentQueueFamily,
+        uint64_t submissionSerial, bool requestGpuTiming) const noexcept;
+#endif
+#if defined(__APPLE__)
+    /// Insert exactly one recording whose GPU work first waits on every event in
+    /// `waits`, and submit without waiting on the CPU. The events are borrowed
+    /// for the call; Graphite retains what its command buffer still needs.
+    SubmissionResult submitWaitingOnEvents(
+        const Recording &recording,
+        std::span<const MetalEventWait> waits [[clang::noescape]],
+        uint64_t submissionSerial) const noexcept;
+#endif
+    /// Submit ordinary Graphite work without a CPU wait. Completion advances the
+    /// same monotonically increasing serial observed by
+    /// `pollCompletedSubmissionSerial`.
+    SubmissionResult submitAsync(
+        const Recording &recording, uint64_t submissionSerial) const noexcept;
+    /// Test-only insertion control using Skia's real simulated-status path.
+    SubmissionResult submitAsyncSimulatingInsertStatus(
+        const Recording &recording, uint64_t submissionSerial,
+        RecordingInsertStatus simulatedStatus) const noexcept;
+    /// Start a nonblocking readback. The context owner calls
+    /// `pollCompletedSubmissionSerial` until the returned readback completes.
+    SurfaceReadback beginSurfaceReadbackRGBA(const Surface &surface) const noexcept;
+    SurfaceReadback beginSurfaceReadbackBGRA(const Surface &surface) const noexcept;
+    /// Read one checked surface sub-rectangle without allocating or transferring
+    /// the rest of the render target.
+    SurfaceReadback beginSurfaceReadbackBGRARegion(
+        const Surface &surface, int32_t x, int32_t y,
+        int32_t width, int32_t height) const noexcept;
+    /// Poll internal submission fences without waiting and return the greatest
+    /// serial whose GPU-finished callback has completed.
+    uint64_t pollCompletedSubmissionSerial() const noexcept;
+    /// Poll completion and consume the Vulkan timestamp-query duration for exactly
+    /// `submissionSerial`. Returns zero when that submission has not completed or
+    /// elapsed-time queries are unavailable. Consumption is exact-keyed because
+    /// different outputs may deliver pageflips out of submission-serial order.
+    uint64_t takeCompletedSubmissionGpuElapsedNs(uint64_t submissionSerial) const noexcept;
+    size_t completedSubmissionTimingCount() const noexcept;
+    uint64_t droppedSubmissionTimingCount() const noexcept;
+    uint64_t submissionCallbackCount() const noexcept;
+    uint64_t successfulSubmissionCallbackCount() const noexcept;
+    uint64_t failedSubmissionCallbackCount() const noexcept;
+private:
+    std::shared_ptr<Impl> impl_;
+};
+
+#if defined(__APPLE__)
+/// Create a Graphite context over the Metal device and queue. The returned
+/// context is invalid (`isValid() == false`) if creation failed; no exception
+/// is thrown.
+GraphiteContext makeGraphiteMetalContext(
+    const MetalContextDescriptor &descriptor) noexcept;
+#else
+/// Create a Graphite context over the borrowed Vulkan handles. The returned
+/// context is invalid (`isValid() == false`) if creation failed; no exception
+/// is thrown.
+GraphiteContext makeGraphiteVulkanContext(
+    const VulkanContextDescriptor &descriptor) noexcept;
+#endif
+
+}  // namespace nucleus::skia
