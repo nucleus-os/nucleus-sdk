@@ -35,7 +35,7 @@ let package = Package(
         .target(name: "NucleusUI", dependencies: ["NucleusTypes", "NucleusLayers", "NucleusSecureMemoryC", "NucleusFoundation", "Tracy"], cSettings: [.treatAllWarnings(as: .error)], cxxSettings: [.treatAllWarnings(as: .error)], swiftSettings: [.interoperabilityMode(.Cxx), .strictMemorySafety(), .treatAllWarnings(as: .error), .treatWarning("StrictLanguageFeatures", as: .error)]),
         .target(name: "Tracy", dependencies: ["TracyBridge"], cSettings: [.treatAllWarnings(as: .error)], cxxSettings: [.treatAllWarnings(as: .error)], swiftSettings: [.interoperabilityMode(.Cxx), .strictMemorySafety(), .treatAllWarnings(as: .error), .treatWarning("StrictLanguageFeatures", as: .error)]),
         .target(name: "TracyBridge", dependencies: [], exclude: ["tracy-public"], cSettings: [.treatAllWarnings(as: .error)], cxxSettings: [.headerSearchPath("tracy-public"), .treatAllWarnings(as: .error)], swiftSettings: [.interoperabilityMode(.Cxx), .strictMemorySafety(), .treatAllWarnings(as: .error), .treatWarning("StrictLanguageFeatures", as: .error)], linkerSettings: [.linkedLibrary("dl")]),
-        .binaryTarget(name: "NucleusSkia", url: "https://github.com/nucleus-os/nucleus-sdk/releases/download/nucleus-skia-0dc9c13f59ebad21/NucleusSkia.xcframework.zip", checksum: "0dc9c13f59ebad21adc8b3172e526f03eb70845ecfd47e0c353349b4a8919441")
+        .binaryTarget(name: "NucleusSkia", url: "https://github.com/nucleus-os/nucleus-sdk/releases/download/nucleus-skia-8a06dd2fb2fc82eb/NucleusSkia.xcframework.zip", checksum: "8a06dd2fb2fc82eb77afb61c51069934f08304214e2c2254c4029764c7cdf02f")
     ],
     swiftLanguageModes: [.v6],
     cxxLanguageStandard: .cxx20)
