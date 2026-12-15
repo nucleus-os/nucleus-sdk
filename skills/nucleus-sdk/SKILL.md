@@ -1,30 +1,46 @@
 ---
 name: nucleus-sdk
-description: Build apps and games on the Nucleus SDK (the nucleus-sdk Swift package): NucleusUI windows and views, the NucleusEngine GPU layer, and engine frames shown in a Nucleus window. Use when a package depends on nucleus-sdk, imports Nucleus, NucleusEngine, or NucleusFoundation, or hits build errors from them.
+description: Build apps and games on the Nucleus SDK (the nucleus-sdk Swift package): NucleusUI windows and views, NucleusGPU, and GPU frames shown in a Nucleus window. Use when a package depends on nucleus-sdk, imports Nucleus, NucleusGPU, or NucleusFoundation, or hits build errors from them.
 ---
 
 # Nucleus SDK
 
-The `nucleus-sdk` package publishes three products:
+The `nucleus-sdk` package exposes three cross-platform products and two
+Linux products. On Linux, use `NucleusDesktop` to own a desktop host and
+`NucleusSessionProtocol` to participate in a supervised session. An ordinary
+application imports `Nucleus`. Import `NucleusDesktop` to name the host’s
+`NucleusDesktopWindow`, `NucleusDesktopPopup` and `NucleusDesktopSubsurface`
+handles in callbacks and stored properties.
 
 - `Nucleus`: NucleusUI (views, controls, text, layout, events) and the app model (`App`, scenes,
-  windows), with each platform's host chosen at runtime.
-- `NucleusEngine`: the real-time 3D engine's layers: `EngineMath`, `EngineGPU` (a device-generic
-  GPU API), `EngineGPUMetal` (its Metal 4 backend), `EngineShaders` (a prebuilt shader library),
-  and `EngineProfile`.
-- `NucleusFoundation`: shared low-level utilities.
+  windows), with each platform's host chosen at runtime. Use `Font`, `TextRun`,
+  `TextLayout` and `TextLayoutLine` through `import Nucleus`. Supply the owning
+  context's `TextSystem` when laying out text.
+- `NucleusGPU` re-exports `GPUMath`, `GPUCore`, `GPUProfile` and, on macOS,
+  the Metal 4 implementation `GPUMetal`.
+- `NucleusFoundation` provides shared low-level utilities. Both `import Nucleus`
+  and `import NucleusFoundation` expose `Point`, `Size`, `Rect` and `Transform`
+  for use in public signatures. For low-level paint encoding through
+  `import Nucleus`, unwrap `PaintPayload.byteCount(for:)` and
+  `PaintPayload.append`. A failed append leaves the blob unchanged.
+  Record the command only after receiving its offset and length.
+  Use `NucleusLogging.install(maximumRecordBytes:receive:)` to receive
+  bounded log lines. Keep the registration and call `cancel()` to remove
+  it. Receivers can overlap and in-flight calls can finish after cancellation.
 
 The API reference is at <https://nucleus-os.github.io/nucleus-sdk/>, one site per published
-version. Complete apps are in <https://github.com/nucleus-os/samples>: `ui-basics` for NucleusUI
-and `cutaway` for an engine renderer inside a Nucleus window. When the reference is thin, read
-the package's sources under `.build/checkouts/nucleus-sdk/Sources/`: the SDK ships as source,
-except Skia, which arrives as a binary target.
+version. See <https://github.com/nucleus-os/samples> for controls in UI Basics,
+animation in Pelagia, gestures in Orbit Studio, persistence in Field Notes
+and a GPU renderer in Cutaway. Linux builds the Swift sources and uses
+a Skia artifact bundle. macOS uses prebuilt dynamic XCFrameworks. Read
+the public `.swiftinterface` files for the resolved macOS version.
 
 ## Depending on the SDK
 
-Every target that imports a Nucleus product needs C++ interoperability, and the package needs
-C++20. Without them the build fails in clang dependency scanning with errors such as
-`'cstdint' file not found` or `module 'NucleusTextBackendNative' requires feature 'cplusplus'`.
+Use C++ interoperability and C++20 for portable UI and GPU targets.
+Foundation-only clients can use plain Swift. Missing C++ settings can cause
+clang dependency scanning errors such as
+`'cstdint' file not found` or `module 'TextBackendNative' requires feature 'cplusplus'`.
 
 ```swift
 // swift-tools-version: 6.4
@@ -34,23 +50,29 @@ let package = Package(
     name: "MyApp",
     platforms: [.macOS("27")],
     dependencies: [
-        .package(url: "https://github.com/nucleus-os/nucleus-sdk", from: "0.1.0")
+        .package(url: "https://github.com/nucleus-os/nucleus-sdk", from: "0.8.0")
     ],
     targets: [
         .executableTarget(
             name: "MyApp",
             dependencies: [
                 .product(name: "Nucleus", package: "nucleus-sdk"),
-                .product(name: "NucleusEngine", package: "nucleus-sdk"),  // for 3D work
+                .product(name: "NucleusGPU", package: "nucleus-sdk"),  // for 3D work
             ],
-            swiftSettings: [.swiftLanguageMode(.v6), .interoperabilityMode(.Cxx)])
+            swiftSettings: [.swiftLanguageMode(.v6), .interoperabilityMode(.Cxx)],
+            linkerSettings: [
+                .unsafeFlags(["-Xlinker", "-rpath", "-Xlinker", "@executable_path"], .when(platforms: [.macOS]))
+            ])
     ],
     cxxLanguageStandard: .cxx20
 )
 ```
 
-- One package serves macOS 27 on Apple silicon (Xcode's Swift 6.4) and Linux on arm64 and x86_64
-  with glibc 2.43 or newer, such as Ubuntu 26.04 LTS (the official swift.org Swift 6.4 toolchain). Linux builds need the
+- The runpath belongs on the command-line executable. SwiftPM places
+  frameworks beside it. For an app bundle, embed and sign the matching
+  frameworks under `Contents/Frameworks` and use `@executable_path/../Frameworks`.
+- One package serves macOS 27 on Apple silicon (Xcode's Swift 6.4) and Linux on x86_64 with glibc
+  2.43 or newer, such as Ubuntu 26.04 LTS (the official swift.org Swift 6.4 toolchain). Linux builds need the
   development packages for the libraries the SDK links: `libwayland-dev libvulkan-dev
   libxkbcommon-dev libfontconfig-dev libfreetype-dev libsystemd-dev zlib1g-dev`, without which the
   link fails on a missing `-lwayland-client`, `-lvulkan`, or similar. Keep app code to Nucleus's API
@@ -59,7 +81,8 @@ let package = Package(
   and fractional-scale support; the window renders with Vulkan at the compositor's preferred
   scale. Input, text input, the clipboard, and external images on Linux are still to come.
 - Depend with `from:`, not `exact:`. Versions are `0.N.0` tags, one per protected-main revision
-  that changed the SDK.
+  that changed the SDK. Ship the matching runtime from the resolved SDK.
+  Use Swift availability for OS APIs. It cannot check a Nucleus version.
 - Developing against a local Nucleus checkout: its local SDK exports are versioned `0.9999.<n>`,
   above every published version, and a SwiftPM mirror points the package URL at the export.
   `swift package update` picks up a new export.
@@ -98,20 +121,35 @@ final class RootView: View {
 - Views are main-actor classes. Override `layout()` to place subviews by `frame`; colours come
   from `effectivePalette`, which follows the system appearance.
 - `requestFrames { time in … }` calls back once per display frame; time animation from
-  `time.predictedPresentationNanoseconds`, not wall-clock time.
+  `time.targetPresentationNanoseconds`, the presentation the frame aims at, not wall-clock time.
 - Override `handleEvent(_:)` and return `.handled`, or defer to `super.handleEvent(_:)`. Events
-  cover pointer, scroll, magnify, rotate, and keys. A view that takes keys overrides
+  cover pointer, touch, scroll, magnify, rotate, and keys. A pen arrives as pointer events whose
+  `pointerTool` is `.stylus` or `.eraser`, with its `pressure`. A view that takes keys overrides
   `acceptsFirstResponder` to return `true`.
+- A scroll in the `.mayBegin` phase means fingers came to rest on the trackpad without moving:
+  a view animating its own scroll, as `ScrollView` does when flung, stops.
+- Pointer motion and scrolling arrive once per frame: a drag event's `coalescedEvents` holds
+  the samples merged into it, oldest first, for a view that follows the whole stroke.
+- A `Color` names the space its components are in: `Color(r:g:b:a:)` is sRGB, and
+  `Color(r:g:b:a:in: .displayP3)` reaches colors outside sRGB. Bounded spaces clamp to `0...1`;
+  `.extendedSRGB` keeps components outside it. Read components back in any space with
+  `components(in:)`. Images keep their embedded color profile, so a Display P3 photo is not
+  clipped to sRGB. An HDR photo with a gain map (Ultra HDR, ISO 21496-1) shows brighter than
+  standard white as far as the display's current headroom allows, and its SDR version on a
+  standard display.
+- A scene's backing store follows its content: 8-bit sRGB until something draws a color beyond
+  sRGB, then half-float extended sRGB. `WindowScene.displayHeadroom` says how far above
+  standard white (`1`) the display shows colors now (`current`) and at most (`potential`);
+  `onDisplayHeadroomChange` reports changes. A standard display has `1` for both.
 
-## Engine frames in a window
+## GPU frames in a window
 
 `ExternalImageView` composites a Metal texture rendered outside NucleusUI. The producer:
 
 1. Waits for `viewport.metalDevice` and `viewport.pixelSize`; both are nil until the view is in
    a window with a size and backing scale.
-2. Creates the engine on that same device so the UI renderer can sample its textures:
-   `try MetalDevice(device: metalDevice)` with the bundled shader library, or
-   `shaders: .library(url)` for the app's own metallib.
+2. Creates a queue on that device with the application's shader library
+   using `try MetalDevice(device: metalDevice, shaders: .library(url))`.
 3. Renders into a texture exactly `pixelSize`, with usage including `.sampled`, submits the
    frame, and then calls `device.signalPresentationReady(event, value: ready)`; signalling
    inside an open frame traps.
@@ -127,16 +165,16 @@ matches after a resize, and drive rendering from `requestFrames`. `present` thro
 `ExternalImageError` when the view has no host, no pixels yet, a size mismatch, or a texture
 from another device. `cutaway`'s `Sources/Cutaway/Cutaway.swift` is the complete pattern.
 
-## Engine basics
+## GPU basics
 
-- `EngineMath` supplies `Matrix4x4<Float>` and friends (`lookAt`, projections) over `SIMD`.
-- `EngineGPU` is generic over a device type; write renderers as
+- `GPUMath` supplies `Matrix4x4<Float>` and friends (`lookAt`, projections) over `SIMD`.
+- `GPUCore` is generic over a device type; write renderers as
   `struct MyRenderer<Device: GPUDevice>` and specialize with `MetalDevice`. Resources are
   created with descriptors (`TextureDescriptor`, `RenderPassDescriptor`, …) and passed by
   handle.
 - `MetalDevice` is noncopyable: pass it `inout` and keep one per renderer.
-- `ShaderLibrary.url` names the engine's compiled metallib, built from the package's Metal
-  sources as part of your own build.
+- Supply `.library(url)` for your compiled metallib or `.source(msl)` to
+  compile Metal source at runtime. Handle `GPUError.shaderLibrary` if loading fails.
 
 ## When something fails
 

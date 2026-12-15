@@ -1,7 +1,11 @@
-internal import NucleusLayers
+internal import Layers
+public import NucleusGeometry
+public import NucleusGraphics
 
 @MainActor
 public final class Label: View, LayoutBaselineProviding, ~Sendable {
+    isolated deinit {}
+
     public enum Alignment: Sendable, Equatable {
         case leading
         case center

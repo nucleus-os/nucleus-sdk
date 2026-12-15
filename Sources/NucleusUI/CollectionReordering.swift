@@ -1,5 +1,3 @@
-import Foundation
-
 package let collectionReorderContentType =
     "application/x-nucleus-collection-item-v1"
 
@@ -9,8 +7,8 @@ package struct CollectionReorderPayload: Equatable {
     let itemToken: UInt64
     let sourceIndex: UInt64
 
-    var data: Data {
-        var result = Data()
+    var data: [UInt8] {
+        var result = [UInt8]()
         result.reserveCapacity(32)
         for value in [
             collectionID,
@@ -38,7 +36,7 @@ package struct CollectionReorderPayload: Equatable {
         self.sourceIndex = UInt64(sourceIndex)
     }
 
-    init?(data: Data) {
+    init?(data: [UInt8]) {
         guard data.count == 32 else { return nil }
         func value(at start: Int) -> UInt64 {
             var result: UInt64 = 0
@@ -55,7 +53,7 @@ package struct CollectionReorderPayload: Equatable {
 }
 
 @MainActor
-package final class CollectionInsertionPreview: View {
+final class CollectionInsertionPreview: View {
     override init() {
         super.init()
         isAccessibilityElement = false
@@ -63,7 +61,7 @@ package final class CollectionInsertionPreview: View {
         isHidden = true
     }
 
-    package override func draw(in context: GraphicsContext) {
+    override func draw(in context: GraphicsContext) {
         context.fillColor = resolve(.role(.primary))
         context.fill(bounds)
     }

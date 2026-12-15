@@ -1,14 +1,37 @@
-package import NucleusLayers
-public import NucleusTypes
+package import Layers
+public import NucleusGeometry
+public import NucleusComposition
+public import NucleusGraphics
 
 @MainActor
 open class View: Responder, Accessible, ~Sendable {
     public let id: ViewID
     public let accessibilityID: AccessibilityID
     public let uiContext: UIContext
-    package let semanticLayerKind: NucleusLayers.LayerKind
+    /// Distinguish work for an earlier attachment of the same view.
+    var attachmentGeneration: UInt64 = 0
+    package let semanticLayerKind: Layers.LayerKind
     package var semanticBackdropMaterial: BackdropMaterial
-    package weak var parentView: View?
+    package weak var parentView: View? {
+        didSet { updateAppearanceInheritance() }
+    }
+
+    // A false value proves that both lookups can go straight to the
+    // environment. Losing a weak parent can leave a conservative true.
+    private(set) var hasAppearanceOverrides = false
+
+    private func updateAppearanceInheritance() {
+        let active =
+            appearance != nil || palette != nil || parentView?.hasAppearanceOverrides == true
+        guard active != hasAppearanceOverrides else { return }
+        hasAppearanceOverrides = active
+        for child in childViews {
+            child.updateAppearanceInheritance()
+        }
+    }
+
+    enum ChildSlot { case ordinary, arranged, document }
+    var childSlot: ChildSlot = .ordinary
     package weak var parentWindow: Window?
     package weak var owningViewController: ViewController?
     package var childViews: [View]
@@ -63,12 +86,14 @@ open class View: Responder, Accessible, ~Sendable {
     public var appearance: Appearance? {
         didSet {
             guard appearance != oldValue else { return }
+            updateAppearanceInheritance()
             notifyEffectiveAppearanceChanged()
         }
     }
     public var palette: Palette? {
         didSet {
             guard palette != oldValue else { return }
+            updateAppearanceInheritance()
             notifyEffectiveAppearanceChanged()
         }
     }
@@ -176,6 +201,10 @@ open class View: Responder, Accessible, ~Sendable {
         uiContext.registerEnvironmentConsumer(self)
     }
 
+    // Every public subclass declares `isolated deinit {}`, even an empty one:
+    // Swift 6.4 prints an inherited isolated deinit as nonisolated in the
+    // module interface, which then fails verification. The declaration
+    // changes nothing at runtime, since an override must keep the isolation.
     isolated deinit {
         cancelOwnedObservations()
         uiContext.unregisterEnvironmentConsumer(id)
@@ -189,6 +218,7 @@ open class View: Responder, Accessible, ~Sendable {
     }
 
     public func insertSubview(_ child: View, at requestedIndex: Int) {
+        guard canAdopt(child) else { return }
         let currentIndex =
             child.parentView === self
             ? childViewIndices[child.id]
@@ -200,20 +230,23 @@ open class View: Responder, Accessible, ~Sendable {
         if currentIndex == index {
             return
         }
-        precondition(
-            child.uiContext === uiContext,
-            "a view cannot adopt a child from another UIContext")
-
         if let currentIndex {
             childViews.remove(at: currentIndex)
             childViews.insert(child, at: index)
             reindexChildren(startingAt: min(currentIndex, index))
+            if child.childSlot != .ordinary { setNeedsLayout() }
             markSubtreeNeedsLayout()
             markSubtreeNeedsDisplay()
             recordMutation(.structure)
             return
         }
 
+        // A detached view and its new parent share a UI context. Without
+        // overrides, attachment cannot change the environment it resolves.
+        let compareAppearance =
+            hasAppearanceOverrides || child.parentView != nil || child.parentWindow != nil
+            || child.owningViewController != nil
+        let previous = compareAppearance ? (child.effectiveAppearance, child.effectivePalette) : nil
         child.detachFromSwiftTree()
         if index == childViews.endIndex {
             childViews.append(child)
@@ -223,6 +256,12 @@ open class View: Responder, Accessible, ~Sendable {
         childViewsByID[child.id] = child
         reindexChildren(startingAt: index)
         child.parentView = self
+        // Controls can resolve their colors before entering the hierarchy.
+        if let (appearance, palette) = previous,
+            appearance != child.effectiveAppearance || palette != child.effectivePalette
+        {
+            child.notifyEffectiveAppearanceChanged()
+        }
         // The new child carries its own dirty state; the ancestors that will run
         // the next pass have to learn there is now work under them.
         markSubtreeNeedsLayout()
@@ -259,6 +298,8 @@ open class View: Responder, Accessible, ~Sendable {
                 owningViewController.clearLoadedView()
             }
             child.parentView = nil
+            if child.childSlot != .ordinary { setNeedsLayout() }
+            child.childSlot = .ordinary
             child.parentWindow = nil
             child.owningViewController = nil
             childViewsByID[child.id] = nil
@@ -523,6 +564,7 @@ open class View: Responder, Accessible, ~Sendable {
     @discardableResult
     package func recordMutation(_ domain: ViewDirtyDomain) -> UInt64 {
         let generation = uiContext.allocateGeneration()
+        uiContext.requestFrame()
         dirtyGenerations[domain] = generation
         if domain != .accessibility {
             storedMutationActionPolicies[domain] = uiContext.currentActionPolicy
@@ -540,12 +582,13 @@ open class View: Responder, Accessible, ~Sendable {
             || domain == .transform
             || domain == .structure
         {
-            invalidateActiveTextInputGeometry()
+            // The dirty walk already reached the root, the only view attached to a window.
+            invalidateActiveTextInputGeometry(in: branch.parentWindow)
         }
         return generation
     }
 
-    private func invalidateActiveTextInputGeometry() {
+    private func invalidateActiveTextInputGeometry(in window: Window?) {
         guard let window,
             let activeClient = window.textInputContext.activeClient,
             let activeView = activeClient as? View,
@@ -727,6 +770,7 @@ open class View: Responder, Accessible, ~Sendable {
     open func setNeedsLayout() {
         guard !layoutNeedsUpdate else { return }
         layoutNeedsUpdate = true
+        uiContext.requestFrame()
         parentView?.markSubtreeNeedsLayout()
     }
 
@@ -756,6 +800,20 @@ open class View: Responder, Accessible, ~Sendable {
 
     open func hitTest(_ point: Point) -> View? {
         semanticHitTest(point)
+    }
+
+    /// Whether this view takes a pointer or touch sequence that one of its
+    /// descendants captured, the way a scroll view takes a drag that began
+    /// on a button inside it.
+    ///
+    /// The scene asks the capturing view's ancestors, nearest first, with
+    /// every move of the sequence before delivering it. `event` and `start`,
+    /// where the sequence began, are in this view's coordinates. When a view
+    /// returns `true`, the capturing view receives a cancellation, and this
+    /// view receives `event` and the rest of the sequence. The default
+    /// returns `false`.
+    open func shouldTakeCapturedSequence(_ event: Event, startedAt start: Point) -> Bool {
+        false
     }
 
 }

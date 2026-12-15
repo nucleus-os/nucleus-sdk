@@ -1,8 +1,9 @@
+#if os(Linux)
 import Dispatch
 import Glibc
-package import NucleusAppHostProtocols
-import NucleusWindowClientProcessC
-import Synchronization
+internal import NucleusRendering
+internal import WindowClientProcessC
+internal import NucleusSynchronization
 
 /// Thread-safe eventfd wake owned by a Wayland client's event loop: the
 /// renderer signals it from any thread when asynchronous render work
@@ -12,7 +13,7 @@ package final class NucleusDesktopRenderWakeSink: AsyncRenderWakeSink {
         var fileDescriptor: Int32
     }
 
-    private let state: Mutex<State>
+    private let state: Lock<State>
 
     package var fileDescriptor: Int32 {
         state.withLock { $0.fileDescriptor }
@@ -21,7 +22,7 @@ package final class NucleusDesktopRenderWakeSink: AsyncRenderWakeSink {
     package init?() {
         let fd = nucleus_window_client_create_render_wake_fd()
         guard fd >= 0 else { return nil }
-        state = Mutex(State(fileDescriptor: fd))
+        state = Lock(State(fileDescriptor: fd))
     }
 
     deinit {
@@ -97,3 +98,4 @@ package func runDesktopRenderWakeThreadSanitizerHarness() {
         exercisedDescriptorReuse,
         "render-wake stress did not exercise descriptor-number reuse")
 }
+#endif

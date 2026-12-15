@@ -1,3 +1,4 @@
+public import NucleusGeometry
 public struct RadioOption: Hashable, Sendable {
     public var id: CollectionItemID
     public var title: String
@@ -16,6 +17,8 @@ public struct RadioOption: Hashable, Sendable {
 
 @MainActor
 public final class RadioGroup: Control, ~Sendable {
+    isolated deinit {}
+
     public var options: [RadioOption] {
         didSet {
             guard options != oldValue else { return }

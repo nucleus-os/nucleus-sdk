@@ -1,5 +1,6 @@
+#if os(Linux)
 public import NucleusWindowClientContracts
-import WaylandClientDispatch
+package import WaylandClientDispatch
 
 /// One independently backed child in a synchronized Wayland surface tree.
 ///
@@ -8,7 +9,7 @@ import WaylandClientDispatch
 /// commits, providing the standard Wayland atomic subtree boundary.
 @MainActor
 public final class NucleusDesktopSubsurface {
-    let surface: WaylandProxy<WlSurfaceClient>
+    package let surface: WaylandProxy<WlSurfaceClient>
     private let role: WaylandProxy<WlSubsurfaceClient>
     private var alpha: WaylandProxy<WpAlphaModifierSurfaceV1Client>?
     private var closed = false
@@ -41,6 +42,8 @@ public final class NucleusDesktopSubsurface {
 
     isolated deinit {}
 
+    /// Queue this child's offset from its parent surface's origin, in logical pixels. Like
+    /// other synchronized state, it applies when the parent commits.
     public func setPosition(
         x: Int32,
         y: Int32
@@ -52,6 +55,8 @@ public final class NucleusDesktopSubsurface {
         }
     }
 
+    /// Restack this child directly above `sibling`, another child of the same parent. The
+    /// new order applies when the parent commits.
     public func placeAbove(
         _ sibling: NucleusDesktopSubsurface
     ) throws(NucleusDesktopWindowError) {
@@ -62,6 +67,8 @@ public final class NucleusDesktopSubsurface {
         }
     }
 
+    /// Restack this child directly below `sibling`, another child of the same parent. The
+    /// new order applies when the parent commits.
     public func placeBelow(
         _ sibling: NucleusDesktopSubsurface
     ) throws(NucleusDesktopWindowError) {
@@ -107,6 +114,8 @@ public final class NucleusDesktopSubsurface {
         }
     }
 
+    /// Destroy the child's role; the surface itself is destroyed when its
+    /// last owner releases it. Further calls do nothing.
     public func close() {
         guard !closed else { return }
         closed = true
@@ -115,7 +124,6 @@ public final class NucleusDesktopSubsurface {
             self.alpha = nil
         }
         try? role.destroy()
-        try? surface.destroy()
     }
 
     package func withUnsafeNativeSurface<Result>(
@@ -124,3 +132,4 @@ public final class NucleusDesktopSubsurface {
         try unsafe surface.withUnsafeNativeProxy(body)
     }
 }
+#endif

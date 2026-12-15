@@ -13,14 +13,25 @@ public enum NucleusDesktopCapabilityKind: String, Sendable, CaseIterable {
     case outputDescription = "zxdg_output_manager_v1"
     case textInput = "zwp_text_input_manager_v3"
     case cursorShape = "wp_cursor_shape_manager_v1"
+    /// Trackpad pinches and holds: magnify and rotate, and fingers resting
+    /// on the pad.
+    case pointerGestures = "zwp_pointer_gestures_v1"
+    /// Pen tablets: a stylus or eraser's position, pressure, and buttons.
+    case tablet = "zwp_tablet_manager_v2"
     case dataControl = "ext_data_control_manager_v1"
     case dataDevice = "wl_data_device_manager"
     case windowManagement = "xdg_wm_base"
     case dmaBuf = "zwp_linux_dmabuf_v1"
     case drmSyncobj = "wp_linux_drm_syncobj_manager_v1"
     case presentationTiming = "wp_presentation"
+    /// Per-surface commit times, which hold a window's update until the
+    /// presentation its frame aims at.
+    case commitTiming = "wp_commit_timing_manager_v1"
     case idleNotification = "ext_idle_notifier_v1"
     case alphaModifier = "wp_alpha_modifier_v1"
+    /// Color management: the color space each surface's buffers are in, and
+    /// the space the compositor prefers for it.
+    case colorManagement = "wp_color_manager_v1"
 }
 
 public struct NucleusDesktopSubsurfaceConfiguration:

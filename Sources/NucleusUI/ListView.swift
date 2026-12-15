@@ -1,3 +1,4 @@
+import NucleusGeometry
 /// A vertically scrolling, stable-identity virtualized collection.
 ///
 /// Only rows intersecting the viewport plus `overscan` are materialized.
@@ -332,6 +333,13 @@ open class ListView: ScrollView {
             restoreScrollAnchor(anchor)
         }
         reconcileVisibleRows(forceGeometry: true)
+    }
+
+    override var preparedCoverage: ScrollCoverage {
+        ScrollCoverage(
+            snapshot: snapshotGeneration,
+            top: offset(forRow: materializedRange.lowerBound),
+            bottom: offset(forRow: materializedRange.upperBound))
     }
 
     public func visibleRowRange() -> Range<Int> {

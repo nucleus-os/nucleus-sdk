@@ -1,3 +1,4 @@
+public import NucleusGeometry
 /// What kind of text a field expects, so an input method can adapt — a
 /// different keyboard layout, autocorrect off, candidates suppressed.
 ///

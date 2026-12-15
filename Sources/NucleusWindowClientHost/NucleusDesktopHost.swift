@@ -1,12 +1,12 @@
-package import NucleusAppHostBundle
-public import NucleusAppHostProtocols
+#if os(Linux)
+package import AppHostBundle
+public import NucleusRendering
 import NucleusDiagnostics
-package import NucleusLinuxReactor
-package import NucleusRenderModel
-import NucleusTextBackend
+package import LinuxReactor
+package import RenderModel
 package import NucleusUI
 public import NucleusWindowClientContracts
-package import NucleusWindowClientRender
+package import WindowClientRender
 public import NucleusWindowClientWayland
 
 public struct NucleusDesktopHostConfiguration: Sendable, Equatable {
@@ -109,10 +109,16 @@ public final class NucleusDesktopHost {
             wayland = NucleusDesktopConnection(
                 socketName: configuration.waylandSocketName)
         }
-        guard let wayland,
-            let reactor = try? LinuxHostReactor(
-                queueDepth: configuration.reactorQueueDepth)
-        else {
+        let log = NucleusLogger(subsystem: "desktop-host")
+        guard let wayland else {
+            log.error("cannot connect to the Wayland compositor")
+            return nil
+        }
+        let reactor: LinuxHostReactor
+        do {
+            reactor = try LinuxHostReactor(queueDepth: configuration.reactorQueueDepth)
+        } catch {
+            log.error("cannot create the host reactor: \(error)")
             return nil
         }
 
@@ -120,12 +126,6 @@ public final class NucleusDesktopHost {
         let retainedStore = RetainedTreeStore(resourceHost: resourceHost)
         let applicationHost = NucleusAppHostBundle(
             resourceHost: resourceHost)
-        let textSystem = TextSystem()
-        guard SkiaTextLayoutBackend.install(in: textSystem) else {
-            NucleusLogger(subsystem: "desktop-host").error(
-                "conflicting Graphite text borrow provider")
-            return nil
-        }
         guard
             let renderer = NucleusWindowClientRenderEngine(
                 connection: wayland,
@@ -134,6 +134,7 @@ public final class NucleusDesktopHost {
                 resourceHost: resourceHost,
                 asyncRenderWakeSink: asyncRenderWakeSink)
         else {
+            log.error("no Vulkan device presents to the Wayland compositor's surfaces")
             return nil
         }
 
@@ -142,7 +143,8 @@ public final class NucleusDesktopHost {
         self.resourceHost = resourceHost
         self.retainedStore = retainedStore
         self.applicationHost = applicationHost
-        self.textSystem = textSystem
+        self.textSystem = renderer.textSystem
         self.renderer = renderer
     }
 }
+#endif

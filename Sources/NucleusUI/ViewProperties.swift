@@ -1,5 +1,6 @@
-public import NucleusLayers
-public import NucleusTypes
+internal import Layers
+public import NucleusGeometry
+public import NucleusComposition
 
 public struct ViewProperties: Sendable, Equatable {
     public var frame: Rect?
@@ -8,12 +9,12 @@ public struct ViewProperties: Sendable, Equatable {
     /// `VisualEffectView.Material` into the substrate `BackdropMaterial`
     /// by the producer view). `nil` means the view contributes no
     /// backdrop on this commit.
-    public var backdropMaterial: BackdropMaterial?
+    public var backdropMaterial: NucleusComposition.VisualEffect?
 
     public init(
         frame: Rect? = nil,
         isHidden: Bool? = nil,
-        backdropMaterial: BackdropMaterial? = nil
+        backdropMaterial: NucleusComposition.VisualEffect? = nil
     ) {
         self.frame = frame
         self.isHidden = isHidden

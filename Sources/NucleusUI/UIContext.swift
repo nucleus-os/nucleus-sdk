@@ -1,11 +1,11 @@
-public import NucleusLayers
+package import Layers
 
-internal import protocol NucleusAppHostProtocols.ContextIDAllocator
+internal import protocol NucleusComposition.ContextIDAllocator
 
 /// Stable semantic identity for a `View`.
 ///
 /// A view ID belongs to the UI model. It is deliberately unrelated to a
-/// `NucleusLayers.LayerID`: a publisher may materialize the same semantic tree
+/// `Layers.LayerID`: a publisher may materialize the same semantic tree
 /// into different visual contexts, and each visual context owns its own layer
 /// namespace.
 public struct ViewID: RawRepresentable, Hashable, Sendable, Equatable {
@@ -104,8 +104,13 @@ public final class UIContext: ~Sendable {
     private var pendingTransactionCompletions: [TransactionCompletionHandle] = []
     package var valueAnimationRecords: [UInt64: ValueAnimationRecord] = [:]
     package var valueAnimationSlots: [ValueAnimationSlot: UInt64] = [:]
-    package var valueAnimationFrameRequest: (@MainActor () -> Void)?
-    package var valueAnimationFrameRequestPending = false
+    package var frameRequestHandler: (@MainActor () -> Void)?
+    weak var frameRequestScene: WindowScene?
+    /// Whether a frame was requested and has not run.
+    package var frameRequestPending = false
+    /// Whether the context's frame is running: work it produces is the
+    /// frame's own and asks for no other.
+    package var isRunningFrame = false
     package var valueAnimationLastPresentationNanoseconds: UInt64?
     var frameCallbackRecords: [UInt64: FrameCallbackRecord] = [:]
 
@@ -160,7 +165,7 @@ public final class UIContext: ~Sendable {
     package let resourceHostHandle: UInt64
     package let runtimeHost: LayerRuntimeHost
 
-    public init(
+    package init(
         services: UIHostServices,
         environment: UIEnvironment = UIEnvironment(),
         resourceHostHandle: UInt64 = 0,

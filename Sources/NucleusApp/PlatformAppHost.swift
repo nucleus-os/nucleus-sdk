@@ -10,16 +10,8 @@
 // the protocol; the platform side conforms and registers.
 
 import NucleusDiagnostics
-public import NucleusLayers
+package import Layers
 import NucleusUI
-
-#if canImport(Glibc)
-import Glibc
-#elseif canImport(Android)
-import Android
-#elseif canImport(Darwin)
-import Darwin
-#endif
 
 public struct SceneID: RawRepresentable, Hashable, Sendable {
     public let rawValue: UInt64
@@ -57,15 +49,36 @@ public struct ScenePresentationRequest: Sendable, Equatable {
     }
 }
 
-public enum PlatformAppHostError: Error, Sendable, Equatable {
+package enum PlatformAppHostError: Error, Sendable, Equatable {
+    case alreadyLaunched
+    case detached
     case contextUnavailable(String)
     case presentationFailed(String)
+}
+
+/// One application per host. Claim launch before calling user code and
+/// keep the application alive through the last scene's teardown callbacks.
+@MainActor
+package final class ApplicationLifetime {
+    fileprivate var started = false
+    fileprivate var application: (any App)?
+    package fileprivate(set) var isDetached = false
+
+    package init() {}
+
+    fileprivate func checkAttached() throws(PlatformAppHostError) {
+        if isDetached { throw .detached }
+    }
 }
 
 /// The backend an app runs on. A platform host owns each scene's rendering
 /// context, its protocol surface, activation, teardown, and the frame loop.
 @MainActor
-public protocol PlatformAppHost: AnyObject {
+package protocol PlatformAppHost: AnyObject {
+    var lifetime: ApplicationLifetime { get }
+    var interactionClock: UIClock { get }
+    func tearDownScenes()
+
     /// Return the real visual context for one typed scene request.
     func makeContext(
         for request: ScenePresentationRequest
@@ -92,17 +105,28 @@ public protocol PlatformAppHost: AnyObject {
     func run()
 }
 
+extension PlatformAppHost {
+    package var interactionClock: UIClock { .continuous }
+
+    package func detach() {
+        guard !lifetime.isDetached else { return }
+        lifetime.isDetached = true
+        tearDownScenes()
+        lifetime.application = nil
+    }
+}
+
 /// Process-wide registration for the installed `PlatformAppHost` and the `App.main()`
 /// launch sequence. A backend whose loop runs elsewhere installs its host at bring-up;
 /// a platform whose host owns the process supplies it as the launch default.
 @MainActor
-public enum NucleusAppRuntime {
-    static var installedHost: (any PlatformAppHost)?
+package enum NucleusAppRuntime {
+    private static var installedHost: (any PlatformAppHost)?
 
     /// Install the platform backend's host. Call once, before the app's `main()` runs
     /// (at the backend's bring-up). An installed host takes precedence over the
-    /// platform's default host. Replacing an existing host is allowed but unusual.
-    public static func installHost(_ host: any PlatformAppHost) {
+    /// platform's default host. The embedding owner retains it after launch.
+    package static func installHost(_ host: any PlatformAppHost) {
         installedHost = host
     }
 
@@ -120,14 +144,29 @@ public enum NucleusAppRuntime {
                     + "an unpresented application scene.\n")
             return
         }
-        let app = A()
-        let scene = app.body
-        let materializer = SceneMaterializer(host: host)
+        installedHost = nil
         do {
-            try scene._materialize(using: materializer)
+            try start(appType, on: host)
         } catch {
             writeStderr("NucleusApp: failed to build the app scene: \(error)\n")
-            return
+        }
+    }
+
+    /// An embedding owner can launch independently of process registration.
+    package static func start<A: App>(_ appType: A.Type, on host: any PlatformAppHost) throws {
+        let lifetime = host.lifetime
+        try lifetime.checkAttached()
+        guard !lifetime.started else { throw PlatformAppHostError.alreadyLaunched }
+        lifetime.started = true
+        let app = A()
+        try lifetime.checkAttached()
+        lifetime.application = app
+        do {
+            try app.body._materialize(using: SceneMaterializer(host: host))
+            try lifetime.checkAttached()
+        } catch {
+            host.detach()
+            throw error
         }
         host.run()
     }
@@ -135,14 +174,18 @@ public enum NucleusAppRuntime {
 
 /// Explicit in-memory host for tests and scene-description tools.
 @MainActor
-public final class InMemoryAppHost: PlatformAppHost {
+package final class InMemoryAppHost: PlatformAppHost {
+    package let lifetime = ApplicationLifetime()
+    package let interactionClock: UIClock
     private let runtimeHost = LayerRuntimeHost.inMemory()
-    public private(set) var presentedScenes:
+    package private(set) var presentedScenes:
         [(request: ScenePresentationRequest, scene: WindowScene)] = []
 
-    public init() {}
+    package init(clock: UIClock = .continuous) {
+        interactionClock = clock
+    }
 
-    public func makeContext(
+    package func makeContext(
         for request: ScenePresentationRequest
     ) throws(PlatformAppHostError) -> Context {
         do {
@@ -154,21 +197,36 @@ public final class InMemoryAppHost: PlatformAppHost {
         }
     }
 
-    public func makeServices(
+    package func makeServices(
         for request: ScenePresentationRequest
     ) throws(PlatformAppHostError) -> UIHostServices {
         _ = request
         return .inMemory()
     }
 
-    public func present(
+    package func present(
         _ scene: WindowScene,
         request: ScenePresentationRequest
     ) throws(PlatformAppHostError) {
         presentedScenes.append((request, scene))
     }
 
-    public func run() {}
+    package func run() {}
+
+    package func tearDownScenes() {
+        let scenes = presentedScenes
+        presentedScenes.removeAll()
+        for entry in scenes.reversed() {
+            do {
+                try entry.scene.disconnect()
+            } catch {
+                writeStderr("Scene disconnect failed: \(error)")
+            }
+            // Each in-memory scene owns its services, even if a client retains the context.
+            entry.scene.uiContext.services.pasteboard.shutdown()
+            entry.scene.uiContext.imageRequests.shutdown()
+        }
+    }
 }
 
 @MainActor
@@ -194,21 +252,26 @@ final class SceneMaterializer {
         nextSceneID &+= 1
         precondition(nextSceneID != 0, "scene identity exhausted")
 
+        try host.lifetime.checkAttached()
         let services = try host.makeServices(for: request)
         guard services.validateForRetainedMaterialization() else {
             throw PlatformAppHostError.contextUnavailable(
                 "a production text backend is required before retained UI materialization")
         }
+        try host.lifetime.checkAttached()
         let visualContext = try host.makeContext(for: request)
+        try host.lifetime.checkAttached()
         let uiContext = UIContext(
             services: services,
             resourceHostHandle: visualContext.commitSink.resourceHostHandle,
-            runtimeHost: visualContext.runtimeHost)
+            runtimeHost: visualContext.runtimeHost,
+            clock: host.interactionClock)
         let scene = try Application.withContexts(
             uiContext: uiContext,
             visualContext: visualContext
         ) {
             let root = try makeContent()
+            try host.lifetime.checkAttached()
             let window = Window(
                 title: title,
                 role: role,
@@ -220,7 +283,17 @@ final class SceneMaterializer {
                 uiContext: uiContext,
                 visualContext: visualContext)
         }
-        try host.present(scene, request: request)
+        do {
+            try host.lifetime.checkAttached()
+            try host.present(scene, request: request)
+        } catch {
+            do {
+                try scene.disconnect()
+            } catch {
+                writeStderr("Unpresented scene disconnect failed: \(error)")
+            }
+            throw error
+        }
     }
 }
 

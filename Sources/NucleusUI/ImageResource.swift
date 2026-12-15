@@ -1,5 +1,6 @@
-public import NucleusAppHostProtocols
-public import NucleusLayers
+public import NucleusGraphics
+package import Layers
+public import NucleusGeometry
 
 /// One registered image file, owning its registration for as long as it lives.
 ///
@@ -20,6 +21,12 @@ public final class ImageResource {
     /// registration's identity, not a hint: the store dedupes on path *and*
     /// bounds, so a different size is a different handle and a different decode.
     public let decodeSize: Size
+
+    /// The image's own size in pixels, as its encoding states it: what the
+    /// request pipeline read from the header, or the size of registered
+    /// pixels. `nil` for a vector document, which takes the size it is drawn
+    /// at, and for an encoded registration made outside the pipeline.
+    public package(set) var pixelSize: Size?
 
     private let resourceHostHandle: UInt64
     private let resourceLifetime: LayerResourceLifetime
@@ -52,7 +59,7 @@ public final class ImageResource {
     /// - Parameter decodeSize: the positive target-pixel box to decode within.
     ///   Callers that need intrinsic dimensions probe metadata before creating
     ///   the rasterization request.
-    public init?(
+    package init?(
         path: String, decodeSize: Size,
         resourceHostHandle: UInt64,
         runtimeHost: LayerRuntimeHost
@@ -85,7 +92,7 @@ public final class ImageResource {
     ///
     /// Callers receive icon strings from applications and desktop entries and
     /// cannot know which they hold, so deciding here means no caller has to.
-    public convenience init?(
+    package convenience init?(
         source: String, decodeSize: Size,
         resourceHostHandle: UInt64,
         runtimeHost: LayerRuntimeHost
@@ -104,7 +111,7 @@ public final class ImageResource {
     }
 
     /// Register encoded bytes already in memory.
-    public init?(
+    package init?(
         encoded bytes: [UInt8], decodeSize: Size,
         resourceHostHandle: UInt64,
         runtimeHost: LayerRuntimeHost
@@ -118,7 +125,7 @@ public final class ImageResource {
         let raw: UInt64
         do {
             raw = try registrar.register(
-                encoded: bytes.span,
+                encoded: bytes,
                 maxWidth: maxWidth,
                 maxHeight: maxHeight)
         } catch {
@@ -137,7 +144,7 @@ public final class ImageResource {
     ///
     /// Decode bounds do not apply: the sender already chose the size, and there
     /// is nothing left to decode.
-    public init?(
+    package init?(
         pixels: [UInt8], width: Int, height: Int, rowStride: Int? = nil,
         order: PixelChannelOrder, isPremultiplied: Bool = false,
         resourceHostHandle: UInt64,
@@ -150,9 +157,9 @@ public final class ImageResource {
         let raw: UInt64
         do {
             raw = try registrar.register(
-                pixels: pixels.span,
+                pixels: pixels,
                 width: UInt32(width), height: UInt32(height),
-                rowStride: UInt32(stride), channelOrder: order.rawValue,
+                rowStride: UInt32(stride), order: order,
                 isPremultiplied: isPremultiplied)
         } catch {
             return nil
@@ -162,6 +169,7 @@ public final class ImageResource {
         self.handle = ImageHandle(id: raw)
         self.path = ""
         self.decodeSize = Size(width: Double(width), height: Double(height))
+        self.pixelSize = decodeSize
         self.resourceHostHandle = resourceHostHandle
         self.resourceLifetime = runtimeHost.resourceLifetime
     }

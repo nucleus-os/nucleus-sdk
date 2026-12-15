@@ -7,6 +7,7 @@
 // compositor's. The runtime projects `windows` into typed native product state and routes typed
 // taskbar actions directly back through the handle.
 
+#if os(Linux)
 package import WaylandClientDispatch
 
 /// A window as seen over foreign-toplevel. Value snapshot the native taskbar reads.
@@ -20,8 +21,10 @@ package struct NucleusDesktopToplevel: Identifiable, Sendable {
     package var fullscreen: Bool = false
 }
 
+/// Tracks every toplevel window the compositor exposes over
+/// `zwlr_foreign_toplevel_manager_v1`, for taskbars and window switchers.
 @MainActor
-@safe public final class NucleusDesktopForeignToplevelManager {
+@safe package final class NucleusDesktopForeignToplevelManager {
     private let manager: WaylandProxy<ZwlrForeignToplevelManagerV1Client>
     private weak var client: NucleusDesktopConnection?
 
@@ -204,3 +207,4 @@ extension NucleusDesktopForeignToplevelManager.HandleBox: ZwlrForeignToplevelHan
         manager?.removeHandle(id: id)
     }
 }
+#endif

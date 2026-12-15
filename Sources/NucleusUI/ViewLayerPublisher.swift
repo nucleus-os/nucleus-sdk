@@ -1,7 +1,9 @@
-package import NucleusLayers
-import Tracy
+package import Layers
+#if canImport(Tracy)
+internal import Tracy
+#endif
 
-internal import enum NucleusTypes.LayerKind
+internal import enum NucleusComposition.LayerKind
 
 package struct ViewLayerRootPlacement: Sendable, Equatable {
     package var id: WindowID
@@ -75,8 +77,10 @@ package final class ViewLayerPublisher: ~Sendable {
             rootParent == nil || rootParent?.context === context,
             "published root parent belongs to another visual context"
         )
+        #if canImport(Tracy)
         let traceZone = Trace.beginZone("nucleus.view_layer.publish", color: Trace.Color.blue)
         defer { traceZone.end() }
+        #endif
 
         if let firstContext = roots.first?.view.uiContext {
             precondition(
@@ -117,6 +121,7 @@ package final class ViewLayerPublisher: ~Sendable {
             })
         var structurallyPresent = currentRootViewIDs
         var placementSnapshots: [PlacementSnapshot] = []
+        var siblingReorders: [SiblingReorder] = []
         var traversalWork: [TraversalWorkItem] = []
         for (index, publication) in roots.enumerated().reversed() {
             traversalWork.append(
@@ -127,7 +132,7 @@ package final class ViewLayerPublisher: ~Sendable {
                     siblingIndex: publication.placement == nil
                         ? UInt32(clamping: index)
                         : 0,
-                    forceSnapshot: false))
+                    hierarchy: .compare))
         }
         placementSnapshots.reserveCapacity(roots.count)
         for (index, publication) in roots.enumerated() {
@@ -146,6 +151,7 @@ package final class ViewLayerPublisher: ~Sendable {
         }
         appendDirtyViewTrees(
             work: &traversalWork,
+            siblingReorders: &siblingReorders,
             snapshots: &snapshots,
             traversalUpdates: &traversalUpdates,
             removalCandidates: &removalCandidates,
@@ -153,10 +159,13 @@ package final class ViewLayerPublisher: ~Sendable {
             metrics: &metrics)
         let removedViewIDs = removedCachedSubtrees(
             rootedAt: removalCandidates.subtracting(structurallyPresent))
+        #if canImport(Tracy)
         Trace.plot("swift.nucleus.view_layer.snapshots", UInt64(snapshots.count))
+        #endif
 
         try publish(
             snapshots: snapshots,
+            siblingReorders: siblingReorders,
             placements: placementSnapshots,
             removedViewIDs: removedViewIDs,
             traversalUpdates: traversalUpdates,
@@ -312,6 +321,7 @@ package final class ViewLayerPublisher: ~Sendable {
 
     func publish(
         snapshots: [ViewLayerSnapshot],
+        siblingReorders: [SiblingReorder],
         placements: [PlacementSnapshot],
         removedViewIDs: [ViewID],
         traversalUpdates: [ViewID: TraversalUpdate],
@@ -322,6 +332,11 @@ package final class ViewLayerPublisher: ~Sendable {
         var transaction = LayerTransaction(context: context)
         var cacheDelta = PublicationCacheDelta()
         cacheDelta.traversalUpdates = traversalUpdates
+        cacheDelta.visualUpserts.reserveCapacity(snapshots.count)
+        if visualLayers.isEmpty {
+            // Each new visual needs both a creation and an insertion.
+            transaction.mutations.reserveCapacity(2 * snapshots.count)
+        }
         var newLayerIDs: [LayerID] = []
         var didMutate = false
         let transactionCompletionHandles =
@@ -441,38 +456,6 @@ package final class ViewLayerPublisher: ~Sendable {
             }
         }
 
-        var siblingReorders:
-            [(
-                parentLayer: Layer,
-                desired: [ViewID],
-                moves: [(viewID: ViewID, index: UInt32)]
-            )] = []
-        for snapshot in snapshots {
-            guard let acceptedParent = visualLayers[snapshot.viewID] else {
-                continue
-            }
-            let desired = snapshot.view.childViews.map(\.id)
-            guard desired != acceptedParent.childViewIDs,
-                let moves = retainedSiblingReorderMoves(
-                    from: acceptedParent.childViewIDs,
-                    to: desired),
-                desired.allSatisfy({ childID in
-                    guard let child = visualLayers[childID] else {
-                        return false
-                    }
-                    return child.parentViewID == snapshot.viewID
-                        && child.rootPlacementID == nil
-                })
-            else {
-                continue
-            }
-            siblingReorders.append(
-                (
-                    parentLayer: acceptedParent.layer,
-                    desired: desired,
-                    moves: moves
-                ))
-        }
         for reorder in siblingReorders {
             for (index, viewID) in reorder.desired.enumerated() {
                 guard
@@ -639,10 +622,10 @@ package final class ViewLayerPublisher: ~Sendable {
             }
 
             metrics.cacheUpserts = UInt64(
-                Set(cacheDelta.visualUpserts.keys)
-                    .union(cacheDelta.traversalUpdates.keys)
-                    .count
-                    + cacheDelta.placementUpserts.count)
+                cacheDelta.visualUpserts.count + cacheDelta.placementUpserts.count
+                    + cacheDelta.traversalUpdates.keys.count {
+                        cacheDelta.visualUpserts.index(forKey: $0) == nil
+                    })
             metrics.cacheRemovals = UInt64(
                 cacheDelta.visualRemovals.count
                     + cacheDelta.placementRemovals.count)
@@ -655,7 +638,7 @@ package final class ViewLayerPublisher: ~Sendable {
 
             guard didMutate else {
                 transaction.abort()
-                apply(cacheDelta: cacheDelta)
+                apply(cacheDelta: &cacheDelta)
                 for handle in transactionCompletionHandles {
                     handle.resolve(.completed)
                 }
@@ -665,12 +648,11 @@ package final class ViewLayerPublisher: ~Sendable {
             transactionCompletionToken = bindTransactionCompletions(
                 transactionCompletionHandles,
                 to: &transaction)
-            try bindAnimationPresentationTiming(to: &transaction)
 
             try transaction.commit()
             metrics.commits &+= 1
             applyAcceptedMutations(transaction.mutations)
-            apply(cacheDelta: cacheDelta)
+            apply(cacheDelta: &cacheDelta)
             rootCreated = true
             rootAttached = true
             rootParentID = rootParent?.id

@@ -1,14 +1,7 @@
-public import NucleusTypes
+public import NucleusGeometry
 
-#if canImport(Glibc)
-import Glibc
-#elseif canImport(Android)
-import Android
-#elseif canImport(Darwin)
-import Darwin
-#endif
-
-public typealias Transform = NucleusTypes.Transform
+/// A column-major transform used by views and their backing layers.
+public typealias Transform = NucleusGeometry.Transform
 
 extension Transform {
     /// The 2D affine part, as a point mapping.

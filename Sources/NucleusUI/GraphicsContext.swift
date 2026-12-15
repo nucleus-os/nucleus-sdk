@@ -1,15 +1,13 @@
-package import NucleusLayers
-public import NucleusTypes
+package import Layers
+public import NucleusGeometry
+public import NucleusGraphics
 
-/// What fills a shape. `.color` uses the context's `fillColor`; the gradients
-/// and the SkSL escape hatch are peers, so reaching for a runtime effect is not
-/// a different kind of call than reaching for a gradient.
+/// A solid color or gradient used to fill a shape.
 public enum Shading: Sendable, Equatable {
     case color(Color)
     case linearGradient(from: Point, to: Point, stops: [GradientStop])
     case radialGradient(center: Point, radius: Double, stops: [GradientStop])
     case sweepGradient(center: Point, start: Double, end: Double, stops: [GradientStop])
-    case effect(RuntimeEffectHandle, uniforms: [Float])
 }
 
 public struct GradientStop: Sendable, Equatable {
@@ -20,13 +18,6 @@ public struct GradientStop: Sendable, Equatable {
         self.location = location
         self.color = color
     }
-}
-
-/// A registered SkSL program. The handle is minted once through the effect
-/// registrar and reused every frame; only its uniforms are per-frame data.
-public struct RuntimeEffectHandle: Sendable, Equatable {
-    public let id: UInt64
-    public init(id: UInt64) { self.id = id }
 }
 
 public enum LineCap: Sendable, Equatable { case butt, round, square }
@@ -72,6 +63,29 @@ public struct PaintRecording: Sendable, Equatable {
 
     /// Whether anything was drawn.
     public var isEmptyDrawing: Bool { commands.isEmpty }
+}
+
+/// One named fill owned by a control. Keep only its current local shape.
+/// Color, position, clipping and compositing come from the current draw.
+struct FillVisual {
+    enum Shape: Equatable {
+        case roundedRect(radius: Double)
+        case ellipse
+    }
+
+    final class Geometry: Sendable {
+        let shape: Shape
+        let size: Size
+        let payload: [UInt8]
+
+        init(shape: Shape, size: Size, payload: [UInt8]) {
+            self.shape = shape
+            self.size = size
+            self.payload = payload
+        }
+    }
+
+    fileprivate(set) var geometry: Geometry?
 }
 
 /// The drawing surface handed to `View.draw(in:)`.
@@ -213,6 +227,40 @@ public final class GraphicsContext {
 
     // MARK: - Drawing
 
+    /// Emit a solid shape into this view's ordered recording. The slot
+    /// keeps encoded geometry across draws without owning a layer or image.
+    func fill(_ visual: inout FillVisual, shape: FillVisual.Shape, in rect: Rect, color: Color) {
+        guard rect.isFinite, !rect.isEmpty else { return }
+        if visual.geometry?.shape != shape || visual.geometry?.size != rect.size {
+            var path = Path()
+            let local = Rect(origin: .zero, size: rect.size)
+            switch shape {
+            case .roundedRect(let radius): path.addRoundedRect(local, radius: radius)
+            case .ellipse: path.addEllipse(in: local)
+            }
+            var bytes: [UInt8] = []
+            guard !path.isEmpty, let points = narrow(path.points),
+                PaintPayload.append(to: &bytes, verbs: path.verbs, points: points) != nil
+            else { return }
+            visual.geometry = FillVisual.Geometry(shape: shape, size: rect.size, payload: bytes)
+        }
+        guard let bytes = visual.geometry?.payload,
+            let offset = UInt32(exactly: storedRecording.payload.count),
+            let length = UInt32(exactly: bytes.count),
+            bytes.count <= Int.max - storedRecording.payload.count
+        else { return }
+        var command = PaintCommand(kind: .path)
+        applyStyle(&command, color: color)
+        let transform = state.transform
+        defer { state.transform = transform }
+        translateBy(x: rect.origin.x, y: rect.origin.y)
+        guard applyCurrentTransform(to: &command) else { return }
+        command.payloadOffset = offset
+        command.payloadLength = length
+        storedRecording.payload.append(contentsOf: bytes)
+        append(command)
+    }
+
     public func fill(_ path: Path) {
         fill(path, with: .color(state.fillColor))
     }
@@ -263,10 +311,12 @@ public final class GraphicsContext {
         guard applyCurrentTransform(to: &command),
             let points = narrow(path.points)
         else { return }
-        let slice = PaintPayload.append(
-            to: &storedRecording.payload,
-            verbs: path.verbs,
-            points: points)
+        guard
+            let slice = PaintPayload.append(
+                to: &storedRecording.payload,
+                verbs: path.verbs,
+                points: points)
+        else { return }
         command.payloadOffset = slice.offset
         command.payloadLength = slice.length
         append(command)
@@ -310,9 +360,11 @@ public final class GraphicsContext {
     /// - Parameter saturation: `1` is untouched, `0` fully grey. Combined with a
     ///   tint it desaturates first, which is how a full-colour app icon is
     ///   recoloured without flattening it to a silhouette.
+    /// - Parameter blurRadius: the radius, in points, of a Gaussian blur over
+    ///   the image; `0` draws it sharp.
     public func draw(
         _ image: ImageHandle, in rect: Rect, cornerRadius: Double = 0,
-        tint: Color? = nil, saturation: Double = 1
+        tint: Color? = nil, saturation: Double = 1, blurRadius: Double = 0
     ) {
         guard rect.isFinite, !rect.isEmpty, image.id != 0 else { return }
         var command = PaintCommand(kind: .image)
@@ -323,6 +375,8 @@ public final class GraphicsContext {
         command.saturation = Float(
             saturation.isFinite ? min(max(0, saturation), 1) : 1)
         if tint != nil { command.flags.insert(.tintImage) }
+        // A Gaussian's visible extent is about two standard deviations.
+        command.blurSigma = Float((finiteNonnegativeFloat(blurRadius) ?? 0) / 2)
         append(command)
     }
 
@@ -458,19 +512,17 @@ public final class GraphicsContext {
             guard let geometry = narrow([center.x, center.y, start, end]) else { return false }
             scalars = geometry
             appendStops(stops, &scalars, &colors)
-        case .effect(let effect, let uniforms):
-            command.shading = .effect
-            command.effectHandle = effect.id
-            scalars = uniforms
         }
 
         guard let points = narrow(path.points) else { return false }
-        let slice = PaintPayload.append(
-            to: &storedRecording.payload,
-            verbs: path.verbs,
-            points: points,
-            scalars: scalars,
-            colors: colors)
+        guard
+            let slice = PaintPayload.append(
+                to: &storedRecording.payload,
+                verbs: path.verbs,
+                points: points,
+                scalars: scalars,
+                colors: colors)
+        else { return false }
         command.payloadOffset = slice.offset
         command.payloadLength = slice.length
         return true
@@ -530,21 +582,13 @@ public final class GraphicsContext {
                 let stops = stops(input)
             else { return .color(canonicalColor(fallback)) }
             return .sweepGradient(center: center, start: start, end: end, stops: stops)
-        case .effect(let effect, let uniforms):
-            guard effect.id != 0, uniforms.allSatisfy(\.isFinite) else {
-                return .color(canonicalColor(fallback))
-            }
-            return .effect(effect, uniforms: uniforms)
         }
     }
 
     private func canonicalColor(_ color: Color) -> Color {
-        func component(_ value: Float) -> Float {
-            value.isFinite ? min(max(0, value), 1) : 0
-        }
-        return Color(
-            component(color.r), component(color.g),
-            component(color.b), component(color.a))
+        // `Color` keeps its components finite and in the working space; only
+        // a recorded color reaching here through another path needs this.
+        Color(color.r, color.g, color.b, color.a, in: .extendedSRGB)
     }
 
     private func finiteFloat(_ value: Double) -> Float? {

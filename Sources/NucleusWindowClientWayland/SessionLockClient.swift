@@ -4,10 +4,13 @@
 // Security note: the compositor is the fail-closed authority (an unresponsive locker keeps
 // the session blocked); this client merely presents the lock UI and requests unlock.
 
+#if os(Linux)
 package import WaylandClientDispatch
 
+/// The lock-screen client over `ext_session_lock_manager_v1`: it requests the session
+/// lock, creates one lock surface per output, and unlocks after authentication.
 @MainActor
-@safe public final class NucleusDesktopSessionLock {
+@safe package final class NucleusDesktopSessionLock {
     private let manager: WaylandProxy<ExtSessionLockManagerV1Client>
     private weak var client: NucleusDesktopConnection?
     private var lock: WaylandProxy<ExtSessionLockV1Client>?
@@ -75,3 +78,4 @@ extension NucleusDesktopSessionLock: ExtSessionLockV1Events {
         onFinished?()
     }
 }
+#endif

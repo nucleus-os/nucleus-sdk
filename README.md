@@ -1,26 +1,49 @@
 # Nucleus SDK
 
+> **Use at your own risk.** Experimental builds can cause system instability,
+> data loss or service interruptions. Nucleus comes without warranty to the
+> extent permitted by law. See the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0)
+> and the SDK's `LICENSE`, `NOTICE` and `THIRD-PARTY-NOTICES.txt`.
+
 The Swift package for building apps and games on [Nucleus](https://github.com/nucleus-os/nucleus).
 It is generated from a verified revision of the Nucleus repository and published as `0.N.0`
 tags; `main` holds the newest. Changes go to the Nucleus repository, not here.
 
 ```swift
-.package(url: "https://github.com/nucleus-os/nucleus-sdk", from: "0.1.0")
+.package(url: "https://github.com/nucleus-os/nucleus-sdk", from: "0.8.0")
 ```
+
+Build and distribute the app with the runtime from the same resolved SDK.
+The package does not check the version of a separately installed runtime.
 
 Products:
 
 - `Nucleus`: NucleusUI and the app model.
-- `NucleusEngine`: the real-time 3D engine's math, GPU, and shader layers.
-- `NucleusFoundation`: shared low-level utilities.
+- `NucleusGPU` provides math, device interfaces, profiling and Metal 4.
+  Supply your own shader library or Metal source when creating a device.
+- `NucleusFoundation` provides shared low-level utilities.
+- `NucleusDesktop` exposes the Linux desktop host and window contracts.
+- `NucleusSessionProtocol` provides the Linux desktop session channels.
 
-Every target that imports a product needs `.interoperabilityMode(.Cxx)`, and the package needs
-`cxxLanguageStandard: .cxx20`. One package serves both platforms, each built with its stock
-Swift 6.4 toolchain and plain `swift build`:
+For portable app targets use `.interoperabilityMode(.Cxx)` and set the package's
+`cxxLanguageStandard: .cxx20`. A Foundation-only client can use plain Swift.
+Both platforms use Swift 6.4 and `swift build`.
 
-- macOS 27 on Apple silicon, with Xcode.
-- Linux on arm64 and x86_64 with glibc 2.43 or newer (Ubuntu 26.04 LTS or newer), with the official
-  swift.org toolchain and the distribution's development packages for the system libraries the
+- macOS 27 on Apple silicon with Xcode uses dynamic XCFrameworks. SwiftPM
+  places them beside command-line products. Give the executable target
+  this linker setting so dyld finds them there. App bundles should embed
+  and sign the frameworks under `Contents/Frameworks` and use the corresponding
+  runpath.
+
+  ```swift
+  linkerSettings: [
+      .unsafeFlags(["-Xlinker", "-rpath", "-Xlinker", "@executable_path"], .when(platforms: [.macOS]))
+  ]
+  ```
+
+- Linux on x86_64 with glibc 2.43 or newer (Ubuntu 26.04 LTS or newer), with the official
+  swift.org toolchain, builds from source with a Skia artifact bundle and needs
+  the distribution's development packages for the system libraries the
   SDK links:
 
   ```sh

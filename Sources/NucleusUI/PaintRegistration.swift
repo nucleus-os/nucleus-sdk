@@ -1,5 +1,4 @@
-package import NucleusLayers
-internal import NucleusTypes
+package import Layers
 
 /// Registered paint content plus the layer update that binds it.
 ///
@@ -10,13 +9,13 @@ internal import NucleusTypes
 @MainActor
 package final class RegisteredPaint {
     /// The property update binding the registered content, ready to apply.
-    package let update: NucleusLayers.LayerPropertyUpdate
+    package let update: Layers.LayerPropertyUpdate
 
     private let content: PaintContent?
     private let textLayoutLeases: [TextLayoutLease]
 
     init(
-        update: NucleusLayers.LayerPropertyUpdate,
+        update: Layers.LayerPropertyUpdate,
         content: PaintContent?,
         textLayoutLeases: [TextLayoutLease]
     ) {
@@ -34,7 +33,7 @@ package final class RegisteredPaint {
 /// Lowering and registration for one recorded drawing, independent of the view
 /// tree.
 ///
-/// This is the single path from a `PaintRecording` to a `NucleusLayers.LayerPropertyUpdate`.
+/// This is the single path from a `PaintRecording` to a `Layers.LayerPropertyUpdate`.
 /// `ViewLayerPublisher` calls it from its diff path; the React Native mount
 /// path calls the same unit rather than duplicating the lowering, which is what
 /// let the parallel committer exist in the first place.
@@ -56,7 +55,7 @@ package enum PaintRegistration {
     ) throws(LayerError) -> RegisteredPaint {
         guard !recording.isEmpty else {
             return RegisteredPaint(
-                update: NucleusLayers.LayerPropertyUpdate(content: LayerContent.none),
+                update: Layers.LayerPropertyUpdate(content: LayerContent.none),
                 content: nil,
                 textLayoutLeases: [])
         }
@@ -89,7 +88,7 @@ package enum PaintRegistration {
             height: height,
             in: context)
         return RegisteredPaint(
-            update: NucleusLayers.LayerPropertyUpdate(content: .paint(content)),
+            update: Layers.LayerPropertyUpdate(content: .paint(content)),
             content: content,
             textLayoutLeases: leases)
     }

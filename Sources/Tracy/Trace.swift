@@ -75,12 +75,6 @@ package enum Trace {
         }
     }
 
-    package static func plot(_ name: String, _ value: Double) {
-        name.withCString { pointer in
-            unsafe swift_tracy_plot(pointer, value)
-        }
-    }
-
     package static func plot(_ name: String, _ value: Int64) {
         name.withCString { pointer in
             unsafe swift_tracy_plot_int(pointer, value)
@@ -89,6 +83,23 @@ package enum Trace {
 
     package static func plot(_ name: String, _ value: UInt64) {
         plot(name, Int64(clamping: value))
+    }
+
+    /// Records a finished interval named `name` on the track `track`, from
+    /// `start` to `end` in CLOCK_MONOTONIC nanoseconds: work whose times are
+    /// known only once it is over, such as a submission's on the GPU. Tracy
+    /// shows the track as a GPU context and a system trace as a track of the
+    /// process.
+    package static func interval(
+        track: String, _ name: String, start: UInt64, end: UInt64
+    ) {
+        guard end >= start else { return }
+        track.withCString { trackPointer in
+            name.withCString { namePointer in
+                unsafe swift_tracy_interval(
+                    trackPointer, track.utf8.count, namePointer, name.utf8.count, start, end)
+            }
+        }
     }
 
     /// Open/close a named discontinuous frame range. Tracy requires the name's

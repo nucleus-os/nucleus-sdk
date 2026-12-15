@@ -1,3 +1,4 @@
+public import NucleusGeometry
 public struct SegmentOption: Hashable, Sendable {
     public var id: CollectionItemID
     public var title: String
@@ -16,6 +17,8 @@ public struct SegmentOption: Hashable, Sendable {
 
 @MainActor
 public final class SegmentedControl: Control, ~Sendable {
+    isolated deinit {}
+
     public var segments: [SegmentOption] {
         didSet {
             guard segments != oldValue else { return }

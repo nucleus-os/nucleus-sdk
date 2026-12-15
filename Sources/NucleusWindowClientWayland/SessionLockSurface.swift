@@ -8,13 +8,19 @@
 // holding a blank fail-closed session, so getting this wrong is not a cosmetic
 // bug.
 
+#if os(Linux)
 package import WaylandClientDispatch
 
+/// The lock surface for one output while the session is locked. It must present a buffer
+/// of exactly the size the compositor configures.
 @MainActor
-@safe public final class NucleusDesktopSessionLockSurface {
+@safe package final class NucleusDesktopSessionLockSurface {
     package let wlSurface: WaylandProxy<WlSurfaceClient>
     package let lockSurface: WaylandProxy<ExtSessionLockSurfaceV1Client>
     package let output: NucleusDesktopOutput
+    /// The scale the lock screen renders at and the logical size its buffer
+    /// shows at. A scale change delivers the last configure again.
+    package let scale: NucleusDesktopSurfaceScale
 
     /// The size the compositor requires this surface to be. Authoritative: a
     /// lock surface does not get to pick its own size.
@@ -25,7 +31,6 @@ package import WaylandClientDispatch
     /// Fired on each configure with the required size. The render backend sizes
     /// its swapchain to exactly this and presents.
     package var onConfigure: ((UInt32, UInt32) -> Void)?
-    private var isDestroyed = false
 
     package init?(
         lock: WaylandProxy<ExtSessionLockV1Client>,
@@ -40,33 +45,33 @@ package import WaylandClientDispatch
                 surface: surface,
                 output: output.proxy)
         else {
-            try? surface.destroy()
             return nil
         }
         wlSurface = surface
         self.lockSurface = lockSurface
         self.output = output
         do {
+            scale = try NucleusDesktopSurfaceScale(
+                client: client, surface: surface,
+                integerScale: { [weak output] in output?.scale ?? 1 })
             try lockSurface.installListener(self)
         } catch {
-            try? lockSurface.destroy()
-            try? surface.destroy()
             return nil
+        }
+        scale.onChange = { [weak self] _ in
+            guard let self, hasConfigure else { return }
+            onConfigure?(configuredWidth, configuredHeight)
         }
         // No commit here: unlike layer-shell, the compositor sends the first
         // configure unprompted, and committing a bufferless surface first is
         // not part of this protocol's handshake.
     }
 
+    /// Destroy the lock role now. Releasing the lock surface does the same;
+    /// the Wayland surface is destroyed with its last owner.
     package func destroy() {
-        guard !isDestroyed else { return }
-        isDestroyed = true
+        scale.destroy()
         try? lockSurface.destroy()
-        try? wlSurface.destroy()
-    }
-
-    isolated deinit {
-        destroy()
     }
 }
 
@@ -82,3 +87,4 @@ extension NucleusDesktopSessionLockSurface: ExtSessionLockSurfaceV1Events {
         onConfigure?(width, height)
     }
 }
+#endif

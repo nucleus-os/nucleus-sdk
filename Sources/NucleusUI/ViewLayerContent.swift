@@ -1,5 +1,6 @@
-internal import NucleusLayers
-public import NucleusTypes
+internal import Layers
+public import NucleusGeometry
+public import NucleusComposition
 
 public struct ViewLayerPresentation: Sendable, Equatable {
     public var role: LayerRole

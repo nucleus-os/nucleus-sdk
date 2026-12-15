@@ -1,5 +1,6 @@
 // The desktop Wayland client policy over swift-wayland's typed client layer.
 
+#if os(Linux)
 package import NucleusWindowClientContracts
 package import WaylandClient
 package import WaylandClientDispatch
@@ -8,7 +9,7 @@ import WaylandProtocolsC
 
 /// A live `wl_output` the desktop client can anchor surfaces to.
 @MainActor
-@safe public final class NucleusDesktopOutput {
+@safe package final class NucleusDesktopOutput {
     let proxy: WaylandProxy<WlOutputClient>
     package let registryName: UInt32
     package var logicalWidth: Int32 = 0
@@ -55,15 +56,24 @@ package final class NucleusDesktopConnection {
     package private(set) var xdgOutput: WaylandProxy<ZxdgOutputManagerV1Client>?
     package private(set) var textInputManager: WaylandProxy<ZwpTextInputManagerV3Client>?
     package private(set) var cursorShape: WaylandProxy<WpCursorShapeManagerV1Client>?
+    package private(set) var pointerGestures: WaylandProxy<ZwpPointerGesturesV1Client>?
+    package private(set) var tablet: WaylandProxy<ZwpTabletManagerV2Client>?
     package private(set) var dataControl: WaylandProxy<ExtDataControlManagerV1Client>?
     package private(set) var dataDeviceManager: WaylandProxy<WlDataDeviceManagerClient>?
     package private(set) var windowManagement: WaylandProxy<XdgWmBaseClient>?
     package private(set) var dmaBuf: WaylandProxy<ZwpLinuxDmabufV1Client>?
     package private(set) var drmSyncobj: WaylandProxy<WpLinuxDrmSyncobjManagerV1Client>?
     package private(set) var presentation: WaylandProxy<WpPresentationClient>?
+    package private(set) var commitTiming: WaylandProxy<WpCommitTimingManagerV1Client>?
+    /// The clock `wp_presentation` feedback is timed by, once announced.
+    package private(set) var presentationClockID: UInt32?
     package private(set) var idleNotifier: WaylandProxy<ExtIdleNotifierV1Client>?
     package private(set) var alphaModifier: WaylandProxy<WpAlphaModifierV1Client>?
-    package private(set) var dmaBufFormats: [NucleusDesktopDmaBufFormat] = []
+    private var colorManagerProxy: WaylandProxy<WpColorManagerV1Client>?
+    /// The compositor's color manager and what it supports.
+    package private(set) var colorManager: NucleusDesktopColorManager?
+    /// The compositor's default DMA-BUF feedback, most preferred first.
+    package private(set) var dmaBufTranches: [NucleusDesktopDmaBufTranche] = []
     package private(set) var dmaBufMainDevice: UInt64?
     private var dmaBufFeedback: NucleusDesktopDmaBufFeedback?
 
@@ -178,6 +188,16 @@ package final class NucleusDesktopConnection {
                 kind: .cursorShape,
                 at: \.cursorShape),
             singleton(
+                ZwpPointerGesturesV1Client.self,
+                maximumVersion: 3,
+                kind: .pointerGestures,
+                at: \.pointerGestures),
+            singleton(
+                ZwpTabletManagerV2Client.self,
+                maximumVersion: 1,
+                kind: .tablet,
+                at: \.tablet),
+            singleton(
                 ExtDataControlManagerV1Client.self,
                 maximumVersion: 1,
                 kind: .dataControl,
@@ -204,9 +224,14 @@ package final class NucleusDesktopConnection {
                 at: \.drmSyncobj),
             singleton(
                 WpPresentationClient.self,
-                maximumVersion: 2,
+                maximumVersion: 3,
                 kind: .presentationTiming,
                 at: \.presentation),
+            singleton(
+                WpCommitTimingManagerV1Client.self,
+                maximumVersion: 1,
+                kind: .commitTiming,
+                at: \.commitTiming),
             singleton(
                 ExtIdleNotifierV1Client.self,
                 maximumVersion: 2,
@@ -217,6 +242,11 @@ package final class NucleusDesktopConnection {
                 maximumVersion: 1,
                 kind: .alphaModifier,
                 at: \.alphaModifier),
+            singleton(
+                WpColorManagerV1Client.self,
+                maximumVersion: 3,
+                kind: .colorManagement,
+                at: \.colorManagerProxy),
         ]
         guard
             let registry = WaylandRegistry(
@@ -254,6 +284,9 @@ package final class NucleusDesktopConnection {
     ) -> NucleusDesktopCapability? {
         capabilities[kind]
     }
+
+    /// Whether the connection to the compositor closed.
+    package var isCompositorDisconnected: Bool { disconnected }
 
     package func markCompositorDisconnected() {
         guard !disconnected else { return }
@@ -301,8 +334,14 @@ package final class NucleusDesktopConnection {
                 {
                     try? windowManagement.installListener(self)
                 }
+                if kind == .presentationTiming, let presentation = self.presentation {
+                    try? presentation.installListener(self)
+                }
                 if kind == .dmaBuf, let dmaBuf = self.dmaBuf {
                     self.bindDmaBufFeedback(dmaBuf)
+                }
+                if kind == .colorManagement, let proxy = self.colorManagerProxy {
+                    self.colorManager = NucleusDesktopColorManager(proxy: proxy)
                 }
                 self.publishCapability(kind)
                 self.onGlobalChanged?(kind)
@@ -318,9 +357,12 @@ package final class NucleusDesktopConnection {
                     self.seatEventBroker?.detach()
                     self.seatEventBroker = nil
                 }
+                if kind == .colorManagement {
+                    self.colorManager = nil
+                }
                 if kind == .dmaBuf {
                     self.dmaBufFeedback = nil
-                    self.dmaBufFormats = []
+                    self.dmaBufTranches = []
                     self.dmaBufMainDevice = nil
                 }
                 self.withdrawCapability(kind)
@@ -335,8 +377,8 @@ package final class NucleusDesktopConnection {
         else { return }
         let feedback = NucleusDesktopDmaBufFeedback(
             proxy: feedbackProxy,
-            onFormatsChanged: { [weak self] formats in
-                self?.dmaBufFormats = formats
+            onTranchesChanged: { [weak self] tranches in
+                self?.dmaBufTranches = tranches
                 self?.onGlobalChanged?(.dmaBuf)
             },
             onMainDeviceChanged: { [weak self] device in
@@ -422,6 +464,15 @@ extension NucleusDesktopConnection: XdgWmBaseEvents {
 }
 
 @MainActor
+extension NucleusDesktopConnection: WpPresentationEvents {
+    // swift-format-ignore: AlwaysUseLowerCamelCase
+    package func clockId(
+        _ proxy: WaylandBorrowedProxy<WpPresentationClient>, clk_id: UInt32
+    ) {
+        presentationClockID = clk_id
+    }
+}
+
 private final class NucleusDesktopSeatEventBroker: WlSeatEvents {
     private weak var consumer: NucleusDesktopSeat?
     private var capabilities: WlSeatCapability?
@@ -437,6 +488,7 @@ private final class NucleusDesktopSeatEventBroker: WlSeatEvents {
         if let capabilities {
             consumer.bindPointerIfNeeded(capabilities)
             consumer.bindKeyboardIfNeeded(capabilities)
+            consumer.bindTouchIfNeeded(capabilities)
         }
     }
 
@@ -452,6 +504,7 @@ private final class NucleusDesktopSeatEventBroker: WlSeatEvents {
         self.capabilities = capabilities
         consumer?.bindPointerIfNeeded(capabilities)
         consumer?.bindKeyboardIfNeeded(capabilities)
+        consumer?.bindTouchIfNeeded(capabilities)
     }
 
     func name(
@@ -514,3 +567,4 @@ extension NucleusDesktopOutput: WlOutputEvents {
         description: String
     ) {}
 }
+#endif

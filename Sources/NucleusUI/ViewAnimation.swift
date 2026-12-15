@@ -1,7 +1,11 @@
-public import NucleusLayers
-import Tracy
+package import Layers
+internal import TimeConversion
+#if canImport(Tracy)
+internal import Tracy
+#endif
 
-public import enum NucleusTypes.AnimationCurve
+public import NucleusGeometry
+public import NucleusAnimation
 
 /// A view property the compositor can interpolate without invoking main-actor
 /// setters on every frame.
@@ -15,7 +19,7 @@ public enum AnimatableProperty: Sendable, Equatable {
     case scrollOffsetX
     case scrollOffsetY
 
-    package var keyPath: NucleusLayers.LayerAnimationKeyPath {
+    package var keyPath: Layers.LayerAnimationKeyPath {
         switch self {
         case .opacity: .opacity
         case .cornerRadius: .cornerRadius
@@ -31,7 +35,7 @@ public enum AnimatableProperty: Sendable, Equatable {
 
 package enum ViewAnimationOperation: Sendable, Equatable {
     case add(Animation)
-    case remove(NucleusLayers.LayerAnimationKeyPath)
+    case remove(Layers.LayerAnimationKeyPath)
 }
 
 package struct ViewAnimationRequest: Sendable, Equatable {
@@ -42,11 +46,11 @@ package struct ViewAnimationRequest: Sendable, Equatable {
 /// How an animation moves between its endpoints.
 public struct AnimationTiming: Sendable, Equatable {
     public var duration: Double
-    public var curve: NucleusLayers.AnimationCurve
+    public var curve: NucleusAnimation.AnimationCurve
 
     public init(
         duration: Double,
-        curve: NucleusLayers.AnimationCurve = .bezier(.default)
+        curve: NucleusAnimation.AnimationCurve = .bezier(.default)
     ) {
         precondition(
             duration.isFinite && duration >= 0,
@@ -90,7 +94,9 @@ public final class AnimationHandle: ~Sendable {
 
     package private(set) var isPublished = false
     package private(set) var presentationToken: PresentationCompletionToken?
+    #if canImport(Tracy)
     private let startedAt = ContinuousClock.now
+    #endif
     private var cancellation: (@MainActor () -> Void)?
     private var completionCallbacks: [@MainActor (AnimationOutcome) -> Void] = []
 
@@ -138,18 +144,12 @@ public final class AnimationHandle: ~Sendable {
     package func resolve(_ outcome: AnimationOutcome) {
         guard self.outcome == nil else { return }
         self.outcome = outcome
-        let elapsed = startedAt.duration(to: ContinuousClock.now).components
-        let nanoseconds: UInt64
-        if elapsed.seconds < 0 || elapsed.attoseconds < 0 {
-            nanoseconds = 0
-        } else {
-            nanoseconds =
-                UInt64(elapsed.seconds) &* 1_000_000_000
-                &+ UInt64(elapsed.attoseconds / 1_000_000_000)
-        }
+        #if canImport(Tracy)
+        let nanoseconds = saturatingNanoseconds(startedAt.duration(to: ContinuousClock.now))
         Trace.plot(
             "swift.nucleus.animation.completion_latency_ns",
             nanoseconds)
+        #endif
         cancellation = nil
         let callbacks = completionCallbacks
         completionCallbacks.removeAll(keepingCapacity: false)
@@ -374,7 +374,7 @@ extension View {
 
     private func makeAnimationHandle(
         id: UInt64,
-        keyPath: NucleusLayers.LayerAnimationKeyPath,
+        keyPath: Layers.LayerAnimationKeyPath,
         completion: (@MainActor (AnimationOutcome) -> Void)?
     ) -> AnimationHandle {
         precondition(id != 0, "animation id zero is reserved")
@@ -411,7 +411,7 @@ extension View {
 
     private func cancel(
         _ handle: AnimationHandle,
-        keyPath: NucleusLayers.LayerAnimationKeyPath
+        keyPath: Layers.LayerAnimationKeyPath
     ) {
         guard !handle.isFinished else { return }
         guard currentAnimationHandleIDs[keyPath] == handle.id else {
@@ -429,7 +429,7 @@ extension View {
     }
 
     private func removeAnimation(
-        forKeyPath keyPath: NucleusLayers.LayerAnimationKeyPath
+        forKeyPath keyPath: Layers.LayerAnimationKeyPath
     ) {
         let generation = recordMutation(.animation)
         animationRequests[keyPath] = ViewAnimationRequest(
@@ -460,7 +460,7 @@ extension View {
 
     private func animationHandleDidComplete(
         id: UInt64,
-        keyPath: NucleusLayers.LayerAnimationKeyPath
+        keyPath: Layers.LayerAnimationKeyPath
     ) {
         animationHandles[id] = nil
         if currentAnimationHandleIDs[keyPath] == id {

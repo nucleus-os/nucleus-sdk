@@ -1,6 +1,6 @@
-package import NucleusLayers
+package import Layers
 
-internal import struct NucleusTypes.VisualEffect
+internal import struct NucleusComposition.VisualEffect
 
 /// Internal bridge between the AppKit-shaped public API
 /// (`VisualEffectView.Material`, `BlurEffect.Style`, ...) and the

@@ -1,7 +1,8 @@
-public import NucleusTypes
+public import NucleusComposition
+public import NucleusGraphics
 
 /// One side of a `Border`: its width in points and its color.
-public typealias BorderEdge = NucleusTypes.BorderEdge
+public typealias BorderEdge = NucleusComposition.BorderEdge
 
 /// The radius of each of a view's four corners, in points.
 ///
@@ -163,13 +164,10 @@ extension ViewStyle {
         let radii = cornerRadius.fitted(to: rect.size)
 
         if let color = backgroundColor {
-            if radii.isUniform {
-                context.fillRect(rect, color: color, cornerRadius: radii.topLeft)
-            } else {
-                var path = Path()
-                path.addRoundedRect(rect, radii: radii)
-                context.fill(path, with: .color(color))
-            }
+            // The layer masks the backing at presentation. Rounding the fill
+            // here too would multiply edge coverage and bake the model radius
+            // into the backing during corner animations.
+            context.fillRect(rect, color: color, cornerRadius: 0)
         }
 
         guard !border.isEmpty else { return }

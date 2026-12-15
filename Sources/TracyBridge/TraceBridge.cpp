@@ -1,5 +1,7 @@
 #include <TracyBridge/TraceBridge.h>
 
+#include "SystemTraceMarkers.h"
+
 // Tracy's own switch (`-Xcc -DTRACY_ENABLE`) is the single toggle for the whole
 // tracing stack. When it is set, the Tracy client translation unit
 // compiles the instrumentation and defines the ___tracy_* symbols, so this
@@ -197,12 +199,13 @@ const char *internString(const char *bytes, size_t length)
 
 #endif
 
+// Tracing is on when Tracy is compiled in or system trace markers are on.
 extern "C" bool swift_tracy_enabled(void)
 {
 #if SWIFT_TRACY_ENABLED
   return true;
 #else
-  return false;
+  return swift_tracy_markers::enabled();
 #endif
 }
 
@@ -225,6 +228,7 @@ extern "C" SwiftTracyZoneContext swift_tracy_begin_zone(
     uint32_t line,
     uint32_t color)
 {
+  swift_tracy_markers::begin(name, nameLength);
 #if SWIFT_TRACY_ENABLED
   const auto *loc = sourceLocation(
       name,
@@ -255,6 +259,7 @@ extern "C" SwiftTracyZoneContext swift_tracy_begin_zone(
 
 extern "C" void swift_tracy_end_zone(SwiftTracyZoneContext zone)
 {
+  swift_tracy_markers::end();
 #if SWIFT_TRACY_ENABLED
   ___tracy_emit_zone_end(___tracy_c_zone_context{zone.id, zone.active});
 #else
@@ -299,6 +304,7 @@ extern "C" void swift_tracy_set_thread_name(const char *name, size_t nameLength)
 
 extern "C" void swift_tracy_message(const char *text, size_t textLength)
 {
+  swift_tracy_markers::instant(text, textLength);
 #if SWIFT_TRACY_ENABLED
   ___tracy_emit_logString(kTracySeverityInfo, 0, 0, textLength, text);
 #else
@@ -312,6 +318,7 @@ extern "C" void swift_tracy_message_color(
     size_t textLength,
     uint32_t color)
 {
+  swift_tracy_markers::instant(text, textLength);
 #if SWIFT_TRACY_ENABLED
   ___tracy_emit_logString(kTracySeverityInfo, static_cast<int32_t>(color), 0, textLength, text);
 #else
@@ -323,6 +330,8 @@ extern "C" void swift_tracy_message_color(
 
 extern "C" void swift_tracy_plot(const char *name, double value)
 {
+  // atrace counters carry integers only, so a real-valued plot reaches
+  // Tracy alone.
 #if SWIFT_TRACY_ENABLED
   const auto *stableName = internString(name, std::strlen(name));
   if (stableName != nullptr) {
@@ -336,6 +345,7 @@ extern "C" void swift_tracy_plot(const char *name, double value)
 
 extern "C" void swift_tracy_plot_int(const char *name, int64_t value)
 {
+  swift_tracy_markers::counter(name, value);
 #if SWIFT_TRACY_ENABLED
   const auto *stableName = internString(name, std::strlen(name));
   if (stableName != nullptr) {
@@ -349,6 +359,7 @@ extern "C" void swift_tracy_plot_int(const char *name, int64_t value)
 
 extern "C" void swift_tracy_frame_mark_start(const char *name)
 {
+  swift_tracy_markers::asyncBegin(name);
 #if SWIFT_TRACY_ENABLED
   const auto *stableName = internString(name, std::strlen(name));
   if (stableName != nullptr) ___tracy_emit_frame_mark_start(stableName);
@@ -359,6 +370,7 @@ extern "C" void swift_tracy_frame_mark_start(const char *name)
 
 extern "C" void swift_tracy_frame_mark_end(const char *name)
 {
+  swift_tracy_markers::asyncEnd(name);
 #if SWIFT_TRACY_ENABLED
   const auto *stableName = internString(name, std::strlen(name));
   if (stableName != nullptr) ___tracy_emit_frame_mark_end(stableName);
@@ -432,5 +444,78 @@ extern "C" void swift_tracy_gpu_zone(
   (void)end;
   (void)name;
   (void)nameLength;
+#endif
+}
+
+#include <atomic>
+
+extern "C" int swift_tracy_gpu_allocate_context(void)
+{
+  static std::atomic<int> next{0};
+  int context = next.fetch_add(1, std::memory_order_relaxed);
+  return context < 255 ? context : -1;
+}
+
+#if SWIFT_TRACY_ENABLED
+
+#include <map>
+#include <time.h>
+
+namespace {
+
+// One Tracy GPU context per interval track, ticking in CLOCK_MONOTONIC
+// nanoseconds, so an interval's times need no calibration of their own.
+struct IntervalTrack {
+  uint8_t context;
+  uint16_t nextQuery;
+};
+
+std::mutex intervalTracksMutex;
+std::map<std::string, IntervalTrack> intervalTracks;
+
+} // namespace
+
+#endif
+
+extern "C" void swift_tracy_interval(
+    const char *track,
+    size_t trackLength,
+    const char *name,
+    size_t nameLength,
+    uint64_t start,
+    uint64_t end)
+{
+  swift_tracy_markers::interval(track, trackLength, name, nameLength, start, end);
+#if SWIFT_TRACY_ENABLED
+  uint8_t context;
+  uint16_t query;
+  {
+    std::lock_guard<std::mutex> lock(intervalTracksMutex);
+    std::string key(track, trackLength);
+    auto found = intervalTracks.find(key);
+    if (found == intervalTracks.end()) {
+      int allocated = swift_tracy_gpu_allocate_context();
+      if (allocated < 0) return;
+      timespec now{};
+      clock_gettime(CLOCK_MONOTONIC, &now);
+      swift_tracy_gpu_new_context(
+          static_cast<uint8_t>(allocated),
+          static_cast<int64_t>(now.tv_sec) * 1000000000 + now.tv_nsec, 1.0f, track, trackLength);
+      found = intervalTracks.emplace(key, IntervalTrack{static_cast<uint8_t>(allocated), 0}).first;
+    }
+    context = found->second.context;
+    query = found->second.nextQuery;
+    found->second.nextQuery = static_cast<uint16_t>(query + 2);
+  }
+  swift_tracy_gpu_zone(
+      context, query, static_cast<uint16_t>(query + 1), static_cast<int64_t>(start),
+      static_cast<int64_t>(end), name, nameLength);
+#else
+  (void)track;
+  (void)trackLength;
+  (void)name;
+  (void)nameLength;
+  (void)start;
+  (void)end;
 #endif
 }

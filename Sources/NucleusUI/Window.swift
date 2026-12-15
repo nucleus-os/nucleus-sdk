@@ -1,5 +1,5 @@
-internal import NucleusLayers
-public import NucleusTypes
+internal import Layers
+public import NucleusGeometry
 
 public enum WindowRole: Sendable, Equatable {
     case application
@@ -52,8 +52,7 @@ open class Window: Responder, ~Sendable {
     /// implicit `titlebar` `VisualEffectView`. Parenting the titlebar
     /// view into a visible layer tree (for Wayland-managed windows
     /// with server-side decorations) is a separate compositor-side
-    /// concern; see "Server-side decoration backdrop" in
-    /// `docs/backdrop-appkit-redesign.md`.
+    /// concern.
     public var styleMask: WindowStyleMask {
         didSet {
             if styleMask.contains(.titled) != oldValue.contains(.titled) {
@@ -146,11 +145,21 @@ open class Window: Responder, ~Sendable {
         self.title = title
     }
 
+    func releaseRoot(_ view: View) {
+        guard rootView === view else { return }
+        rootView = nil
+        if let controller = contentViewController, controller.rootView === view {
+            if controller.parentWindow === self { controller.parentWindow = nil }
+            contentViewController = nil
+        }
+    }
+
     package func setRootView(_ view: View) {
         precondition(
             view.uiContext === uiContext,
             "a window cannot adopt content from another UIContext")
         let preservesContentViewController = contentViewController?.rootView === view
+        guard rootView !== view else { return }
         if !preservesContentViewController {
             contentViewController?.parentWindow = nil
             contentViewController = nil
@@ -294,6 +303,7 @@ open class Window: Responder, ~Sendable {
             return
         }
         isVisible = visible
+        uiContext.requestFrame()
         if visible {
             contentViewController?.viewWillAppear()
         } else {
@@ -302,6 +312,19 @@ open class Window: Responder, ~Sendable {
     }
 
     // MARK: - First responder
+
+    /// A removed responder cannot veto the end of its window membership.
+    func detachFirstResponder(_ view: View) {
+        guard firstResponder === view else { return }
+        firstResponder = nil
+        _ = view.resignFirstResponder()
+        if let client = view as? any TextInputClient {
+            textInputContext.deactivate(client)
+            if client.hasMarkedText { client.unmarkText() }
+        }
+        view.focusStateDidChange()
+        uiContext.postAccessibilityNotification(AccessibilityNotification(kind: .focus))
+    }
 
     /// Move keyboard focus to `responder`, honouring both sides' refusals.
     ///
@@ -372,11 +395,15 @@ open class Window: Responder, ~Sendable {
 
     package func setKey(_ key: Bool) {
         isKeyWindow = key
+        if !key, let client = textInputContext.activeClient, client.hasMarkedText {
+            client.unmarkText()
+        }
     }
 
     package func setOrderedOut() {
         isVisible = false
         isKeyWindow = false
+        uiContext.requestFrame()
     }
 
     private func syncContentViewFrame() {

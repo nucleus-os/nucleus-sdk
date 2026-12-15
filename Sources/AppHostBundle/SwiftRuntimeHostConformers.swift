@@ -1,0 +1,98 @@
+// The Swift-native runtime host-bundle conformers — context-id allocation, the
+// display-link present-report source, and client surface bind/lifecycle.
+//
+// They are pure logic (an id allocator, a monotonic-clock present report,
+// an identity bind, no-op lifecycle). `nucleus_app_host_bundle_install_production`
+// constructs them directly alongside the `SwiftResourceHost`-backed conformers.
+
+import NucleusComposition
+import NucleusGraphics
+internal import NucleusSynchronization
+
+#if canImport(Glibc)
+import Glibc
+#elseif canImport(Android)
+import Android
+#elseif canImport(Darwin)
+import Darwin
+#endif
+
+// MARK: - Context-id allocation
+
+/// Reserve/release layers context ids, skipping the well-known ids (0, the root
+/// context `1`, the shell-overlay context `62`, and the compositor context `63`)
+/// and reusing released ids. The
+/// protocol is `Sendable`; the compositor drives it single-threaded, but a lock
+/// keeps it correct under the contract.
+final class SwiftContextIDAllocator: ContextIDAllocator {
+    private static let rootContextID: UInt32 = 1
+    private static let shellOverlayContextID: UInt32 = 62
+    private static let compositorContextID: UInt32 = 63
+
+    private struct State {
+        var reserved = Set<UInt32>()
+        var reusable = [UInt32]()
+        var nextReserved: UInt32 = 2
+    }
+
+    private let state = Lock(State())
+
+    private func isWellKnown(_ id: UInt32) -> Bool {
+        id == 0
+            || id == Self.rootContextID
+            || id == Self.shellOverlayContextID
+            || id == Self.compositorContextID
+    }
+
+    func reserve() throws(ContextIDError) -> UInt32 {
+        let reservedID: UInt32? = state.withLock { state in
+            while let id = state.reusable.popLast() {
+                if isWellKnown(id) { continue }
+                if state.reserved.contains(id) { continue }
+                state.reserved.insert(id)
+                return id
+            }
+            while state.nextReserved != 0 {
+                let id = state.nextReserved
+                state.nextReserved =
+                    state.nextReserved == UInt32.max
+                    ? 0 : state.nextReserved &+ 1
+                if isWellKnown(id) { continue }
+                if state.reserved.contains(id) { continue }
+                state.reserved.insert(id)
+                return id
+            }
+            return nil
+        }
+        guard let reservedID else {
+            throw ContextIDError.contextIDExhausted
+        }
+        return reservedID
+    }
+
+    func release(_ id: UInt32) {
+        state.withLock { state in
+            if isWellKnown(id) { return }
+            guard state.reserved.remove(id) != nil else { return }
+            state.reusable.append(id)
+        }
+    }
+}
+
+// MARK: - Client surface bind + lifecycle
+
+/// Identity binder: client surface ids are externally managed, so binding
+/// returns the id unchanged (rejecting 0).
+@MainActor
+final class SwiftClientSurfaceBinder: ClientSurfaceBinder {
+    func bind(clientSurfaceID: UInt64) throws(ClientSurfaceBindError) -> UInt64 {
+        if clientSurfaceID == 0 { throw ClientSurfaceBindError.invalidArgument }
+        return clientSurfaceID
+    }
+}
+
+/// Client surface handles are externally lifetime-managed; retain/release are no-ops.
+final class SwiftClientSurfaceLifecycle: ClientSurfaceLifecycle {
+    func retain(handle: UInt64) {}
+    func release(handle: UInt64) {}
+}

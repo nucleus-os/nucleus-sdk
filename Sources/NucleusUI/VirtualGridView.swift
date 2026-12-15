@@ -1,3 +1,4 @@
+public import NucleusGeometry
 public enum VirtualGridColumns: Sendable, Equatable {
     /// Exactly `count` equal-width columns.
     case fixed(count: Int)
@@ -481,6 +482,18 @@ open class VirtualGridView: ScrollView {
             return row
         }
         return geometry.rowCount - 1
+    }
+
+    override var preparedCoverage: ScrollCoverage {
+        guard let last = materializedRange.last else {
+            return ScrollCoverage(snapshot: snapshotGeneration, top: 0, bottom: 0)
+        }
+        let firstRow = materializedRange.lowerBound / geometry.columnCount
+        let lastRow = last / geometry.columnCount
+        return ScrollCoverage(
+            snapshot: snapshotGeneration,
+            top: offset(forRow: firstRow),
+            bottom: offset(forRow: lastRow) + height(forGridRow: lastRow))
     }
 
     public func visibleItemRange() -> Range<Int> {

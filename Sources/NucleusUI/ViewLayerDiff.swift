@@ -1,9 +1,9 @@
-internal import NucleusLayers
+internal import Layers
 
-internal import enum NucleusTypes.LayerKind
-internal import struct NucleusTypes.Point
-internal import struct NucleusTypes.Rect
-internal import struct NucleusTypes.Size
+internal import enum NucleusComposition.LayerKind
+internal import struct NucleusGeometry.Point
+internal import struct NucleusGeometry.Rect
+internal import struct NucleusGeometry.Size
 
 extension ViewLayerPublisher {
     struct AuthoredPropertyUpdate {
@@ -94,7 +94,7 @@ extension ViewLayerPublisher {
             append(update, domain: .transform)
         }
 
-        var styleUpdate = LayerPropertyUpdate(
+        lazy var styleUpdate = LayerPropertyUpdate(
             actionPolicy: policy(for: .style, snapshot: snapshot)
         )
         var styleChanged = false
@@ -145,6 +145,7 @@ extension ViewLayerPublisher {
             append(styleUpdate, domain: .style)
         }
 
+        guard !authored.isEmpty else { return [] }
         return authored.sorted {
             if $0.generation != $1.generation {
                 return $0.generation < $1.generation
@@ -156,7 +157,7 @@ extension ViewLayerPublisher {
     func policy(
         for domain: ViewDirtyDomain,
         snapshot: ViewLayerSnapshot
-    ) -> NucleusLayers.ActionPolicy {
+    ) -> Layers.ActionPolicy {
         snapshot.actionPolicies[domain] ?? .none
     }
 }

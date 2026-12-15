@@ -8,6 +8,7 @@
 // report the size → the render backend sizes its swapchain and presents (the WSI does the
 // buffer attach + commit). Resizes re-fire onConfigure.
 
+#if os(Linux)
 package import WaylandClientDispatch
 import WaylandProtocolTypes
 
@@ -85,15 +86,21 @@ package struct NucleusDesktopLayerSurfaceConfiguration {
 
 }
 
+/// A shell surface, such as a panel or overlay, placed on a compositor layer over
+/// `zwlr_layer_shell_v1` and anchored to output edges.
 @MainActor
-@safe public final class NucleusDesktopLayerSurface {
+@safe package final class NucleusDesktopLayerSurface {
     package let wlSurface: WaylandProxy<WlSurfaceClient>
     package let layerSurface: WaylandProxy<ZwlrLayerSurfaceV1Client>
     package let config: NucleusDesktopLayerSurfaceConfiguration
     /// The output this panel is on (nil = compositor picks).
     package let output: NucleusDesktopOutput?
+    /// The scale the panel renders at and the logical size its buffer shows
+    /// at. A scale change delivers the last configure again, so the panel
+    /// renders at the new scale.
+    package let scale: NucleusDesktopSurfaceScale
 
-    /// The last configured pixel size (post-scale is applied by the render backend).
+    /// The last configured logical size.
     package private(set) var configuredWidth: UInt32 = 0
     package private(set) var configuredHeight: UInt32 = 0
 
@@ -104,7 +111,6 @@ package struct NucleusDesktopLayerSurfaceConfiguration {
     package var onClosed: (() -> Void)?
 
     private var acked = false
-    private var isDestroyed = false
 
     package init?(
         client: NucleusDesktopConnection, config: NucleusDesktopLayerSurfaceConfiguration,
@@ -126,12 +132,14 @@ package struct NucleusDesktopLayerSurfaceConfiguration {
                 layer: config.layer.protocolValue,
                 namespace: config.namespace)
         else {
-            try? surface.destroy()
             return nil
         }
         self.layerSurface = layerSurface
 
         do {
+            scale = try NucleusDesktopSurfaceScale(
+                client: client, surface: surface,
+                integerScale: { [weak output] in output?.scale ?? 1 })
             try layerSurface.setAnchor(anchor: config.anchor.protocolValue)
             try layerSurface.setSize(
                 width: config.width,
@@ -148,9 +156,11 @@ package struct NucleusDesktopLayerSurfaceConfiguration {
             try layerSurface.installListener(self)
             try surface.commit()
         } catch {
-            try? layerSurface.destroy()
-            try? surface.destroy()
             return nil
+        }
+        scale.onChange = { [weak self] _ in
+            guard let self, acked else { return }
+            onConfigure?(configuredWidth, configuredHeight)
         }
     }
 
@@ -160,15 +170,12 @@ package struct NucleusDesktopLayerSurfaceConfiguration {
         try? wlSurface.commit()
     }
 
+    /// Destroy the layer role now, so the compositor unmaps the surface even
+    /// while something still holds it. Releasing the layer surface does the
+    /// same; the Wayland surface is destroyed with its last owner.
     package func destroy() {
-        guard !isDestroyed else { return }
-        isDestroyed = true
+        scale.destroy()
         try? layerSurface.destroy()
-        try? wlSurface.destroy()
-    }
-
-    isolated deinit {
-        destroy()
     }
 }
 
@@ -219,3 +226,4 @@ extension NucleusDesktopLayerSurface: ZwlrLayerSurfaceV1Events {
         onClosed?()
     }
 }
+#endif

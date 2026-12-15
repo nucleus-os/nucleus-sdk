@@ -1,7 +1,7 @@
-internal import NucleusLayers
+internal import Layers
 
-internal import enum NucleusTypes.LayerAnimationKeyPath
-internal import struct NucleusTypes.Rect
+internal import enum NucleusComposition.LayerAnimationKeyPath
+internal import struct NucleusGeometry.Rect
 
 extension ViewLayerPublisher {
     struct SnapshotRect: Sendable, Equatable {
@@ -69,16 +69,27 @@ extension ViewLayerPublisher {
         var children: [ViewID]?
     }
 
+    struct SiblingReorder {
+        let parentLayer: Layer
+        let desired: [ViewID]
+        let moves: [(viewID: ViewID, index: UInt32)]
+    }
+
     struct TraversalWorkItem {
+        enum Hierarchy {
+            case compare, rebuild, reordered
+        }
+
         var view: View
         var parentViewID: ViewID?
         var rootPlacementID: WindowID?
         var siblingIndex: UInt32
-        var forceSnapshot: Bool
+        var hierarchy: Hierarchy
     }
 
     func appendDirtyViewTrees(
         work: inout [TraversalWorkItem],
+        siblingReorders: inout [SiblingReorder],
         snapshots: inout [ViewLayerSnapshot],
         traversalUpdates: inout [ViewID: TraversalUpdate],
         removalCandidates: inout Set<ViewID>,
@@ -91,9 +102,10 @@ extension ViewLayerPublisher {
             metrics.nodesVisited &+= 1
             let state = visualLayers[view.id]
             let hierarchyChanged =
-                state?.parentViewID != item.parentViewID
+                item.hierarchy == .rebuild
+                || state?.parentViewID != item.parentViewID
                 || state?.rootPlacementID != item.rootPlacementID
-                || state?.siblingIndex != item.siblingIndex
+                || (item.hierarchy != .reordered && state?.siblingIndex != item.siblingIndex)
             let ownChanged =
                 state == nil || state?.dirtyGenerations != view.dirtyGenerations
             let subtreeChanged =
@@ -101,7 +113,7 @@ extension ViewLayerPublisher {
                 || state?.subtreeDirtyGenerations
                     != view.subtreeDirtyGenerations
 
-            guard item.forceSnapshot || hierarchyChanged || ownChanged || subtreeChanged
+            guard hierarchyChanged || ownChanged || subtreeChanged
             else {
                 metrics.cleanSubtreesSkipped &+= 1
                 continue
@@ -133,7 +145,7 @@ extension ViewLayerPublisher {
                 current: view.dirtyGenerations,
                 metrics: &metrics)
 
-            if item.forceSnapshot || hierarchyChanged || ownChanged || state == nil {
+            if hierarchyChanged || ownChanged {
                 snapshots.append(
                     makeSnapshot(
                         view,
@@ -143,7 +155,21 @@ extension ViewLayerPublisher {
                 metrics.snapshotsAuthored &+= 1
             }
 
-            if structureChanged {
+            if let childIDs {
+                // A pure permutation updates every index in the commit delta.
+                // Still visit each child for independent property and subtree edits.
+                var hierarchy = TraversalWorkItem.Hierarchy.rebuild
+                if let state,
+                    let moves = retainedSiblingReorderMoves(from: state.childViewIDs, to: childIDs),
+                    childIDs.allSatisfy({ id in
+                        guard let child = visualLayers[id] else { return false }
+                        return child.parentViewID == view.id && child.rootPlacementID == nil
+                    })
+                {
+                    siblingReorders.append(
+                        SiblingReorder(parentLayer: state.layer, desired: childIDs, moves: moves))
+                    hierarchy = .reordered
+                }
                 for index in view.childViews.indices.reversed() {
                     work.append(
                         TraversalWorkItem(
@@ -151,7 +177,7 @@ extension ViewLayerPublisher {
                             parentViewID: view.id,
                             rootPlacementID: nil,
                             siblingIndex: UInt32(clamping: index),
-                            forceSnapshot: true))
+                            hierarchy: hierarchy))
                 }
                 continue
             }
@@ -173,7 +199,7 @@ extension ViewLayerPublisher {
                         parentViewID: view.id,
                         rootPlacementID: nil,
                         siblingIndex: UInt32(clamping: child.index),
-                        forceSnapshot: false))
+                        hierarchy: .compare))
             }
         }
     }
@@ -191,10 +217,10 @@ extension ViewLayerPublisher {
             view.properties.backdropMaterial ?? view.semanticBackdropMaterial
         let creationFrame = presentation.creationFrame.map {
             SnapshotRect(
-                x: $0.origin.x,
-                y: $0.origin.y,
-                width: $0.size.width,
-                height: $0.size.height)
+                x: $0.x,
+                y: $0.y,
+                width: $0.width,
+                height: $0.height)
         }
         let requests = view.animationRequests.values.sorted {
             if $0.generation != $1.generation {
@@ -211,10 +237,10 @@ extension ViewLayerPublisher {
             rootPlacementID: rootPlacementID,
             siblingIndex: siblingIndex,
             frame: SnapshotRect(
-                x: frame.origin.x,
-                y: frame.origin.y,
-                width: frame.size.width,
-                height: frame.size.height),
+                x: frame.x,
+                y: frame.y,
+                width: frame.width,
+                height: frame.height),
             opacity: view.alphaValue,
             isHidden: view.isHidden,
             boundsOrigin: view.boundsOrigin,
@@ -228,10 +254,10 @@ extension ViewLayerPublisher {
             paintDamage: content.recording.supportsLocalizedDamage
                 ? content.damage.map {
                     SnapshotRect(
-                        x: $0.origin.x,
-                        y: $0.origin.y,
-                        width: $0.size.width,
-                        height: $0.size.height)
+                        x: $0.x,
+                        y: $0.y,
+                        width: $0.width,
+                        height: $0.height)
                 }
                 : nil,
             external: content.external,

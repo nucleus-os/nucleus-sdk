@@ -1,6 +1,8 @@
-package import NucleusLayers
-public import NucleusTypes
-import Tracy
+package import Layers
+public import NucleusGeometry
+#if canImport(Tracy)
+internal import Tracy
+#endif
 
 @MainActor
 public struct WindowHitTestResult {
@@ -26,6 +28,10 @@ public final class WindowScene: ~Sendable {
 
     package let visualContext: Context
     public let uiContext: UIContext
+    /// Continuous input held for the next frame, oldest first.
+    var heldInput: [Event] = []
+    /// When the input dispatched since the last frame occurred.
+    var frameInputTimestamps: [UInt64] = []
     public private(set) var windows: [Window] = []
     public private(set) var keyWindow: Window?
     public private(set) var activationState: SceneActivationState = .background
@@ -49,11 +55,14 @@ public final class WindowScene: ~Sendable {
     private final class CaptureRecord {
         weak var window: Window?
         weak var view: View?
+        /// Where the sequence began, for an ancestor deciding to take it.
+        let startSceneLocation: Point
         var lastSceneLocation: Point
 
         init(window: Window, view: View, lastSceneLocation: Point) {
             self.window = window
             self.view = view
+            self.startSceneLocation = lastSceneLocation
             self.lastSceneLocation = lastSceneLocation
         }
     }
@@ -143,6 +152,7 @@ public final class WindowScene: ~Sendable {
             "a WindowScene cannot adopt a window from another UIContext")
         windows.append(window)
         window.windowScene = self
+        uiContext.requestFrame()
     }
 
     /// Apply a lifecycle transition authored by the platform host.
@@ -169,6 +179,17 @@ public final class WindowScene: ~Sendable {
     /// authored them. A host destroys its protocol surface after this returns.
     public func disconnect() throws(UIError) {
         guard activationState != .disconnected else { return }
+        if uiContext.frameRequestScene === self {
+            uiContext.setFrameRequestHandler(nil)
+            visualContext.paceCommits(requestingFramesWith: nil)
+            do {
+                try visualContext.flushFrame()
+            } catch {
+                throw .invalidArgument(detail: "scene teardown flush failed: \(error)")
+            }
+        }
+        heldInput.removeAll()
+        frameInputTimestamps.removeAll()
         cancelDrag()
         menuPresentation?.sceneDidDisconnect()
         try publisher.invalidate()
@@ -191,6 +212,7 @@ public final class WindowScene: ~Sendable {
         }
         windows.removeAll(keepingCapacity: false)
         activationState = .disconnected
+        accessibilityTree.disconnect()
         let activationCallback = onActivationChange
         onActivationChange = nil
         onCursorChange = nil
@@ -238,6 +260,7 @@ public final class WindowScene: ~Sendable {
         windows.removeAll { $0 === window }
         windows.append(window)
         window.setVisible(true)
+        uiContext.requestFrame()
     }
 
     public func orderOut(_ window: Window) {
@@ -250,6 +273,7 @@ public final class WindowScene: ~Sendable {
 
     public func makeKey(_ window: Window) {
         addWindow(window)
+        guard keyWindow !== window else { return }
         keyWindow?.setKey(false)
         keyWindow = window
         window.setKey(true)
@@ -310,12 +334,16 @@ public final class WindowScene: ~Sendable {
             throw .invalidArgument(
                 detail: "a disconnected WindowScene cannot publish")
         }
+        #if canImport(Tracy)
         let traceZone = Trace.beginZone("nucleus.window_scene.publish", color: Trace.Color.blue)
         defer {
             traceZone.end()
         }
+        #endif
         let displayWindows = windowsForDisplay()
+        #if canImport(Tracy)
         Trace.plot("swift.nucleus.window_scene.windows", UInt64(displayWindows.count))
+        #endif
         let visualContent = try publisher.publish(
             windows: displayWindows,
             includes: windowIncluded
@@ -333,7 +361,7 @@ public final class WindowScene: ~Sendable {
     /// window level. The scene does not know what a placement *is* — only where
     /// it sorts — which is what keeps compositor concepts like hosted client
     /// surfaces out of the UI framework.
-    /// Named distinctly from `publish` so `NucleusUIEmbedder`'s public
+    /// Named distinctly from `publish` so `UIEmbedder`'s public
     /// `publish(placing:includes:)` forwards here rather than shadowing itself.
     /// A same-signature forwarding extension recurses silently — it compiles,
     /// and it dies at run time.
@@ -348,7 +376,9 @@ public final class WindowScene: ~Sendable {
         let displayWindows = windowsForDisplay().filter { window in
             windowIncluded(window) && window.isVisible && window.root != nil
         }
+        #if canImport(Tracy)
         Trace.plot("swift.nucleus.window_scene.windows", UInt64(displayWindows.count))
+        #endif
         let windowContent = try publisher.publish(windows: displayWindows)
         let windowRecords = zip(displayWindows, windowContent).enumerated().map { index, pair in
             PublicationRecord(level: pair.0.level, sequence: index * 2, content: pair.1)
@@ -443,13 +473,34 @@ public final class WindowScene: ~Sendable {
                 captures[key] = nil
                 return .handled
             }
+            if event.type == .pointerDragged || event.type == .touchMoved,
+                let taker = ancestorTakingSequence(
+                    capturedBy: view, in: window, event: event, record: capture)
+            {
+                cancelCapturedSequence(key: key, record: capture)
+                capture.view = taker
+                let hit = WindowHitTestResult(window: window, view: taker)
+                let local = event.relocated { convert($0, toViewIn: hit) }
+                return normalized(taker.deliverEventRoute(local).handling)
+            }
             let hit = WindowHitTestResult(window: window, view: view)
-            let local = convert(event.location, toViewIn: hit)
-            let route = view.deliverEventRoute(event.relocated(to: local))
+            let route = view.deliverEventRoute(
+                event.relocated { convert($0, toViewIn: hit) })
             if eventEndsSequence(event) {
                 captures[key] = nil
             }
             return normalized(route.handling)
+        }
+
+        // The pointer left the scene: the view it was over hears it leave,
+        // and the next arrival enters afresh.
+        if event.type == .pointerExited {
+            if let previous = trackedView {
+                trackedView = nil
+                _ = previous.deliverEvent(event)
+            }
+            updateHover(nil, event: event)
+            return .handled
         }
 
         guard let hit = hitTest(at: event.location) else {
@@ -457,7 +508,7 @@ public final class WindowScene: ~Sendable {
             updateHover(nil, event: event)
             return .notHandled
         }
-        let localEvent = event.relocated(to: convert(event.location, toViewIn: hit))
+        let localEvent = event.relocated { convert($0, toViewIn: hit) }
 
         if event.type == .pointerDragged
             || event.type == .touchMoved,
@@ -489,6 +540,9 @@ public final class WindowScene: ~Sendable {
             updateTrackedView(hit.view, event: localEvent)
             updateHover(hit, event: event)
         }
+        // A host's arrival is the tracking update itself: the view under the
+        // pointer has just been told it entered.
+        if event.type == .pointerEntered { return .handled }
         let route = hit.view.deliverEventRoute(localEvent)
         if eventBeginsSequence(event),
             route.handling != .notHandled,
@@ -535,21 +589,46 @@ public final class WindowScene: ~Sendable {
         let victims = captures.filter(shouldCancel)
         for (key, record) in victims {
             captures[key] = nil
-            guard let window = record.window, let view = record.view else {
-                continue
-            }
-            let hit = WindowHitTestResult(window: window, view: view)
-            let local = convert(record.lastSceneLocation, toViewIn: hit)
-            var event = Event(
-                type: key.kind == .pointer
-                    ? .pointerCancelled
-                    : .touchCancelled,
-                location: local,
-                deviceID: key.deviceID,
-                sequenceID: key.sequenceID)
-            event.activeButtons = []
-            _ = view.deliverEvent(event)
+            cancelCapturedSequence(key: key, record: record)
         }
+    }
+
+    /// Delivers the cancellation of a captured sequence to the view that
+    /// captured it.
+    private func cancelCapturedSequence(key: SequenceKey, record: CaptureRecord) {
+        guard let window = record.window, let view = record.view else { return }
+        let hit = WindowHitTestResult(window: window, view: view)
+        let local = convert(record.lastSceneLocation, toViewIn: hit)
+        var event = Event(
+            type: key.kind == .pointer
+                ? .pointerCancelled
+                : .touchCancelled,
+            location: local,
+            deviceID: key.deviceID,
+            sequenceID: key.sequenceID)
+        event.activeButtons = []
+        _ = view.deliverEvent(event)
+    }
+
+    /// The nearest ancestor of `view` that takes its captured sequence at
+    /// this move, if any.
+    private func ancestorTakingSequence(
+        capturedBy view: View,
+        in window: Window,
+        event: Event,
+        record: CaptureRecord
+    ) -> View? {
+        var node = view.parentView
+        while let ancestor = node {
+            let hit = WindowHitTestResult(window: window, view: ancestor)
+            let local = event.relocated { convert($0, toViewIn: hit) }
+            let start = convert(record.startSceneLocation, toViewIn: hit)
+            if ancestor.shouldTakeCapturedSequence(local, startedAt: start) {
+                return ancestor
+            }
+            node = ancestor.parentView
+        }
+        return nil
     }
 
     private func sequenceKey(for event: Event) -> SequenceKey? {
@@ -654,6 +733,21 @@ public final class WindowScene: ~Sendable {
             }
         }
     }
+
+    /// How bright colors can be on the display the scene is shown on. Colors
+    /// with extended sRGB components above ``DisplayHeadroom/current`` clip
+    /// there; on a standard display that is `1`, standard white. The host
+    /// updates it as the scene moves between displays and as the display's
+    /// headroom changes.
+    public package(set) var displayHeadroom: DisplayHeadroom = .standard {
+        didSet {
+            guard displayHeadroom != oldValue else { return }
+            onDisplayHeadroomChange?(displayHeadroom)
+        }
+    }
+
+    /// Called after the scene's ``displayHeadroom`` changes.
+    public var onDisplayHeadroomChange: (@MainActor (DisplayHeadroom) -> Void)?
 
     /// The area popovers are placed within — the display, in scene coordinates.
     /// Set by the host once the output geometry is known.

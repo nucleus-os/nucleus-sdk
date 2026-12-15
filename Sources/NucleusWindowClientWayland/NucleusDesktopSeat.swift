@@ -8,11 +8,15 @@
 // keycodes, never text.
 //
 // This target deliberately does not import NucleusUI. It resolves native
-// evdev/Wayland values here and emits the process-neutral NucleusTypes record.
+// evdev/Wayland values here and emits the process-neutral application input record.
 
-package import NucleusTypes
-import NucleusWindowClientRuntime
-import NucleusWindowClientXkbC
+#if os(Linux)
+import NucleusGeometry
+import NucleusInput
+package import NucleusApplicationEvents
+internal import NucleusWindowing
+import WindowClientRuntime
+import WindowClientXkbC
 import WaylandClient
 package import WaylandClientDispatch
 import WaylandProtocolTypes
@@ -159,7 +163,7 @@ package protocol NucleusDesktopSeatDelegate: AnyObject {
 /// Binds the seat and its pointer/keyboard, compiles the keymap the compositor
 /// sends, and reports events to a delegate.
 @MainActor
-@safe public final class NucleusDesktopSeat {
+@safe package final class NucleusDesktopSeat {
     package weak var delegate: (any NucleusDesktopSeatDelegate)?
 
     /// Key repeat as the compositor advertises it over `wl_keyboard.repeat_info`.
@@ -177,6 +181,20 @@ package protocol NucleusDesktopSeatDelegate: AnyObject {
     // Retained for the proxies' lifetime: `addListener` borrows its owner.
     private var pointerListener: WindowClientPointerListener?
     private var keyboardListener: WindowClientKeyboardListener?
+    private var touch: WaylandProxy<WlTouchClient>?
+    private var touchListener: WindowClientTouchListener?
+    /// Pinch and hold gestures on the seat's pointer, when the compositor
+    /// offers `zwp_pointer_gestures_v1`.
+    private var pinch: WaylandProxy<ZwpPointerGesturePinchV1Client>?
+    private var hold: WaylandProxy<ZwpPointerGestureHoldV1Client>?
+    private var gestureListener: WindowClientGestureListener?
+    /// The seat's tablets, when the compositor offers `zwp_tablet_manager_v2`.
+    private var tabletSeat: WaylandProxy<ZwpTabletSeatV2Client>?
+    private var tabletListener: WindowClientTabletListener?
+    /// The touch points down, by the compositor's id: the surface each went
+    /// down on, the sequence it began, and where it last was.
+    var touchPoints: [Int32: (surface: UInt, sequence: UInt64, location: Point)] = [:]
+    private var nextTouchSequence: UInt64 = 1
 
     private let xkb: WindowClientXkbRuntime?
 
@@ -189,6 +207,9 @@ package protocol NucleusDesktopSeatDelegate: AnyObject {
     /// gave this client the pointer.
     private var pointerEnterSerial: UInt32 = 0
     private var currentCursor: NucleusDesktopCursorShape = .default_
+    /// The serial of the latest key, button, or touch press. Setting the
+    /// selection must quote one, so the compositor knows the user asked.
+    package private(set) var latestInputSerial: UInt32 = 0
 
     private var modifiers: InputModifierFlags = []
     private var pointerSurface: UInt = 0
@@ -216,6 +237,19 @@ package protocol NucleusDesktopSeatDelegate: AnyObject {
         cursorShapeManager = client.cursorShape
         xkb = WindowClientXkbRuntime()
         guard client.attachSeatConsumer(self) else { return nil }
+        if let manager = client.tablet, let tabletSeat = try? manager.getTabletSeat(seat: seat) {
+            let listener = WindowClientTabletListener(seat: self)
+            if (try? tabletSeat.installListener(listener)) != nil {
+                self.tabletSeat = tabletSeat
+                tabletListener = listener
+            }
+        }
+    }
+
+    /// A new touch sequence's identity, never reused while the seat lives.
+    func beginTouchSequence() -> UInt64 {
+        defer { nextTouchSequence &+= 1 }
+        return nextTouchSequence
     }
 
     private func bindCursorShapeDevice(
@@ -231,8 +265,13 @@ package protocol NucleusDesktopSeatDelegate: AnyObject {
     isolated deinit {
         client.detachSeatConsumer(self)
         try? cursorShapeDevice?.destroy()
+        try? pinch?.destroy()
+        try? hold?.destroy()
         try? pointer?.release()
         try? keyboard?.release()
+        try? touch?.release()
+        tabletListener?.releaseTools()
+        try? tabletSeat?.destroy()
     }
 
     // MARK: - Key repeat
@@ -342,6 +381,63 @@ package protocol NucleusDesktopSeatDelegate: AnyObject {
         delegate?.seat(self, didProduce: event)
     }
 
+    /// Pointer events of the `wl_pointer.frame` in progress, oldest first.
+    private var pointerFrame: [ApplicationInputEvent] = []
+
+    /// Hold a pointer event until its `wl_pointer.frame` ends.
+    func emitPointer(_ event: ApplicationInputEvent) {
+        pointerFrame.append(event)
+    }
+
+    /// The `wl_pointer.frame` ended: its events form one logical event.
+    func endPointerFrame() {
+        let events = Self.groupPointerFrame(pointerFrame)
+        pointerFrame.removeAll(keepingCapacity: true)
+        for event in events { emit(event) }
+    }
+
+    /// The events of one `wl_pointer.frame` as the logical events they
+    /// describe: a frame's scroll on both axes is one scroll carrying both
+    /// deltas, its axis stops are one scroll ending, and its last motion is
+    /// its position. Enter, leave, and buttons keep their order.
+    nonisolated package static func groupPointerFrame(
+        _ events: [ApplicationInputEvent]
+    ) -> [ApplicationInputEvent] {
+        var grouped: [ApplicationInputEvent] = []
+        var scrollIndex: Int?
+        var stopIndex: Int?
+        var motionIndex: Int?
+        for event in events {
+            switch event.kind {
+            case .pointerMotion:
+                if let index = motionIndex {
+                    grouped[index] = event
+                } else {
+                    motionIndex = grouped.count
+                    grouped.append(event)
+                }
+            case .pointerAxis where event.scrollPhase == .ended:
+                if stopIndex == nil {
+                    stopIndex = grouped.count
+                    grouped.append(event)
+                }
+            case .pointerAxis:
+                if let index = scrollIndex {
+                    grouped[index].scrollX += event.scrollX
+                    grouped[index].scrollY += event.scrollY
+                    grouped[index].scrollDetentsX += event.scrollDetentsX
+                    grouped[index].scrollDetentsY += event.scrollDetentsY
+                } else {
+                    scrollIndex = grouped.count
+                    grouped.append(event)
+                }
+            default:
+                grouped.append(event)
+            }
+        }
+        return grouped
+    }
+
     func makeEvent(_ kind: InputEventKind) -> ApplicationInputEvent {
         ApplicationInputEvent(
             kind: kind,
@@ -359,17 +455,69 @@ package protocol NucleusDesktopSeatDelegate: AnyObject {
             if let pointer {
                 try? pointer.installListener(listener)
                 bindCursorShapeDevice(for: pointer)
+                bindGestures(for: pointer)
             }
         } else if !hasPointer, let existing = pointer {
             if let device = cursorShapeDevice {
                 try? device.destroy()
                 cursorShapeDevice = nil
             }
+            try? pinch?.destroy()
+            try? hold?.destroy()
+            pinch = nil
+            hold = nil
+            gestureListener = nil
             try? existing.release()
             pointer = nil
             pointerListener = nil
             pointerEnterSerial = 0
         }
+    }
+
+    /// Pinches and holds on `pointer`. Holds need version 3 of the manager.
+    private func bindGestures(for pointer: WaylandProxy<WlPointerClient>) {
+        guard let manager = client.pointerGestures else { return }
+        let listener = WindowClientGestureListener(seat: self)
+        gestureListener = listener
+        if let pinch = try? manager.getPinchGesture(pointer: pointer) {
+            try? pinch.installListener(listener)
+            self.pinch = pinch
+        }
+        if manager.version >= 3, let hold = try? manager.getHoldGesture(pointer: pointer) {
+            try? hold.installListener(listener)
+            self.hold = hold
+        }
+    }
+
+    func bindTouchIfNeeded(_ capabilities: WlSeatCapability) {
+        let hasTouch = capabilities.contains(.touch)
+        if hasTouch, touch == nil {
+            touch = try? seat.getTouch()
+            let listener = WindowClientTouchListener(seat: self)
+            touchListener = listener
+            if let touch {
+                try? touch.installListener(listener)
+            }
+        } else if !hasTouch, let existing = touch {
+            try? existing.release()
+            touch = nil
+            touchListener = nil
+            cancelTouches()
+        }
+    }
+
+    /// Every touch point ends cancelled: the compositor took the touches,
+    /// or the seat lost its touch device.
+    func cancelTouches() {
+        for (_, point) in touchPoints.sorted(by: { $0.value.sequence < $1.value.sequence }) {
+            var event = makeEvent(.touchCancel)
+            event.surfaceID = surfaceID(point.surface)
+            event.sequenceID = InputSequenceID(rawValue: point.sequence)
+            event.location = point.location
+            event.pointerTool = .finger
+            emit(event)
+        }
+        touchPoints.removeAll()
     }
 
     func bindKeyboardIfNeeded(_ capabilities: WlSeatCapability) {
@@ -456,6 +604,10 @@ package protocol NucleusDesktopSeatDelegate: AnyObject {
         }
     }
 
+    func noteInputSerial(_ serial: UInt32) {
+        if serial != 0 { latestInputSerial = serial }
+    }
+
     func noteDragAuthorization(serial: UInt32) {
         guard serial != 0, pointerSurface != 0 else { return }
         dragAuthorization = NucleusDesktopDragAuthorization(
@@ -532,7 +684,7 @@ package protocol NucleusDesktopSeatDelegate: AnyObject {
         }
     }
 
-    fileprivate func surfaceID(_ rawValue: UInt) -> SurfaceID? {
+    func surfaceID(_ rawValue: UInt) -> SurfaceID? {
         rawValue == 0 ? nil : SurfaceID(rawValue: UInt64(rawValue))
     }
 
@@ -570,8 +722,10 @@ package protocol NucleusDesktopSeatDelegate: AnyObject {
 // these boxes for the proxies' lifetime.
 @MainActor
 final class WindowClientPointerListener: WlPointerEvents {
-    // Unowned: the seat owns this box, so it cannot outlive the seat.
-    private unowned let seat: NucleusDesktopSeat
+    // Weak: the seat's deinit is isolated to the main actor, so a seat
+    // released elsewhere is dead before that deinit releases its proxies, and
+    // an event dispatched in between finds no seat to deliver to.
+    private weak var seat: NucleusDesktopSeat?
 
     init(seat: NucleusDesktopSeat) {
         self.seat = seat
@@ -582,6 +736,7 @@ final class WindowClientPointerListener: WlPointerEvents {
         surface: WaylandBorrowedProxy<WlSurfaceClient>,
         surface_x: Double, surface_y: Double
     ) {
+        guard let seat else { return }
         seat.notePointerSurface(surface.identity)
         seat.notePointerEnterSerial(serial)
         seat.notePointerPosition(x: surface_x, y: surface_y)
@@ -590,16 +745,17 @@ final class WindowClientPointerListener: WlPointerEvents {
         event.location = Point(x: surface_x, y: surface_y)
         event.activeButtons = seat.pointerButtons(seat.currentPointerButtons)
         event.pointerTool = .mouse
-        seat.emit(event)
+        seat.emitPointer(event)
     }
 
     func leave(
         _ proxy: WaylandBorrowedProxy<WlPointerClient>, serial: UInt32,
         surface: WaylandBorrowedProxy<WlSurfaceClient>
     ) {
+        guard let seat else { return }
         var event = seat.makeEvent(.pointerLeave)
         event.surfaceID = seat.surfaceID(surface.identity)
-        seat.emit(event)
+        seat.emitPointer(event)
         seat.clearPointerButtons()
         seat.notePointerSurface(0)
     }
@@ -608,13 +764,14 @@ final class WindowClientPointerListener: WlPointerEvents {
         _ proxy: WaylandBorrowedProxy<WlPointerClient>, time: UInt32, surface_x: Double,
         surface_y: Double
     ) {
+        guard let seat else { return }
         seat.notePointerPosition(x: surface_x, y: surface_y)
         var event = seat.makeEvent(.pointerMotion)
         event.surfaceID = seat.surfaceID(seat.currentPointerSurface)
         event.location = Point(x: surface_x, y: surface_y)
         event.activeButtons = seat.pointerButtons(seat.currentPointerButtons)
         event.pointerTool = .mouse
-        seat.emit(event)
+        seat.emitPointer(event)
     }
 
     /// The pointer's surface-local position changed without the device moving.
@@ -632,6 +789,7 @@ final class WindowClientPointerListener: WlPointerEvents {
         _ proxy: WaylandBorrowedProxy<WlPointerClient>, surface_x: Double,
         surface_y: Double
     ) {
+        guard let seat else { return }
         seat.notePointerPosition(x: surface_x, y: surface_y)
     }
 
@@ -639,10 +797,12 @@ final class WindowClientPointerListener: WlPointerEvents {
         _ proxy: WaylandBorrowedProxy<WlPointerClient>, serial: UInt32,
         time: UInt32, button: UInt32, state: WlPointerButtonState
     ) {
+        guard let seat else { return }
         let pressed = state == .pressed
         seat.notePointerButton(button, pressed: pressed)
         if pressed {
             seat.noteDragAuthorization(serial: serial)
+            seat.noteInputSerial(serial)
         }
         var event = seat.makeEvent(
             pressed ? .pointerButtonDown : .pointerButtonUp)
@@ -653,13 +813,14 @@ final class WindowClientPointerListener: WlPointerEvents {
             y: seat.pointerPosition.y)
         event.activeButtons = seat.pointerButtons(seat.currentPointerButtons)
         event.pointerTool = .mouse
-        seat.emit(event)
+        seat.emitPointer(event)
     }
 
     func axis(
         _ proxy: WaylandBorrowedProxy<WlPointerClient>, time: UInt32,
         axis: WlPointerAxis, value: Double
     ) {
+        guard let seat else { return }
         var event = seat.makeEvent(.pointerAxis)
         event.surfaceID = seat.surfaceID(seat.currentPointerSurface)
         event.location = Point(
@@ -675,15 +836,18 @@ final class WindowClientPointerListener: WlPointerEvents {
         event.scrollDetentsX = seat.pendingAxisDetents.x
         event.scrollDetentsY = seat.pendingAxisDetents.y
         seat.pendingAxisDetents = (0, 0)
-        seat.emit(event)
+        seat.emitPointer(event)
     }
 
-    func frame(_ proxy: WaylandBorrowedProxy<WlPointerClient>) {}
+    func frame(_ proxy: WaylandBorrowedProxy<WlPointerClient>) {
+        seat?.endPointerFrame()
+    }
 
     func axisSource(
         _ proxy: WaylandBorrowedProxy<WlPointerClient>,
         axis_source: WlPointerAxisSource
     ) {
+        guard let seat else { return }
         // A finger or continuous source scrolls smoothly; a wheel is detented.
         seat.noteAxisSource(axis_source.rawValue)
     }
@@ -695,6 +859,7 @@ final class WindowClientPointerListener: WlPointerEvents {
         _ proxy: WaylandBorrowedProxy<WlPointerClient>, time: UInt32,
         axis: WlPointerAxis
     ) {
+        guard let seat else { return }
         var event = seat.makeEvent(.pointerAxis)
         event.surfaceID = seat.surfaceID(seat.currentPointerSurface)
         event.location = Point(
@@ -702,7 +867,7 @@ final class WindowClientPointerListener: WlPointerEvents {
             y: seat.pointerPosition.y)
         event.scrollSource = seat.scrollSource(seat.currentAxisSource)
         event.scrollPhase = .ended
-        seat.emit(event)
+        seat.emitPointer(event)
     }
 
     /// Superseded by `axis_value120` since `wl_pointer` v8, and ignored here:
@@ -718,6 +883,7 @@ final class WindowClientPointerListener: WlPointerEvents {
         _ proxy: WaylandBorrowedProxy<WlPointerClient>,
         axis: WlPointerAxis, value120: Int32
     ) {
+        guard let seat else { return }
         let detents = Double(value120) / 120
         if axis == .verticalScroll {
             seat.pendingAxisDetents.y = detents
@@ -734,7 +900,8 @@ final class WindowClientPointerListener: WlPointerEvents {
 
 @MainActor
 final class WindowClientKeyboardListener: WlKeyboardEvents {
-    private unowned let seat: NucleusDesktopSeat
+    // Weak, as in `WindowClientPointerListener`.
+    private weak var seat: NucleusDesktopSeat?
 
     init(seat: NucleusDesktopSeat) {
         self.seat = seat
@@ -746,6 +913,7 @@ final class WindowClientKeyboardListener: WlKeyboardEvents {
         fd: consuming WaylandClientOwnedFileDescriptor,
         size: UInt32
     ) {
+        guard let seat else { return }
         let descriptor = fd.take()
         seat.applyKeymap(
             format: format, fd: descriptor, size: size)
@@ -756,6 +924,7 @@ final class WindowClientKeyboardListener: WlKeyboardEvents {
         surface: WaylandBorrowedProxy<WlSurfaceClient>,
         keys: WaylandClientArrayView
     ) {
+        guard let seat else { return }
         seat.noteKeyboardSurface(surface.identity)
         var event = seat.makeEvent(.keyboardEnter)
         event.surfaceID = seat.surfaceID(seat.currentKeyboardSurface)
@@ -766,6 +935,7 @@ final class WindowClientKeyboardListener: WlKeyboardEvents {
         _ proxy: WaylandBorrowedProxy<WlKeyboardClient>, serial: UInt32,
         surface: WaylandBorrowedProxy<WlSurfaceClient>
     ) {
+        guard let seat else { return }
         var event = seat.makeEvent(.keyboardLeave)
         event.surfaceID = seat.surfaceID(surface.identity)
         seat.emit(event)
@@ -778,6 +948,8 @@ final class WindowClientKeyboardListener: WlKeyboardEvents {
         _ proxy: WaylandBorrowedProxy<WlKeyboardClient>, serial: UInt32,
         time: UInt32, key: UInt32, state: WlKeyboardKeyState
     ) {
+        guard let seat else { return }
+        if state == .pressed { seat.noteInputSerial(serial) }
         seat.handleKey(
             keycode: key,
             pressed: state == .pressed)
@@ -787,12 +959,15 @@ final class WindowClientKeyboardListener: WlKeyboardEvents {
         _ proxy: WaylandBorrowedProxy<WlKeyboardClient>, serial: UInt32, mods_depressed: UInt32,
         mods_latched: UInt32, mods_locked: UInt32, group: UInt32
     ) {
+        guard let seat else { return }
         seat.updateModifiers(
             depressed: mods_depressed, latched: mods_latched,
             locked: mods_locked, group: group)
     }
 
     func repeatInfo(_ proxy: WaylandBorrowedProxy<WlKeyboardClient>, rate: Int32, delay: Int32) {
+        guard let seat else { return }
         seat.noteRepeatInfo(rate: rate, delay: delay)
     }
 }
+#endif

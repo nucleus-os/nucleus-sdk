@@ -1,8 +1,9 @@
+import NucleusGraphics
 extension View {
     /// Per-view appearance override. `nil` inherits from the nearest ancestor,
     /// then from the owning `UIContext`.
     public var effectiveAppearance: Appearance {
-        var current: View? = self
+        var current: View? = hasAppearanceOverrides ? self : nil
         while let view = current {
             if let appearance = view.appearance {
                 return appearance
@@ -14,7 +15,7 @@ extension View {
 
     /// The palette this view paints under.
     public var effectivePalette: Palette {
-        var current: View? = self
+        var current: View? = hasAppearanceOverrides ? self : nil
         while let view = current {
             if let palette = view.palette { return palette }
             current = view.parentView

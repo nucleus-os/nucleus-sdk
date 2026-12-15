@@ -1,24 +1,25 @@
+#if os(Linux)
 import Glibc
-public import NucleusAppHostProtocols
 public import NucleusWindowClientContracts
 package import WaylandClientDispatch
 
+/// A top-level application window: an `xdg_toplevel` surface on the desktop compositor.
+///
+/// Creating the window sets its title and application ID and commits the empty surface;
+/// the compositor answers with a configure delivered through `onEvent`.
 @MainActor
 public final class NucleusDesktopWindow {
     package let surface: WaylandProxy<WlSurfaceClient>
     fileprivate let xdgSurface: WaylandProxy<XdgSurfaceClient>
     private let toplevel: WaylandProxy<XdgToplevelClient>
     private var alpha: WaylandProxy<WpAlphaModifierSurfaceV1Client>?
-    private var fractionalScale: WaylandProxy<WpFractionalScaleV1Client>?
-    private var viewport: WaylandProxy<WpViewportClient>?
+    private var surfaceScale: NucleusDesktopSurfaceScale?
     private var pendingWidth: Int32 = 0
     private var pendingHeight: Int32 = 0
-    private var presentationFrameCallback: WaylandProxy<WlCallbackClient>?
-    private var presentationFrameCompletion: (@MainActor @Sendable (UInt64) -> Void)?
-    private var presentationFrameTimestamp =
-        NucleusPresentationFrameTimestamp()
     private var closed = false
 
+    /// Receives configures, close requests, and preferred-scale changes from the
+    /// compositor. A configure is acknowledged before it is delivered.
     public var onEvent: ((NucleusDesktopWindowEvent) -> Void)?
 
     init(
@@ -40,14 +41,10 @@ public final class NucleusDesktopWindow {
                 alpha = try alphaModifier.getSurface(
                     surface: surface)
             }
-            // Both exist before the first commit, so the compositor can send
-            // the preferred scale with the initial configure.
-            if let manager = client.fractionalScale, let viewporter = client.viewporter {
-                let fractionalScale = try manager.getFractionalScale(surface: surface)
-                try fractionalScale.installListener(self)
-                self.fractionalScale = fractionalScale
-                viewport = try viewporter.getViewport(surface: surface)
-            }
+            // Bound before the first commit, so the compositor can send the
+            // preferred scale with the initial configure.
+            let surfaceScale = try NucleusDesktopSurfaceScale(client: client, surface: surface)
+            self.surfaceScale = surfaceScale
             try xdgSurface.installListener(self)
             try toplevel.installListener(self)
             try toplevel.setTitle(title: configuration.title)
@@ -56,27 +53,41 @@ public final class NucleusDesktopWindow {
         } catch {
             throw .protocolFailure
         }
+        surfaceScale?.onChange = { [weak self] scale in
+            self?.onEvent?(.preferredScale(scale))
+        }
     }
 
     isolated deinit {}
 
+    /// Destroy the window's toplevel role; the surface itself is destroyed
+    /// when its last owner, such as the swapchain presenting to it, releases
+    /// it. Further calls do nothing.
     public func close() {
         guard !closed else { return }
         closed = true
-        cancelPresentationFrame()
         if let alpha {
             try? alpha.destroy()
             self.alpha = nil
         }
-        try? fractionalScale?.destroy()
-        fractionalScale = nil
-        try? viewport?.destroy()
-        viewport = nil
+        surfaceScale?.destroy()
+        surfaceScale = nil
         try? toplevel.destroy()
         try? xdgSurface.destroy()
-        try? surface.destroy()
     }
 
+    /// Ask to fill the output the window is on, or to leave fullscreen. The
+    /// compositor answers with a configure of the size to draw.
+    package func setFullscreen(_ fullscreen: Bool) throws(WaylandProxyError) {
+        if fullscreen {
+            try toplevel.setFullscreen(output: nil)
+        } else {
+            try toplevel.unsetFullscreen()
+        }
+    }
+
+    /// Declare the window's visible content as the rectangle from the surface origin to
+    /// `width` by `height` logical pixels, and commit. Both must be positive.
     public func setContentGeometry(
         width: Int32,
         height: Int32
@@ -108,10 +119,12 @@ public final class NucleusDesktopWindow {
         width: Int32,
         height: Int32
     ) throws(NucleusDesktopWindowError) {
-        guard let viewport else { throw .capabilityUnavailable }
+        guard let surfaceScale, surfaceScale.showsBuffersAtLogicalSize else {
+            throw .capabilityUnavailable
+        }
         guard width > 0, height > 0 else { throw .protocolFailure }
         do {
-            try viewport.setDestination(width: width, height: height)
+            try surfaceScale.setLogicalSize(width: width, height: height)
         } catch {
             throw .protocolFailure
         }
@@ -150,30 +163,6 @@ public final class NucleusDesktopWindow {
         }
     }
 
-    public func requestPresentationFrame(
-        _ completion: @escaping @MainActor @Sendable (UInt64) -> Void
-    ) throws(NucleusDesktopWindowError) {
-        guard !closed, presentationFrameCallback == nil else {
-            throw .protocolFailure
-        }
-        do {
-            let callback = try surface.frame()
-            try callback.installListener(self)
-            presentationFrameCompletion = completion
-            presentationFrameCallback = callback
-            try surface.commit()
-        } catch {
-            presentationFrameCompletion = nil
-            presentationFrameCallback = nil
-            throw .protocolFailure
-        }
-    }
-
-    public func cancelPresentationFrame() {
-        presentationFrameCompletion = nil
-        presentationFrameCallback = nil
-    }
-
     package func withUnsafeNativeSurface<Result>(
         _ body: (OpaquePointer) throws -> Result
     ) throws -> Result {
@@ -208,38 +197,6 @@ public final class NucleusDesktopWindow {
         onEvent?(.closeRequested)
     }
 
-    // swift-format-ignore: AlwaysUseLowerCamelCase
-    package func done(
-        _ proxy: WaylandBorrowedProxy<WlCallbackClient>,
-        callback_data callbackData: UInt32
-    ) {
-        guard presentationFrameCallback != nil else { return }
-        let completion = presentationFrameCompletion
-        presentationFrameCompletion = nil
-        presentationFrameCallback = nil
-
-        var timestamp = timespec(tv_sec: 0, tv_nsec: 0)
-        let observedNanoseconds =
-            if unsafe clock_gettime(CLOCK_MONOTONIC, &timestamp) == 0 {
-                UInt64(timestamp.tv_sec) * 1_000_000_000
-                    + UInt64(timestamp.tv_nsec)
-            } else {
-                UInt64(callbackData) * 1_000_000
-            }
-        completion?(
-            presentationFrameTimestamp.resolve(
-                protocolMilliseconds: callbackData,
-                observedMonotonicNanoseconds: observedNanoseconds))
-    }
-
-    package func preferredScale(
-        _ proxy: WaylandBorrowedProxy<WpFractionalScaleV1Client>,
-        scale: UInt32
-    ) {
-        guard scale > 0 else { return }
-        onEvent?(.preferredScale(Double(scale) / 120))
-    }
-
     package func configureBounds(
         _ proxy: WaylandBorrowedProxy<XdgToplevelClient>,
         width: Int32,
@@ -252,15 +209,12 @@ public final class NucleusDesktopWindow {
     ) {}
 }
 
-extension NucleusDesktopWindow: NucleusPresentationFrameSource {}
-extension NucleusDesktopWindow:
-    WlCallbackEvents, XdgSurfaceEvents, XdgToplevelEvents,
-    WpFractionalScaleV1Events
-{}
+extension NucleusDesktopWindow: XdgSurfaceEvents, XdgToplevelEvents {}
 
+/// A popup surface, such as a menu, anchored to a rectangle within a parent window.
 @MainActor
 public final class NucleusDesktopPopup {
-    private let surface: WaylandProxy<WlSurfaceClient>
+    package let surface: WaylandProxy<WlSurfaceClient>
     private let xdgSurface: WaylandProxy<XdgSurfaceClient>
     private let popup: WaylandProxy<XdgPopupClient>
     private var pendingGeometry:
@@ -269,6 +223,8 @@ public final class NucleusDesktopPopup {
         ) = (0, 0, 0, 0)
     private var closed = false
 
+    /// Receives the compositor's placement configures and the popup's dismissal. A
+    /// configure is acknowledged before it is delivered.
     public var onEvent: ((NucleusDesktopPopupEvent) -> Void)?
 
     init(
@@ -309,12 +265,13 @@ public final class NucleusDesktopPopup {
 
     isolated deinit {}
 
+    /// Destroy the popup's role; the surface itself is destroyed when its
+    /// last owner releases it. Further calls do nothing.
     public func close() {
         guard !closed else { return }
         closed = true
         try? popup.destroy()
         try? xdgSurface.destroy()
-        try? surface.destroy()
     }
 
     package func withUnsafeNativeSurface<Result>(
@@ -400,3 +357,4 @@ extension NucleusDesktopConnection {
             configuration: configuration)
     }
 }
+#endif

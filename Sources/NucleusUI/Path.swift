@@ -1,4 +1,5 @@
-public import NucleusTypes
+public import NucleusGeometry
+package import NucleusGraphics
 
 #if canImport(Glibc)
 import Glibc
@@ -6,6 +7,10 @@ import Glibc
 import Android
 #elseif canImport(Darwin)
 import Darwin
+#elseif arch(wasm32)
+import WasmLibc
+#elseif os(Windows)
+import CRT
 #endif
 
 /// A `CGPath`-shaped geometry value built from move, line, curve, and arc
