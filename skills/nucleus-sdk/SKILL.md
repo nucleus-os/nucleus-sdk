@@ -28,10 +28,17 @@ handles in callbacks and stored properties.
   bounded log lines. Keep the registration and call `cancel()` to remove
   it. Receivers can overlap and in-flight calls can finish after cancellation.
 
+Use `Shader(sksl:arguments:)` and `.shader(shader, bounds: bounds)` in
+`GraphicsContext.fill` or `stroke` for procedural local-point shading.
+Load the UTF-8 source once from a copied package resource. Bind floating
+point arguments in declaration order. Use `BackdropView(effect:
+.gaussianBlur(sigma: 8))` below controls for a clear within-window filter.
+Use `VisualEffectView` for semantic materials. Call `window.toggleFullScreen()`
+from a gesture and observe `isFullScreen` or `onFullScreenChange` for confirmation.
+
 The API reference is at <https://nucleus-os.github.io/nucleus-sdk/>, one site per published
-version. See <https://github.com/nucleus-os/samples> for controls in UI Basics,
-animation in Pelagia, gestures in Orbit Studio, persistence in Field Notes
-and a GPU renderer in Cutaway. Linux builds the Swift sources and uses
+version. See <https://github.com/nucleus-os/samples> for examples of controls,
+animation, gestures, persistence and GPU rendering. Linux builds the Swift sources and uses
 a Skia artifact bundle. macOS uses prebuilt dynamic XCFrameworks. Read
 the public `.swiftinterface` files for the resolved macOS version.
 
@@ -163,7 +170,7 @@ final class RootView: View {
 Keep a small ring of textures (two or three) per size, drop the ones whose size no longer
 matches after a resize, and drive rendering from `requestFrames`. `present` throws
 `ExternalImageError` when the view has no host, no pixels yet, a size mismatch, or a texture
-from another device. `cutaway`'s `Sources/Cutaway/Cutaway.swift` is the complete pattern.
+from another device. The [samples repository](https://github.com/nucleus-os/samples) shows the complete pattern.
 
 ## GPU basics
 
