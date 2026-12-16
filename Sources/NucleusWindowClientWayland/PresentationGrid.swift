@@ -27,16 +27,23 @@ package struct PresentationGrid: Equatable {
 
     package init() {}
 
-    /// Record a frame's presentation.
+    /// Count a miss only on a steady fixed grid. An earliest possible
+    /// variable refresh or a first target without feedback has no due slot.
+    @discardableResult
     package mutating func presented(
-        at nanoseconds: UInt64, refreshNanoseconds refresh: UInt64, variableRate: Bool
-    ) {
+        at nanoseconds: UInt64, refreshNanoseconds refresh: UInt64, variableRate: Bool,
+        target: FrameTarget? = nil
+    ) -> Bool {
         // Feedback arrives in presentation order; an older one cannot move
         // the grid back.
-        if let lastPresentation, nanoseconds < lastPresentation { return }
+        if let lastPresentation, nanoseconds < lastPresentation { return false }
         lastPresentation = nanoseconds
         refreshNanoseconds = refresh
         self.variableRate = variableRate
+        guard !variableRate, refresh > 0, let target, target.refreshIntervalNanoseconds == refresh,
+            nanoseconds > target.presentationNanoseconds
+        else { return false }
+        return nanoseconds - target.presentationNanoseconds > refresh / 2
     }
 
     /// The target of a frame started by a tick at `now`.
@@ -48,11 +55,10 @@ package struct PresentationGrid: Equatable {
         let refreshes =
             now >= lastPresentation ? (now - lastPresentation) / refreshNanoseconds + 1 : 1
         let presentation = lastPresentation &+ refreshes &* refreshNanoseconds
-        // A Wayland client cannot learn when the compositor latches commits,
-        // so the frame has until one refresh before its presentation.
+        // Presentation feedback does not reveal the compositor's latch deadline.
         return FrameTarget(
             presentationNanoseconds: presentation,
-            deadlineNanoseconds: presentation &- refreshNanoseconds,
+            deadlineNanoseconds: nil,
             refreshIntervalNanoseconds: refreshNanoseconds)
     }
 }
