@@ -5,6 +5,7 @@ import NucleusDiagnostics
 internal import RenderModel
 import SkiaGraphiteBridge
 internal import TimeConversion
+import Tracy
 
 // The top-level per-frame renderer. `FrameDriver.renderFrame` builds a FramePlan
 // from the retained tree, pre-resolves each texture handle to a GPU image, composites
@@ -298,6 +299,8 @@ struct FrameRenderResult {
         if let existing = compiledEffects[handle] {
             return existing.isValid() ? existing : nil
         }
+        let compile = Trace.beginZone("renderer.runtime_effect_compile")
+        defer { compile.end() }
         let sourceBytes = Array(source.sksl.utf8)
         let effect = nucleus.skia.makeRuntimeEffect(sourceBytes.span)
         compiledEffects[handle] = effect
@@ -311,9 +314,8 @@ struct FrameRenderResult {
         compiledEffects[handle] = nil
     }
 
-    /// Reclaim producer cache textures for layers no longer in the retained tree.
-    func collectProducerGarbage(liveLayerIds: Set<UInt64>) {
-        producer.retainOnly(liveLayerIds: liveLayerIds)
+    func evictProducer(layerID: UInt64) {
+        producer.evict(layerId: layerID)
     }
 
     func takeProducerWorkStats() -> ProducerWorkStats {
