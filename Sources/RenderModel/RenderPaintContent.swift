@@ -17,6 +17,20 @@ internal import NucleusSynchronization
 package final class PaintContentStore: Sendable {
     package struct Content: Sendable {
         package let commands: [PaintCommand]
+        private let replay: PaintReplayIndex?
+
+        @MainActor
+        func capture(in storage: SnapshotStorage, into keys: inout [SnapshotStorage.Key]) {
+            storage.buffer(commands, restoration: true, into: &keys)
+            storage.buffer(payload, restoration: true, into: &keys)
+            storage.buffer(imageDependencies, restoration: true, into: &keys)
+            replay?.capture(in: storage, into: &keys)
+        }
+
+        /// Caller includes the antialias fringe in recording-local points.
+        package func commands(intersecting damage: RenderRect) -> [PaintCommand] {
+            replay?.select(commands, in: damage) ?? commands
+        }
         /// Unique image resources referenced by this immutable command list.
         /// The renderer consumes this directly instead of rescanning commands
         /// every frame to infer cache dependencies.
@@ -35,6 +49,7 @@ package final class PaintContentStore: Sendable {
             width: Float, height: Float
         ) {
             self.commands = commands
+            replay = PaintReplayIndex(commands, payload: payload)
             self.imageDependencies = Array(
                 Set(
                     commands.compactMap {
@@ -53,6 +68,30 @@ package final class PaintContentStore: Sendable {
                             payload, offset: command.payloadOffset, length: command.payloadLength)?
                             .colors.contains(where: \.isExtended) == true)
             }
+        }
+    }
+
+    final class Pin: Sendable {
+        let content: Content
+        private let handle: PaintContentHandle
+        private let store: PaintContentStore
+
+        fileprivate init(
+            _ store: PaintContentStore, _ handle: PaintContentHandle, _ content: Content
+        ) {
+            self.store = store
+            self.handle = handle
+            self.content = content
+        }
+
+        deinit { store.release(handle) }
+    }
+
+    func pin(_ handle: PaintContentHandle) -> Pin? {
+        state.withLock {
+            guard let content = $0.entries[handle]?.content else { return nil }
+            $0.entries[handle]!.refs += 1
+            return Pin(self, handle, content)
         }
     }
 
