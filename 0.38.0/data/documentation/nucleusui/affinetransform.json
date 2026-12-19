@@ -1,0 +1,1356 @@
+{
+  "abstract" : [
+    {
+      "text" : "A 2D affine transform, row-major ",
+      "type" : "text"
+    },
+    {
+      "code" : "[a c tx; b d ty; 0 0 1]",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", using the same",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "six scalar vocabulary as ",
+      "type" : "text"
+    },
+    {
+      "code" : "CGAffineTransform",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI15AffineTransformV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "AffineTransform"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "AffineTransform"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "AffineTransform"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "AffineTransform"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "code" : "GraphicsContext",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " records geometry in local coordinates and carries this",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "complete transform on each paint operation. The renderer applies it once,",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "after the backing-pixel scale.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/init(a:b:c:d:tx:ty:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/a",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/b",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/c",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/d",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/isFinite",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/isIdentity",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/tx",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/ty"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/apply(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/concatenating(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/inverted()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/rotated(degrees:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/scaled(x:y:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/translated(x:y:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/identity"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Type-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/rotation(degrees:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/scale(x:y:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/translation(x:y:)"
+      ],
+      "title" : "Type Methods"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/affinetransform"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform": {
+  "abstract" : [
+    {
+      "text" : "A 2D affine transform, row-major ",
+      "type" : "text"
+    },
+    {
+      "code" : "[a c tx; b d ty; 0 0 1]",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", using the same",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "six scalar vocabulary as ",
+      "type" : "text"
+    },
+    {
+      "code" : "CGAffineTransform",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AffineTransform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AffineTransform"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AffineTransform",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/a": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "a"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/a",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "a",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/a"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/apply(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "apply"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/apply(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "apply(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/apply(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/b": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "b"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/b",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "b",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/b"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/c": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "c"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/c",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "c",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/c"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/concatenating(_:)": {
+  "abstract" : [
+    {
+      "code" : "self",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " applied after ",
+      "type" : "text"
+    },
+    {
+      "code" : "other",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " — i.e. ",
+      "type" : "text"
+    },
+    {
+      "code" : "other",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is the outer transform, so",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "successive ",
+      "type" : "text"
+    },
+    {
+      "code" : "translateBy",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "\/",
+      "type" : "text"
+    },
+    {
+      "code" : "scaleBy",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " calls compose in call order.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "concatenating"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AffineTransformV",
+      "text" : "AffineTransform"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AffineTransformV",
+      "text" : "AffineTransform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/concatenating(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "concatenating(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/concatenating(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/d": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "d"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/d",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "d",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/d"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/identity": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "identity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AffineTransformV",
+      "text" : "AffineTransform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/identity",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "identity",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/identity"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/init(a:b:c:d:tx:ty:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "a"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "b"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "c"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "d"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "tx"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "ty"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/init(a:b:c:d:tx:ty:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(a:b:c:d:tx:ty:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/init(a:b:c:d:tx:ty:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/inverted()": {
+  "abstract" : [
+    {
+      "text" : "The inverse, or ",
+      "type" : "text"
+    },
+    {
+      "code" : "nil",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when the transform collapses a dimension.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "inverted"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AffineTransformV",
+      "text" : "AffineTransform"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/inverted()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "inverted()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/inverted()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/isFinite": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isFinite"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/isFinite",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isFinite",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/isfinite"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/isIdentity": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isIdentity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/isIdentity",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isIdentity",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/isidentity"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/rotated(degrees:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rotated"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "degrees"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AffineTransformV",
+      "text" : "AffineTransform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/rotated(degrees:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rotated(degrees:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/rotated(degrees:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/rotation(degrees:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rotation"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "degrees"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AffineTransformV",
+      "text" : "AffineTransform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/rotation(degrees:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rotation(degrees:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/rotation(degrees:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/scale(x:y:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scale"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AffineTransformV",
+      "text" : "AffineTransform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/scale(x:y:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scale(x:y:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/scale(x:y:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/scaled(x:y:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scaled"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AffineTransformV",
+      "text" : "AffineTransform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/scaled(x:y:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scaled(x:y:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/scaled(x:y:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/translated(x:y:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "translated"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AffineTransformV",
+      "text" : "AffineTransform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/translated(x:y:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "translated(x:y:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/translated(x:y:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/translation(x:y:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "translation"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AffineTransformV",
+      "text" : "AffineTransform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/translation(x:y:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "translation(x:y:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/translation(x:y:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/tx": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tx"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/tx",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "tx",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/tx"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/AffineTransform/ty": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ty"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/AffineTransform\/ty",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ty",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/affinetransform\/ty"
+},
+"doc://org.nucleus-os.NucleusUI/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

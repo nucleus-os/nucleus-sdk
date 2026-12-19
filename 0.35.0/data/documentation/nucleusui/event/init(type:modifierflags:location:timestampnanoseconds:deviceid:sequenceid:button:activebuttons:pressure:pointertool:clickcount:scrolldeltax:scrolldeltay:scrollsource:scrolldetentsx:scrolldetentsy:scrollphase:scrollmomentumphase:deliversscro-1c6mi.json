@@ -1,0 +1,1804 @@
+{
+  "abstract" : [
+    {
+      "text" : "Creates an event with independent physical key and text payloads.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Event"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Event\/init(type:modifierFlags:location:timestampNanoseconds:deviceID:sequenceID:button:activeButtons:pressure:pointerTool:clickCount:scrollDeltaX:scrollDeltaY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:scrollMomentumPhase:deliversScrollMomentum:magnification:rotation:keyCode:characters:isARepeat:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI5EventV4type13modifierFlags8location20timestampNanoseconds8deviceID08sequenceK06button13activeButtons8pressure11pointerTool10clickCount12scrollDeltaX0uV1Y0U6Source0U8DetentsX0uX1Y0U5Phase0u8MomentumY0014deliversScrollZ013magnification8rotation7keyCode10characters9isARepeatAcA0C4TypeO_AA0c8ModifierF0V0A8Geometry5PointVs6UInt64VAA011InputDeviceK0VAA013InputSequenceK0VAA13PointerButtonVAA17PointerButtonMaskVSdAA07PointerR0OSiS2dAA06ScrollW0OS2dAA06ScrollY0OA22_SbS2d0A5Input11PhysicalKeyVSSSgSbtcfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "type"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI9EventTypeO",
+        "text" : "EventType"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "modifierFlags"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI18EventModifierFlagsV",
+        "text" : "EventModifierFlags"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "location"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI5Pointa",
+        "text" : "Point"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "timestampNanoseconds"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s6UInt64V",
+        "text" : "UInt64"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "deviceID"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI13InputDeviceIDV",
+        "text" : "InputDeviceID"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "sequenceID"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI15InputSequenceIDV",
+        "text" : "InputSequenceID"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "button"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI13PointerButtonV",
+        "text" : "PointerButton"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "activeButtons"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI17PointerButtonMaskV",
+        "text" : "PointerButtonMask"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "pressure"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "pointerTool"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI11PointerToolO",
+        "text" : "PointerTool"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "clickCount"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollDeltaX"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollDeltaY"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollSource"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI12ScrollSourceO",
+        "text" : "ScrollSource"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollDetentsX"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollDetentsY"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollPhase"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI11ScrollPhaseO",
+        "text" : "ScrollPhase"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollMomentumPhase"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI11ScrollPhaseO",
+        "text" : "ScrollPhase"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "deliversScrollMomentum"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sb",
+        "text" : "Bool"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "magnification"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "rotation"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "keyCode"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:12NucleusInput11PhysicalKeyV",
+        "text" : "PhysicalKey"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "characters"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:SS",
+        "text" : "String"
+      },
+      {
+        "kind" : "text",
+        "text" : "?, "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "isARepeat"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sb",
+        "text" : "Bool"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(type:modifierFlags:location:timestampNanoseconds:deviceID:sequenceID:button:activeButtons:pressure:pointerTool:clickCount:scrollDeltaX:scrollDeltaY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:scrollMomentumPhase:deliversScrollMomentum:magnification:rotation:keyCode:characters:isARepeat:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "type"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/EventType",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI9EventTypeO",
+              "text" : "EventType"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "modifierFlags"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/EventModifierFlags",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI18EventModifierFlagsV",
+              "text" : "EventModifierFlags"
+            },
+            {
+              "kind" : "text",
+              "text" : " = [], "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "location"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Point",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI5Pointa",
+              "text" : "Point"
+            },
+            {
+              "kind" : "text",
+              "text" : " = Point(x: 0, y: 0), "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "timestampNanoseconds"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s6UInt64V",
+              "text" : "UInt64"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "deviceID"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/InputDeviceID",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI13InputDeviceIDV",
+              "text" : "InputDeviceID"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .primary, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "sequenceID"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/InputSequenceID",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI15InputSequenceIDV",
+              "text" : "InputSequenceID"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .primaryPointer, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "button"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/PointerButton",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI13PointerButtonV",
+              "text" : "PointerButton"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .left, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "activeButtons"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/PointerButtonMask",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI17PointerButtonMaskV",
+              "text" : "PointerButtonMask"
+            },
+            {
+              "kind" : "text",
+              "text" : " = [], "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "pressure"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "pointerTool"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/PointerTool",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI11PointerToolO",
+              "text" : "PointerTool"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .unknown, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "clickCount"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollDeltaX"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollDeltaY"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollSource"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollSource",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI12ScrollSourceO",
+              "text" : "ScrollSource"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .unknown, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollDetentsX"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollDetentsY"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollPhase"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollPhase",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI11ScrollPhaseO",
+              "text" : "ScrollPhase"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .none, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollMomentumPhase"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollPhase",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI11ScrollPhaseO",
+              "text" : "ScrollPhase"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .none, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "deliversScrollMomentum"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sb",
+              "text" : "Bool"
+            },
+            {
+              "kind" : "text",
+              "text" : " = false, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "magnification"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "rotation"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "keyCode"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/PhysicalKey",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:12NucleusInput11PhysicalKeyV",
+              "text" : "PhysicalKey"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .unknown, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "characters"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SS",
+              "text" : "String"
+            },
+            {
+              "kind" : "text",
+              "text" : "? = nil, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "isARepeat"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sb",
+              "text" : "Bool"
+            },
+            {
+              "kind" : "text",
+              "text" : " = false)"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/event\/init(type:modifierflags:location:timestampnanoseconds:deviceid:sequenceid:button:activebuttons:pressure:pointertool:clickcount:scrolldeltax:scrolldeltay:scrollsource:scrolldetentsx:scrolldetentsy:scrollphase:scrollmomentumphase:deliversscro-1c6mi"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Event": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Event"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Event",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Event"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Event",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/event"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Event/init(type:modifierFlags:location:timestampNanoseconds:deviceID:sequenceID:button:activeButtons:pressure:pointerTool:clickCount:scrollDeltaX:scrollDeltaY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:scrollMomentumPhase:deliversScrollMomentum:magnification:rotation:keyCode:characters:isARepeat:)": {
+  "abstract" : [
+    {
+      "text" : "Creates an event with independent physical key and text payloads.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "type"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9EventTypeO",
+      "text" : "EventType"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "modifierFlags"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18EventModifierFlagsV",
+      "text" : "EventModifierFlags"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "location"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "timestampNanoseconds"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "deviceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI13InputDeviceIDV",
+      "text" : "InputDeviceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "sequenceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15InputSequenceIDV",
+      "text" : "InputSequenceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "button"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI13PointerButtonV",
+      "text" : "PointerButton"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "activeButtons"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17PointerButtonMaskV",
+      "text" : "PointerButtonMask"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pressure"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pointerTool"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI11PointerToolO",
+      "text" : "PointerTool"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "clickCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollDeltaX"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollDeltaY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollSource"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI12ScrollSourceO",
+      "text" : "ScrollSource"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollDetentsX"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollDetentsY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollPhase"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI11ScrollPhaseO",
+      "text" : "ScrollPhase"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollMomentumPhase"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI11ScrollPhaseO",
+      "text" : "ScrollPhase"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "deliversScrollMomentum"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "magnification"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rotation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "keyCode"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:12NucleusInput11PhysicalKeyV",
+      "text" : "PhysicalKey"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "characters"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "isARepeat"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Event\/init(type:modifierFlags:location:timestampNanoseconds:deviceID:sequenceID:button:activeButtons:pressure:pointerTool:clickCount:scrollDeltaX:scrollDeltaY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:scrollMomentumPhase:deliversScrollMomentum:magnification:rotation:keyCode:characters:isARepeat:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(type:modifierFlags:location:timestampNanoseconds:deviceID:sequenceID:button:activeButtons:pressure:pointerTool:clickCount:scrollDeltaX:scrollDeltaY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:scrollMomentumPhase:deliversScrollMomentum:magnification:rotation:keyCode:characters:isARepeat:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/event\/init(type:modifierflags:location:timestampnanoseconds:deviceid:sequenceid:button:activebuttons:pressure:pointertool:clickcount:scrolldeltax:scrolldeltay:scrollsource:scrolldetentsx:scrolldetentsy:scrollphase:scrollmomentumphase:deliversscro-1c6mi"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/EventModifierFlags": {
+  "abstract" : [
+    {
+      "text" : "Modifier keys held when an event occurred. Corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSEvent.ModifierFlags",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "EventModifierFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/EventModifierFlags",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "EventModifierFlags"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "EventModifierFlags",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/eventmodifierflags"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/EventType": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "EventType"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/EventType",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "EventType"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "EventType",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/eventtype"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/InputDeviceID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InputDeviceID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/InputDeviceID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InputDeviceID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InputDeviceID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/inputdeviceid"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/InputSequenceID": {
+  "abstract" : [
+    {
+      "text" : "Stable for the lifetime of one pointer or touch sequence.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InputSequenceID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/InputSequenceID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InputSequenceID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InputSequenceID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/inputsequenceid"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/PhysicalKey": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PhysicalKey"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/PhysicalKey",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PhysicalKey"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PhysicalKey",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/physicalkey"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Point": {
+  "abstract" : [
+    {
+      "text" : "A position in a view’s coordinate space.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Point",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Point"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Point",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/point"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/PointerButton": {
+  "abstract" : [
+    {
+      "text" : "A pointer button. Platform-neutral: adapters map evdev codes, Wayland button",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "codes, or anything else onto these.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PointerButton"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/PointerButton",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PointerButton"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PointerButton",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/pointerbutton"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/PointerButtonMask": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PointerButtonMask"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/PointerButtonMask",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PointerButtonMask"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PointerButtonMask",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/pointerbuttonmask"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/PointerTool": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PointerTool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/PointerTool",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PointerTool"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PointerTool",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/pointertool"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollPhase": {
+  "abstract" : [
+    {
+      "text" : "Where a scroll or gesture event falls in its touch sequence, after",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSEvent.Phase",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ScrollPhase"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollPhase",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ScrollPhase"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ScrollPhase",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollphase"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollSource": {
+  "abstract" : [
+    {
+      "text" : "An input event, shaped after ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSEvent",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ": one record carrying whichever",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "payload its ",
+      "type" : "text"
+    },
+    {
+      "code" : "type",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " implies.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ScrollSource"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollSource",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ScrollSource"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ScrollSource",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollsource"
+}
+}
+}

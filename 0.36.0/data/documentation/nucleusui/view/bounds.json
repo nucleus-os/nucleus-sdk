@@ -1,0 +1,410 @@
+{
+  "abstract" : [
+    {
+      "text" : "This view’s own coordinate system, mirroring ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSView.bounds",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/bounds"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI4ViewC6bounds0A8Geometry4RectVvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "bounds"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI4Recta",
+        "text" : "Rect"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "bounds"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "bounds"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Rect",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI4Recta",
+              "text" : "Rect"
+            },
+            {
+              "kind" : "text",
+              "text" : " { "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "get"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "set"
+            },
+            {
+              "kind" : "text",
+              "text" : " }"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "discussion",
+          "level" : 2,
+          "text" : "Discussion",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "The size is the frame’s size — a view’s size is its frame’s, and ",
+              "type" : "text"
+            },
+            {
+              "code" : "bounds",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "reports it rather than owning it. The ",
+              "type" : "text"
+            },
+            {
+              "inlineContent" : [
+                {
+                  "text" : "origin",
+                  "type" : "text"
+                }
+              ],
+              "type" : "emphasis"
+            },
+            {
+              "text" : " is this view’s alone: it",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "translates between these coordinates and the view’s contents, so a view",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "with ",
+              "type" : "text"
+            },
+            {
+              "code" : "bounds.origin == (0, 40)",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " shows its contents shifted up by forty",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "points without any child’s ",
+              "type" : "text"
+            },
+            {
+              "code" : "frame",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " changing.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "That separation is the point. ",
+              "type" : "text"
+            },
+            {
+              "code" : "arrange(in:)",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " rewrites child frames on",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "every layout pass, so a scroll offset stored there would be destroyed and",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "have to be re-applied by every container forever. Layout never writes",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "code" : "bounds.origin",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : ", and so stays unaware that scrolling exists.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/view\/bounds"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Rect": {
+  "abstract" : [
+    {
+      "text" : "An axis-aligned rectangle in logical units.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Rect",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Rect"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Rect",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/rect"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "View",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/bounds": {
+  "abstract" : [
+    {
+      "text" : "This view’s own coordinate system, mirroring ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSView.bounds",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bounds"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/bounds",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "bounds",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/bounds"
+}
+}
+}

@@ -1,0 +1,746 @@
+{
+  "abstract" : [
+    {
+      "text" : "Cubic-bezier timing function. Apple ",
+      "type" : "text"
+    },
+    {
+      "code" : "CAMediaTimingFunction",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " layout:",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "two control points in [0, 1] × [0, 1] define the easing curve between",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "(0, 0) and (1, 1). The consumer evaluator solves for ",
+      "type" : "text"
+    },
+    {
+      "code" : "y(t)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " per frame.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:16NucleusAnimation11BezierCurveV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "BezierCurve"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusAnimation"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "BezierCurve"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "BezierCurve"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "BezierCurve"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/init(_:_:_:_:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/p1x",
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/p1y",
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/p2x",
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/p2y"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/default",
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/easeIn",
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/easeInEaseOut",
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/easeOut",
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/linear"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusanimation\/beziercurve"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusAnimation/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusAnimation",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve": {
+  "abstract" : [
+    {
+      "text" : "Cubic-bezier timing function. Apple ",
+      "type" : "text"
+    },
+    {
+      "code" : "CAMediaTimingFunction",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " layout:",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "two control points in [0, 1] × [0, 1] define the easing curve between",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "(0, 0) and (1, 1). The consumer evaluator solves for ",
+      "type" : "text"
+    },
+    {
+      "code" : "y(t)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " per frame.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BezierCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BezierCurve"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BezierCurve",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve/default": {
+  "abstract" : [
+    {
+      "text" : "Apple ",
+      "type" : "text"
+    },
+    {
+      "code" : "CAMediaTimingFunction.default",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " — the implicit-action curve",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "for unconfigured property writes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "`default`"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:16NucleusAnimation11BezierCurveV",
+      "text" : "BezierCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/default",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "default",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve\/default"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve/easeIn": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "easeIn"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:16NucleusAnimation11BezierCurveV",
+      "text" : "BezierCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/easeIn",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "easeIn",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve\/easein"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve/easeInEaseOut": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "easeInEaseOut"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:16NucleusAnimation11BezierCurveV",
+      "text" : "BezierCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/easeInEaseOut",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "easeInEaseOut",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve\/easeineaseout"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve/easeOut": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "easeOut"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:16NucleusAnimation11BezierCurveV",
+      "text" : "BezierCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/easeOut",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "easeOut",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve\/easeout"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve/init(_:_:_:_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "(Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/init(_:_:_:_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(_:_:_:_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve\/init(_:_:_:_:)"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve/linear": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "linear"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:16NucleusAnimation11BezierCurveV",
+      "text" : "BezierCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/linear",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "linear",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve\/linear"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve/p1x": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "p1x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/p1x",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "p1x",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve\/p1x"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve/p1y": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "p1y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/p1y",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "p1y",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve\/p1y"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve/p2x": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "p2x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/p2x",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "p2x",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve\/p2x"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve/p2y": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "p2y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/p2y",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "p2y",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve\/p2y"
+},
+"doc://org.nucleus-os.NucleusAnimation/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusAnimation/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

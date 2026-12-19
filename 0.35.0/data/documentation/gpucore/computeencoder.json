@@ -1,0 +1,1305 @@
+{
+  "abstract" : [
+    {
+      "text" : "Records one compute pass.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUCore14ComputeEncoderV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ComputeEncoder"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUCore"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ComputeEncoder"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "ComputeEncoder"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@frozen"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ComputeEncoder"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "kind" : "genericParameter",
+              "text" : "Device"
+            },
+            {
+              "kind" : "text",
+              "text" : "> "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "where"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Device"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUCore9GPUDeviceP",
+              "text" : "GPUDevice"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Device"
+            },
+            {
+              "kind" : "text",
+              "text" : " : ~Copyable"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/barrier(after:before:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/copy(_:slice:mip:region:to:offset:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/copy(_:slice:mip:to:slice:mip:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/copy(_:to:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/dispatch(_:_:threads:groupSize:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/dispatch2D(_:_:width:height:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/dispatchIndirect(_:_:arguments:offset:groupSize:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/generateMipmaps(_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/setConstants(_:at:)-440ok",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/setConstants(_:at:)-rpz0",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/timestamp(_:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpucore\/computeencoder"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUCore",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputeEncoder": {
+  "abstract" : [
+    {
+      "text" : "Records one compute pass.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ComputeEncoder"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ComputeEncoder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ComputeEncoder",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computeencoder"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputeEncoder/barrier(after:before:)": {
+  "abstract" : [
+    {
+      "text" : "Makes the writes of the earlier dispatches visible to the following ones.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "barrier"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "after"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore6StagesV",
+      "text" : "Stages"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "before"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore6StagesV",
+      "text" : "Stages"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/barrier(after:before:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "barrier(after:before:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computeencoder\/barrier(after:before:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputeEncoder/copy(_:slice:mip:region:to:offset:)": {
+  "abstract" : [
+    {
+      "text" : "Copies a rectangle of one slice and mip into ",
+      "type" : "text"
+    },
+    {
+      "code" : "buffer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " at ",
+      "type" : "text"
+    },
+    {
+      "code" : "offset",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", rows tightly packed",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "(",
+      "type" : "text"
+    },
+    {
+      "code" : "format.rowBytes(width:)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " apart): picking reads the pixels under the cursor this way.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "The buffer holds them once the frame has completed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "copy"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "mip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "region"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureRegionV",
+      "text" : "TextureRegion"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12BufferHandlea",
+      "text" : "BufferHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/copy(_:slice:mip:region:to:offset:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "copy(_:slice:mip:region:to:offset:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computeencoder\/copy(_:slice:mip:region:to:offset:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputeEncoder/copy(_:slice:mip:to:slice:mip:)": {
+  "abstract" : [
+    {
+      "text" : "Copies one slice and mip level into another of the same size and format.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "copy"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "mip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "mip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/copy(_:slice:mip:to:slice:mip:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "copy(_:slice:mip:to:slice:mip:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computeencoder\/copy(_:slice:mip:to:slice:mip:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputeEncoder/copy(_:to:)": {
+  "abstract" : [
+    {
+      "text" : "Copies every slice and mip of ",
+      "type" : "text"
+    },
+    {
+      "code" : "source",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " into ",
+      "type" : "text"
+    },
+    {
+      "code" : "destination",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " (same size, format and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "sample count).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "copy"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/copy(_:to:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "copy(_:to:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computeencoder\/copy(_:to:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputeEncoder/dispatch(_:_:threads:groupSize:)": {
+  "abstract" : [
+    {
+      "text" : "Dispatches enough threadgroups of ",
+      "type" : "text"
+    },
+    {
+      "code" : "groupSize",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " to cover ",
+      "type" : "text"
+    },
+    {
+      "code" : "threads",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " (kernels bounds-check).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "dispatch"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore21ComputePipelineHandlea",
+      "text" : "ComputePipelineHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13ArgumentTableV",
+      "text" : "ArgumentTable"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "threads"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD3V",
+      "text" : "SIMD3"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "groupSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD3V",
+      "text" : "SIMD3"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/dispatch(_:_:threads:groupSize:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "dispatch(_:_:threads:groupSize:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computeencoder\/dispatch(_:_:threads:groupsize:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputeEncoder/dispatch2D(_:_:width:height:)": {
+  "abstract" : [
+    {
+      "text" : "An 8×8 dispatch over a ",
+      "type" : "text"
+    },
+    {
+      "code" : "width",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " × ",
+      "type" : "text"
+    },
+    {
+      "code" : "height",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " image.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "dispatch2D"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore21ComputePipelineHandlea",
+      "text" : "ComputePipelineHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13ArgumentTableV",
+      "text" : "ArgumentTable"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/dispatch2D(_:_:width:height:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "dispatch2D(_:_:width:height:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computeencoder\/dispatch2d(_:_:width:height:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputeEncoder/dispatchIndirect(_:_:arguments:offset:groupSize:)": {
+  "abstract" : [
+    {
+      "text" : "Dispatches the threadgroup counts (three uints) the GPU wrote into ",
+      "type" : "text"
+    },
+    {
+      "code" : "arguments",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " at ",
+      "type" : "text"
+    },
+    {
+      "code" : "offset",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "dispatchIndirect"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore21ComputePipelineHandlea",
+      "text" : "ComputePipelineHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13ArgumentTableV",
+      "text" : "ArgumentTable"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "arguments"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12BufferHandlea",
+      "text" : "BufferHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "groupSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD3V",
+      "text" : "SIMD3"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/dispatchIndirect(_:_:arguments:offset:groupSize:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "dispatchIndirect(_:_:arguments:offset:groupSize:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computeencoder\/dispatchindirect(_:_:arguments:offset:groupsize:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputeEncoder/generateMipmaps(_:)": {
+  "abstract" : [
+    {
+      "text" : "Fills mip levels 1 and up of every slice by filtering down from level 0.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "generateMipmaps"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/generateMipmaps(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "generateMipmaps(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computeencoder\/generatemipmaps(_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputeEncoder/setConstants(_:at:)-440ok": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setConstants"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4SpanV",
+      "text" : "Span"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore14ComputeEncoderVAARi_zrlE12setConstants_2atys4SpanVyqd__G_Sits15BitwiseCopyableRd__lF1TL_qd__mfp",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/setConstants(_:at:)-440ok",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setConstants(_:at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computeencoder\/setconstants(_:at:)-440ok"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputeEncoder/setConstants(_:at:)-rpz0": {
+  "abstract" : [
+    {
+      "text" : "Copies ",
+      "type" : "text"
+    },
+    {
+      "code" : "value",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " into the frame’s upload ring and binds it at buffer ",
+      "type" : "text"
+    },
+    {
+      "code" : "slot",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " for the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "following dispatches.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setConstants"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore14ComputeEncoderVAARi_zrlE12setConstants_2atyqd___Sits15BitwiseCopyableRd__lF1TL_qd__mfp",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/setConstants(_:at:)-rpz0",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setConstants(_:at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computeencoder\/setconstants(_:at:)-rpz0"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputeEncoder/timestamp(_:)": {
+  "abstract" : [
+    {
+      "text" : "Ends the GPU section ",
+      "type" : "text"
+    },
+    {
+      "code" : "label",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ": its time since the previous timestamp is reported in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "passTimings",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "timestamp"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s12StaticStringV",
+      "text" : "StaticString"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputeEncoder\/timestamp(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "timestamp(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computeencoder\/timestamp(_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice": {
+  "abstract" : [
+    {
+      "text" : "A full graphics and compute device with profiling and indirect execution.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GPUDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GPUDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GPUDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice"
+}
+}
+}

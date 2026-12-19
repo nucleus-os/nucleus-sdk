@@ -1,0 +1,509 @@
+{
+  "abstract" : [
+    {
+      "text" : "Finite perspective, depth 0 at ",
+      "type" : "text"
+    },
+    {
+      "code" : "near",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and 1 at ",
+      "type" : "text"
+    },
+    {
+      "code" : "far",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " (used for the local lights’ shadow",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "faces).",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath",
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Matrix4x4"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Matrix4x4\/perspective(fovY:aspect:near:far:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUMath9Matrix4x4V11perspective4fovY6aspect4near3farACyxGx_xxxtFZ",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "static"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "perspective"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "fovY"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUMath9Matrix4x4V6Scalarxmfp",
+        "text" : "Scalar"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "aspect"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUMath9Matrix4x4V6Scalarxmfp",
+        "text" : "Scalar"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "near"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUMath9Matrix4x4V6Scalarxmfp",
+        "text" : "Scalar"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "far"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUMath9Matrix4x4V6Scalarxmfp",
+        "text" : "Scalar"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+        "text" : "Matrix4x4"
+      },
+      {
+        "kind" : "text",
+        "text" : "<"
+      },
+      {
+        "kind" : "typeIdentifier",
+        "text" : "Scalar"
+      },
+      {
+        "kind" : "text",
+        "text" : ">"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUMath"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Type Method",
+    "symbolKind" : "method",
+    "title" : "perspective(fovY:aspect:near:far:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "static"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "perspective"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "fovY"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUMath9Matrix4x4V6Scalarxmfp",
+              "text" : "Scalar"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "aspect"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUMath9Matrix4x4V6Scalarxmfp",
+              "text" : "Scalar"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "near"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUMath9Matrix4x4V6Scalarxmfp",
+              "text" : "Scalar"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "far"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUMath9Matrix4x4V6Scalarxmfp",
+              "text" : "Scalar"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Matrix4x4",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+              "text" : "Matrix4x4"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Scalar"
+            },
+            {
+              "kind" : "text",
+              "text" : ">"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpumath\/matrix4x4\/perspective(fovy:aspect:near:far:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUMath",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Matrix4x4": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Matrix4x4"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Matrix4x4",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Matrix4x4"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Matrix4x4",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/matrix4x4"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Matrix4x4/perspective(fovY:aspect:near:far:)": {
+  "abstract" : [
+    {
+      "text" : "Finite perspective, depth 0 at ",
+      "type" : "text"
+    },
+    {
+      "code" : "near",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and 1 at ",
+      "type" : "text"
+    },
+    {
+      "code" : "far",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " (used for the local lights’ shadow",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "faces).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "perspective"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fovY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V6Scalarxmfp",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "aspect"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V6Scalarxmfp",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "near"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V6Scalarxmfp",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "far"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V6Scalarxmfp",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+      "text" : "Matrix4x4"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Matrix4x4\/perspective(fovY:aspect:near:far:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "perspective(fovY:aspect:near:far:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/matrix4x4\/perspective(fovy:aspect:near:far:)"
+}
+}
+}

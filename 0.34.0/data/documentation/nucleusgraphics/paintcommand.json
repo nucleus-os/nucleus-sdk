@@ -1,0 +1,2438 @@
+{
+  "abstract" : [
+    {
+      "text" : "One paint draw command. Passed as a ",
+      "type" : "text"
+    },
+    {
+      "code" : "Span",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " between Swift modules in the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "same process — there is no serialization and no second implementation, so",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "kind",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is stored as the enum itself rather than a raw discriminant plus a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "lossy accessor.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15NucleusGraphics12PaintCommandV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "PaintCommand"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusGraphics"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "PaintCommand"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "PaintCommand"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "PaintCommand"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Variable-length data (path verbs\/points, gradient stops, effect uniforms)",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "is not inlined here: it rides a parallel payload blob at",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "code" : "payloadOffset ..< payloadOffset + payloadLength",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : ". That split is by",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "inlineContent" : [
+                {
+                  "text" : "lifetime",
+                  "type" : "text"
+                }
+              ],
+              "type" : "emphasis"
+            },
+            {
+              "text" : " — per-frame data goes in the blob, while stable expensive",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "resources (images, text layouts, compiled SkSL) keep handle registrars.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/init(kind:flags:shading:blend:x:y:w:h:radius:strokeWidth:fontSize:alpha:blurSigma:saturation:color:imageHandle:textLayoutHandle:effectHandle:payloadOffset:payloadLength:transformA:transformB:transformC:transformD:transformTX:transformTY:stroke:antialias:evenOddFill:tintsImage:strokeCap:strokeJoin:transform:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/alpha",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/antialias",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/blend",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/blurSigma",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/color",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/effectHandle",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/evenOddFill",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/flags",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/fontSize",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/h",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/hasValidFlags",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/imageHandle",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/kind",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/payloadLength",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/payloadOffset",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/radius",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/saturation",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/shading",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/stroke",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/strokeCap",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/strokeJoin",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/strokeWidth",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/textLayoutHandle",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/tintsImage",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transform",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transformA",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transformB",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transformC",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transformD",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transformTX",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transformTY",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/w",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/x",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/y"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/hasValidPayloadRange(count:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusgraphics\/paintcommand"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusGraphics/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusGraphics",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand": {
+  "abstract" : [
+    {
+      "text" : "One paint draw command. Passed as a ",
+      "type" : "text"
+    },
+    {
+      "code" : "Span",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " between Swift modules in the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "same process — there is no serialization and no second implementation, so",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "kind",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is stored as the enum itself rather than a raw discriminant plus a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "lossy accessor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PaintCommand"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PaintCommand"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintCommand",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/alpha": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "alpha"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/alpha",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "alpha",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/alpha"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/antialias": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "antialias"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/antialias",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "antialias",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/antialias"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/blend": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "blend"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics14PaintBlendModeO",
+      "text" : "PaintBlendMode"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/blend",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "blend",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/blend"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/blurSigma": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "blurSigma"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/blurSigma",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "blurSigma",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/blursigma"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/color": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "color"
+    },
+    {
+      "kind" : "text",
+      "text" : ": NucleusGraphics"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics5ColorV",
+      "text" : "Color"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/color",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "color",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/color"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/effectHandle": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "effectHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/effectHandle",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "effectHandle",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/effecthandle"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/evenOddFill": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "evenOddFill"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/evenOddFill",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "evenOddFill",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/evenoddfill"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/flags": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "flags"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics17PaintCommandFlagsV",
+      "text" : "PaintCommandFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/flags",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "flags",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/flags"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/fontSize": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "fontSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/fontSize",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "fontSize",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/fontsize"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/h": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "h"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/h",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "h",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/h"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/hasValidFlags": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hasValidFlags"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/hasValidFlags",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hasValidFlags",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/hasvalidflags"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/hasValidPayloadRange(count:)": {
+  "abstract" : [
+    {
+      "text" : "Whether the payload slice fits in a blob of ",
+      "type" : "text"
+    },
+    {
+      "code" : "count",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " bytes on this target.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hasValidPayloadRange"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "count"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/hasValidPayloadRange(count:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hasValidPayloadRange(count:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/hasvalidpayloadrange(count:)"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/imageHandle": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "imageHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/imageHandle",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "imageHandle",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/imagehandle"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/init(kind:flags:shading:blend:x:y:w:h:radius:strokeWidth:fontSize:alpha:blurSigma:saturation:color:imageHandle:textLayoutHandle:effectHandle:payloadOffset:payloadLength:transformA:transformB:transformC:transformD:transformTX:transformTY:stroke:antialias:evenOddFill:tintsImage:strokeCap:strokeJoin:transform:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "kind"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics16PaintCommandKindO",
+      "text" : "PaintCommandKind"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "flags"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics17PaintCommandFlagsV",
+      "text" : "PaintCommandFlags"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "shading"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics12PaintShadingO",
+      "text" : "PaintShading"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "blend"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics14PaintBlendModeO",
+      "text" : "PaintBlendMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "w"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "h"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "radius"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "strokeWidth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fontSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "alpha"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "blurSigma"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "saturation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "color"
+    },
+    {
+      "kind" : "text",
+      "text" : ": NucleusGraphics"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics5ColorV",
+      "text" : "Color"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "imageHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "textLayoutHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "effectHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "payloadOffset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "payloadLength"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transformA"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transformB"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transformC"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transformD"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transformTX"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transformTY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "stroke"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "antialias"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "evenOddFill"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "tintsImage"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "strokeCap"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics14PaintStrokeCapO",
+      "text" : "PaintStrokeCap"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "strokeJoin"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics15PaintStrokeJoinO",
+      "text" : "PaintStrokeJoin"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transform"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics14PaintTransformV",
+      "text" : "PaintTransform"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/init(kind:flags:shading:blend:x:y:w:h:radius:strokeWidth:fontSize:alpha:blurSigma:saturation:color:imageHandle:textLayoutHandle:effectHandle:payloadOffset:payloadLength:transformA:transformB:transformC:transformD:transformTX:transformTY:stroke:antialias:evenOddFill:tintsImage:strokeCap:strokeJoin:transform:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(kind:flags:shading:blend:x:y:w:h:radius:strokeWidth:fontSize:alpha:blurSigma:saturation:color:imageHandle:textLayoutHandle:effectHandle:payloadOffset:payloadLength:transformA:transformB:transformC:transformD:transformTX:transformTY:stroke:antialias:evenOddFill:tintsImage:strokeCap:strokeJoin:transform:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/init(kind:flags:shading:blend:x:y:w:h:radius:strokewidth:fontsize:alpha:blursigma:saturation:color:imagehandle:textlayouthandle:effecthandle:payloadoffset:payloadlength:transforma:transformb:transformc:transformd:transformtx:transformty:str-6y1jl"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/kind": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "kind"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics16PaintCommandKindO",
+      "text" : "PaintCommandKind"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/kind",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "kind",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/kind"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/payloadLength": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "payloadLength"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/payloadLength",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "payloadLength",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/payloadlength"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/payloadOffset": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "payloadOffset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/payloadOffset",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "payloadOffset",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/payloadoffset"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/radius": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "radius"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/radius",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "radius",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/radius"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/saturation": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "saturation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/saturation",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "saturation",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/saturation"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/shading": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "shading"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics12PaintShadingO",
+      "text" : "PaintShading"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/shading",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "shading",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/shading"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/stroke": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "stroke"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/stroke",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "stroke",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/stroke"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/strokeCap": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "strokeCap"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics14PaintStrokeCapO",
+      "text" : "PaintStrokeCap"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/strokeCap",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "strokeCap",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/strokecap"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/strokeJoin": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "strokeJoin"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics15PaintStrokeJoinO",
+      "text" : "PaintStrokeJoin"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/strokeJoin",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "strokeJoin",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/strokejoin"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/strokeWidth": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "strokeWidth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/strokeWidth",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "strokeWidth",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/strokewidth"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/textLayoutHandle": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textLayoutHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/textLayoutHandle",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "textLayoutHandle",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/textlayouthandle"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/tintsImage": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tintsImage"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/tintsImage",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "tintsImage",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/tintsimage"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/transform": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transform"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics14PaintTransformV",
+      "text" : "PaintTransform"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transform",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transform",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/transform"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/transformA": {
+  "abstract" : [
+    {
+      "text" : "An affine transform (a, b, c, d, tx, ty), meaningful only with",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : ".hasTransform",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Geometry remains local and the renderer composes this",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "matrix with backing scale.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transformA"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transformA",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transformA",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/transforma"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/transformB": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transformB"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transformB",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transformB",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/transformb"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/transformC": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transformC"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transformC",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transformC",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/transformc"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/transformD": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transformD"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transformD",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transformD",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/transformd"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/transformTX": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transformTX"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transformTX",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transformTX",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/transformtx"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/transformTY": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transformTY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/transformTY",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transformTY",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/transformty"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/w": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "w"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/w",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "w",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/w"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/x": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/x",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "x",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/x"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/y": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/y",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "y",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/y"
+},
+"doc://org.nucleus-os.NucleusGraphics/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusGraphics/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

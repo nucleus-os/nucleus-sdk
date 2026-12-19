@@ -1,0 +1,529 @@
+{
+  "abstract" : [
+    {
+      "text" : "How bright a color can be on a display, as a multiple of standard white.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI15DisplayHeadroomV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "DisplayHeadroom"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "DisplayHeadroom"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "DisplayHeadroom"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "DisplayHeadroom"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "A component of ",
+              "type" : "text"
+            },
+            {
+              "code" : "1",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " in extended sRGB is standard (SDR) white. A display",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "with headroom shows components above ",
+              "type" : "text"
+            },
+            {
+              "code" : "1",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " up to ",
+              "type" : "text"
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom\/current",
+              "isActive" : true,
+              "type" : "reference"
+            },
+            {
+              "text" : " without",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "clipping them; ",
+              "type" : "text"
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom\/potential",
+              "isActive" : true,
+              "type" : "reference"
+            },
+            {
+              "text" : " is the most it can reach, as when the user",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "raises its brightness. A standard display has ",
+              "type" : "text"
+            },
+            {
+              "code" : "1",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " for both.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom\/init(current:potential:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom\/current",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom\/potential"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom\/standard"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/displayheadroom"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/DisplayHeadroom": {
+  "abstract" : [
+    {
+      "text" : "How bright a color can be on a display, as a multiple of standard white.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DisplayHeadroom"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DisplayHeadroom"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DisplayHeadroom",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/displayheadroom"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/DisplayHeadroom/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/displayheadroom\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/DisplayHeadroom/current": {
+  "abstract" : [
+    {
+      "text" : "The largest extended sRGB component the display shows now.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "current"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom\/current",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "current",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/displayheadroom\/current"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/DisplayHeadroom/init(current:potential:)": {
+  "abstract" : [
+    {
+      "text" : "Headroom of ",
+      "type" : "text"
+    },
+    {
+      "code" : "current",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " now and ",
+      "type" : "text"
+    },
+    {
+      "code" : "potential",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " at most. Neither is below",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "1",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", and ",
+      "type" : "text"
+    },
+    {
+      "code" : "potential",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is never below ",
+      "type" : "text"
+    },
+    {
+      "code" : "current",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "current"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "potential"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom\/init(current:potential:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(current:potential:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/displayheadroom\/init(current:potential:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/DisplayHeadroom/potential": {
+  "abstract" : [
+    {
+      "text" : "The largest extended sRGB component the display can show.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "potential"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom\/potential",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "potential",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/displayheadroom\/potential"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/DisplayHeadroom/standard": {
+  "abstract" : [
+    {
+      "text" : "A display without headroom: standard white is its brightest.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "standard"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15DisplayHeadroomV",
+      "text" : "DisplayHeadroom"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/DisplayHeadroom\/standard",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "standard",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/displayheadroom\/standard"
+},
+"doc://org.nucleus-os.NucleusUI/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

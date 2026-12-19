@@ -1,0 +1,1812 @@
+{
+  "abstract" : [
+    {
+      "text" : "The common resource and direct drawing operations of graphics backends.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Render through scoped frame and pass encoders. Check pipeline creation",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "for unsupported formats and shader features.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUCore12RenderDeviceP",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "protocol"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "RenderDevice"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUCore"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "RenderDevice"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Protocol",
+    "symbolKind" : "protocol",
+    "title" : "RenderDevice"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "protocol"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "RenderDevice"
+            },
+            {
+              "kind" : "text",
+              "text" : " : ~Copyable"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherited By",
+      "type" : "inheritedBy"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Associated-Types",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/RenderPass"
+      ],
+      "title" : "Associated Types"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/adapterName"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/beginFrame()",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/beginRender(_:label:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/bind(_:geometry:fragment:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/draw(primitive:vertexCount:instanceCount:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/drawIndexed(primitive:indices:indexType:indexCount:firstIndex:baseVertex:instanceCount:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/endFrame()",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/endRender(_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/frame(_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/makeBuffer(_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/makeRenderPipeline(_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/makeTexture(_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/read(_:offset:into:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/setFrontFace(_:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/setScissor(x:y:width:height:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/setViewport(x:y:width:height:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/waitIdle()",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/write(_:to:offset:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpucore\/renderdevice"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUCore",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice": {
+  "abstract" : [
+    {
+      "text" : "A full graphics and compute device with profiling and indirect execution.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GPUDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GPUDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GPUDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice": {
+  "abstract" : [
+    {
+      "text" : "The common resource and direct drawing operations of graphics backends.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Render through scoped frame and pass encoders. Check pipeline creation",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "for unsupported formats and shader features.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RenderDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RenderDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "RenderDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/RenderPass": {
+  "abstract" : [
+    {
+      "text" : "The backend’s state for one open render pass.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "associatedtype"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RenderPass"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/RenderPass",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "RenderPass",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/renderpass"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/adapterName": {
+  "abstract" : [
+    {
+      "text" : "Driver-reported name of the selected adapter.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "adapterName"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/adapterName",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "adapterName",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/adaptername"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/beginFrame()": {
+  "abstract" : [
+    {
+      "text" : "Waits until a frame slot is free and opens a frame. ",
+      "type" : "text"
+    },
+    {
+      "code" : "frame(_:)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " pairs it with ",
+      "type" : "text"
+    },
+    {
+      "code" : "endFrame",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "beginFrame"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/beginFrame()",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "beginFrame()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/beginframe()"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/beginRender(_:label:)": {
+  "abstract" : [
+    {
+      "text" : "Open a pass using the frame encoder’s attachment description.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "beginRender"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore20RenderPassDescriptorV",
+      "text" : "RenderPassDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "label"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s12StaticStringV",
+      "text" : "StaticString"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/beginRender(_:label:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "beginRender(_:label:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/beginrender(_:label:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/bind(_:geometry:fragment:pass:)": {
+  "abstract" : [
+    {
+      "text" : "Bind the pipeline and each stage’s resources for subsequent draws.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bind"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore20RenderPipelineHandlea",
+      "text" : "RenderPipelineHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "geometry"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13ArgumentTableV",
+      "text" : "ArgumentTable"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fragment"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13ArgumentTableV",
+      "text" : "ArgumentTable"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/bind(_:geometry:fragment:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "bind(_:geometry:fragment:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/bind(_:geometry:fragment:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/draw(primitive:vertexCount:instanceCount:pass:)": {
+  "abstract" : [
+    {
+      "text" : "Draw consecutive vertices for each instance.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "draw"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "primitive"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13PrimitiveTypeO",
+      "text" : "PrimitiveType"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "vertexCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "instanceCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/draw(primitive:vertexCount:instanceCount:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "draw(primitive:vertexCount:instanceCount:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/draw(primitive:vertexcount:instancecount:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/drawIndexed(primitive:indices:indexType:indexCount:firstIndex:baseVertex:instanceCount:pass:)": {
+  "abstract" : [
+    {
+      "text" : "Draw from an index buffer using an element offset and a signed vertex base.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "drawIndexed"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "primitive"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13PrimitiveTypeO",
+      "text" : "PrimitiveType"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "indices"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12BufferHandlea",
+      "text" : "BufferHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "indexType"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9IndexTypeO",
+      "text" : "IndexType"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "indexCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "firstIndex"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "baseVertex"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "instanceCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/drawIndexed(primitive:indices:indexType:indexCount:firstIndex:baseVertex:instanceCount:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "drawIndexed(primitive:indices:indexType:indexCount:firstIndex:baseVertex:instanceCount:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/drawindexed(primitive:indices:indextype:indexcount:firstindex:basevertex:instancecount:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/endFrame()": {
+  "abstract" : [
+    {
+      "text" : "Submit the work recorded in this frame.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "endFrame"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/endFrame()",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "endFrame()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/endframe()"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/endRender(_:)": {
+  "abstract" : [
+    {
+      "text" : "Close the pass before submitting its enclosing frame.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "endRender"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/endRender(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "endRender(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/endrender(_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/frame(_:)": {
+  "abstract" : [
+    {
+      "text" : "Records and submits one frame: waits for a free frame slot, runs ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " with the frame,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "then submits it (also when ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " throws) and presents the surface image it acquired.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "frame"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "Result"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "Failure"
+    },
+    {
+      "kind" : "text",
+      "text" : ">(("
+    },
+    {
+      "kind" : "keyword",
+      "text" : "inout"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore5FrameV",
+      "text" : "Frame"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDevicePAARi_zrlE5frameyqd__qd__AA5FrameVyxGzqd_0_YKXEqd_0_YKs5ErrorRd_0_Ri_d__r0_lF7FailureL_qd_0_mfp",
+      "text" : "Failure"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDevicePAARi_zrlE5frameyqd__qd__AA5FrameVyxGzqd_0_YKXEqd_0_YKs5ErrorRd_0_Ri_d__r0_lF6ResultL_qd__mfp",
+      "text" : "Result"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDevicePAARi_zrlE5frameyqd__qd__AA5FrameVyxGzqd_0_YKXEqd_0_YKs5ErrorRd_0_Ri_d__r0_lF7FailureL_qd_0_mfp",
+      "text" : "Failure"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDevicePAARi_zrlE5frameyqd__qd__AA5FrameVyxGzqd_0_YKXEqd_0_YKs5ErrorRd_0_Ri_d__r0_lF6ResultL_qd__mfp",
+      "text" : "Result"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/frame(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "frame(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/frame(_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/makeBuffer(_:)": {
+  "abstract" : [
+    {
+      "text" : "Allocate a buffer owned by this device.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeBuffer"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore16BufferDescriptorV",
+      "text" : "BufferDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUBuffera",
+      "text" : "GPUBuffer"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/makeBuffer(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "makeBuffer(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/makebuffer(_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/makeRenderPipeline(_:)": {
+  "abstract" : [
+    {
+      "text" : "Compile the shader stages and attachment state for a draw.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeRenderPipeline"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore24RenderPipelineDescriptorV",
+      "text" : "RenderPipelineDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore14RenderPipelinea",
+      "text" : "RenderPipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/makeRenderPipeline(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "makeRenderPipeline(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/makerenderpipeline(_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/makeTexture(_:)": {
+  "abstract" : [
+    {
+      "text" : "Allocate a texture with a supported format, extent and usage.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore17TextureDescriptorV",
+      "text" : "TextureDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/makeTexture(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "makeTexture(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/maketexture(_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/read(_:offset:into:)": {
+  "abstract" : [
+    {
+      "text" : "Copies GPU-written data out of a buffer at byte ",
+      "type" : "text"
+    },
+    {
+      "code" : "offset",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", filling ",
+      "type" : "text"
+    },
+    {
+      "code" : "destination",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Meaningful",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "once the frame that wrote it has completed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "read"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUBuffera",
+      "text" : "GPUBuffer"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "into"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "inout"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s11MutableSpanV",
+      "text" : "MutableSpan"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP4read_6offset4intoyAA11GPUResourceVyAA14BufferResourceOG_Sis11MutableSpanVyqd__Gzts15BitwiseCopyableRd__lF1TL_qd__mfp",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/read(_:offset:into:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "read(_:offset:into:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/read(_:offset:into:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/setFrontFace(_:pass:)": {
+  "abstract" : [
+    {
+      "text" : "Choose the winding that identifies front-facing triangles.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setFrontFace"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore7WindingO",
+      "text" : "Winding"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/setFrontFace(_:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "setFrontFace(_:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/setfrontface(_:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/setScissor(x:y:width:height:pass:)": {
+  "abstract" : [
+    {
+      "text" : "Restrict rasterization to a pixel rectangle.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setScissor"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/setScissor(x:y:width:height:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "setScissor(x:y:width:height:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/setscissor(x:y:width:height:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/setViewport(x:y:width:height:pass:)": {
+  "abstract" : [
+    {
+      "text" : "Map normalized coordinates into the given pixel rectangle.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setViewport"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/setViewport(x:y:width:height:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "setViewport(x:y:width:height:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/setviewport(x:y:width:height:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/waitIdle()": {
+  "abstract" : [
+    {
+      "text" : "Waits for all submitted work.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "waitIdle"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/waitIdle()",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "waitIdle()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/waitidle()"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice/write(_:to:offset:)": {
+  "abstract" : [
+    {
+      "text" : "Copies ",
+      "type" : "text"
+    },
+    {
+      "code" : "values",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " into ",
+      "type" : "text"
+    },
+    {
+      "code" : "buffer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " at byte ",
+      "type" : "text"
+    },
+    {
+      "code" : "offset",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Must not race GPU use of that range.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "write"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4SpanV",
+      "text" : "Span"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP5write_2to6offsetys4SpanVyqd__G_AA11GPUResourceVyAA14BufferResourceOGSits15BitwiseCopyableRd__lF1TL_qd__mfp",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUBuffera",
+      "text" : "GPUBuffer"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice\/write(_:to:offset:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "write(_:to:offset:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice\/write(_:to:offset:)"
+}
+}
+}

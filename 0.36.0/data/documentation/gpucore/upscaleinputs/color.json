@@ -1,0 +1,270 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/color"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUCore13UpscaleInputsV5colorAA9GPUHandleVyAA15TextureResourceOGvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "color"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+        "text" : "TextureHandle"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUCore"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "color"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "color"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/TextureHandle",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+              "text" : "TextureHandle"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpucore\/upscaleinputs\/color"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUCore",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/TextureHandle": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/TextureHandle",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextureHandle"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextureHandle",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/texturehandle"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs": {
+  "abstract" : [
+    {
+      "text" : "One frame’s upscaler inputs. ",
+      "type" : "text"
+    },
+    {
+      "code" : "depth",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is device depth (reversed-Z when ",
+      "type" : "text"
+    },
+    {
+      "code" : "depthReversed",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ");",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "motion",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " holds previous − current position in UV units, scaled to pixels by ",
+      "type" : "text"
+    },
+    {
+      "code" : "motionScale",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ";",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "jitter",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is this frame’s sample offset in input pixels; normals are world-space.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "UpscaleInputs"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "UpscaleInputs"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "UpscaleInputs",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/color": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "color"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/color",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "color",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/color"
+}
+}
+}

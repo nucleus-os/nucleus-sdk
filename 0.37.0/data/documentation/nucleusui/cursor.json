@@ -1,0 +1,711 @@
+{
+  "abstract" : [
+    {
+      "text" : "A pointer shape.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI6CursorO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Cursor"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Cursor"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "Cursor"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Cursor"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "The set is the Wayland cursor-shape vocabulary, which is also the subset of",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "code" : "NSCursor",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " a shell actually uses. These are names, not images: the shell hands",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "the resolved cursor to the compositor, which owns the theme and the pixels.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/s12CaseIterableP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusUI\/SH",
+        "doc:\/\/org.nucleus-os.NucleusUI\/SY",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/arrow",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/crosshair",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/grab",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/grabbing",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/help",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/notAllowed",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/pointingHand",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/resizeLeftRight",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/resizeNorthEastSouthWest",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/resizeNorthWestSouthEast",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/resizeUpDown",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/text",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/wait"
+      ],
+      "title" : "Enumeration Cases"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/shapeName"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/Equatable-Implementations",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/RawRepresentable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/cursor"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/SH": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/SY": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor": {
+  "abstract" : [
+    {
+      "text" : "A pointer shape.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Cursor"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Cursor"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Cursor",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/RawRepresentable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/RawRepresentable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "RawRepresentable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/rawrepresentable-implementations"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/arrow": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "arrow"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/arrow",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.arrow",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/arrow"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/crosshair": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "crosshair"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/crosshair",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.crosshair",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/crosshair"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/grab": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "grab"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/grab",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.grab",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/grab"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/grabbing": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "grabbing"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/grabbing",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.grabbing",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/grabbing"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/help": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "help"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/help",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.help",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/help"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/init(rawvalue:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/notAllowed": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "notAllowed"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/notAllowed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.notAllowed",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/notallowed"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/pointingHand": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "pointingHand"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/pointingHand",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.pointingHand",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/pointinghand"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/resizeLeftRight": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resizeLeftRight"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/resizeLeftRight",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.resizeLeftRight",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/resizeleftright"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/resizeNorthEastSouthWest": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resizeNorthEastSouthWest"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/resizeNorthEastSouthWest",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.resizeNorthEastSouthWest",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/resizenortheastsouthwest"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/resizeNorthWestSouthEast": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resizeNorthWestSouthEast"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/resizeNorthWestSouthEast",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.resizeNorthWestSouthEast",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/resizenorthwestsoutheast"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/resizeUpDown": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resizeUpDown"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/resizeUpDown",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.resizeUpDown",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/resizeupdown"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/shapeName": {
+  "abstract" : [
+    {
+      "text" : "The name to hand a ",
+      "type" : "text"
+    },
+    {
+      "code" : "wp_cursor_shape_device_v1",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " or an X cursor theme.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "shapeName"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/shapeName",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "shapeName",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/shapename"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/text": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/text",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.text",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/text"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Cursor/wait": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "wait"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Cursor\/wait",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.wait",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/cursor\/wait"
+},
+"doc://org.nucleus-os.NucleusUI/s12CaseIterableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s12CaseIterableP",
+  "title" : "Swift.CaseIterable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

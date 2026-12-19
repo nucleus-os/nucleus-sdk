@@ -1,0 +1,410 @@
+{
+  "abstract" : [
+    {
+      "text" : "A part of an app’s window content. Conform a ",
+      "type" : "text"
+    },
+    {
+      "code" : "struct",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and describe your windows in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; compose scenes by returning them from another scene’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/Scene"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:10NucleusApp5SceneP",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "protocol"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Scene"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusApp"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Scene"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Protocol",
+    "symbolKind" : "protocol",
+    "title" : "Scene"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "protocol"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Scene"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/EmptyScene",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowGroup"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforming Types",
+      "type" : "conformingTypes"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Associated-Types",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/Scene\/Body-swift.associatedtype"
+      ],
+      "title" : "Associated Types"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/Scene\/body-8g2hc"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusapp\/scene"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusApp",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/EmptyScene": {
+  "abstract" : [
+    {
+      "text" : "An empty scene — the result of an empty ",
+      "type" : "text"
+    },
+    {
+      "code" : "@SceneBuilder",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " block. Materializes nothing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "EmptyScene"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/EmptyScene",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "EmptyScene"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "EmptyScene",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/emptyscene"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/Scene": {
+  "abstract" : [
+    {
+      "text" : "A part of an app’s window content. Conform a ",
+      "type" : "text"
+    },
+    {
+      "code" : "struct",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and describe your windows in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; compose scenes by returning them from another scene’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Scene"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/Scene",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Scene"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Scene",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scene"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/Scene/Body-swift.associatedtype": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "associatedtype"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Body"
+    },
+    {
+      "kind" : "text",
+      "text" : " : "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp5SceneP",
+      "text" : "Scene"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/Scene\/Body-swift.associatedtype",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "Body",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scene\/body-swift.associatedtype"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/Scene/body-8g2hc": {
+  "abstract" : [
+
+  ],
+  "defaultImplementations" : 1,
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "body"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp5SceneP4BodyQa",
+      "text" : "Body"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/Scene\/body-8g2hc",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "body",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scene\/body-8g2hc"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/WindowGroup": {
+  "abstract" : [
+    {
+      "text" : "A scene presenting a window whose content is ",
+      "type" : "text"
+    },
+    {
+      "code" : "Content",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". The trailing closure builds the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "root view; an optional title names the window.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "WindowGroup"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowGroup",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "WindowGroup"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "WindowGroup",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/windowgroup"
+}
+}
+}

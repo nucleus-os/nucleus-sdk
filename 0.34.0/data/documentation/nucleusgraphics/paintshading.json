@@ -1,0 +1,428 @@
+{
+  "abstract" : [
+    {
+      "text" : "How a draw’s interior is filled. ",
+      "type" : "text"
+    },
+    {
+      "code" : ".color",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " uses the command’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "color",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "rest read their parameters from the payload’s scalar\/color regions, and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : ".effect",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " additionally uses the command’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "effectHandle",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15NucleusGraphics12PaintShadingO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "PaintShading"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusGraphics"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "PaintShading"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "PaintShading"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "PaintShading"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/SH",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading\/color",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading\/effect",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading\/linearGradient",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading\/radialGradient",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading\/sweepGradient"
+      ],
+      "title" : "Enumeration Cases"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusgraphics\/paintshading"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusGraphics/SH": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusGraphics/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusGraphics",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintShading": {
+  "abstract" : [
+    {
+      "text" : "How a draw’s interior is filled. ",
+      "type" : "text"
+    },
+    {
+      "code" : ".color",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " uses the command’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "color",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "rest read their parameters from the payload’s scalar\/color regions, and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : ".effect",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " additionally uses the command’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "effectHandle",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PaintShading"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PaintShading"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintShading",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintshading"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintShading/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintshading\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintShading/color": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "color"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading\/color",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PaintShading.color",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintshading\/color"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintShading/effect": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "effect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading\/effect",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PaintShading.effect",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintshading\/effect"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintShading/linearGradient": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "linearGradient"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading\/linearGradient",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PaintShading.linearGradient",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintshading\/lineargradient"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintShading/radialGradient": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "radialGradient"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading\/radialGradient",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PaintShading.radialGradient",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintshading\/radialgradient"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintShading/sweepGradient": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "sweepGradient"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintShading\/sweepGradient",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PaintShading.sweepGradient",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintshading\/sweepgradient"
+},
+"doc://org.nucleus-os.NucleusGraphics/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusGraphics/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

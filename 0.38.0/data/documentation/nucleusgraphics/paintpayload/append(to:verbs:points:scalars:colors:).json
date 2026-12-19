@@ -1,0 +1,946 @@
+{
+  "abstract" : [
+    {
+      "text" : "Append one command’s variable-length data to ",
+      "type" : "text"
+    },
+    {
+      "code" : "blob",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and return the slice",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "to record on the command. Appending is the only mutation, so offsets of",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "already-written commands never move — which is what makes the command",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "array’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "==",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " a sound re-registration gate. Returns nil without changing",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the blob if the slice cannot be represented or the path is inconsistent.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPayload"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPayload\/append(to:verbs:points:scalars:colors:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15NucleusGraphics12PaintPayloadO6append2to5verbs6points7scalars6colorss6UInt32V6offset_AK6lengthtSgSays5UInt8VGz_SayAA0C8PathVerbOGSaySfGAUSayAA5ColorVGtFZ",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "static"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "append"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "to"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "inout"
+      },
+      {
+        "kind" : "text",
+        "text" : " [Swift"
+      },
+      {
+        "kind" : "text",
+        "text" : "."
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s5UInt8V",
+        "text" : "UInt8"
+      },
+      {
+        "kind" : "text",
+        "text" : "], "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "verbs"
+      },
+      {
+        "kind" : "text",
+        "text" : ": ["
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15NucleusGraphics13PaintPathVerbO",
+        "text" : "PaintPathVerb"
+      },
+      {
+        "kind" : "text",
+        "text" : "], "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "points"
+      },
+      {
+        "kind" : "text",
+        "text" : ": [Swift"
+      },
+      {
+        "kind" : "text",
+        "text" : "."
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sf",
+        "text" : "Float"
+      },
+      {
+        "kind" : "text",
+        "text" : "], "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scalars"
+      },
+      {
+        "kind" : "text",
+        "text" : ": [Swift"
+      },
+      {
+        "kind" : "text",
+        "text" : "."
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sf",
+        "text" : "Float"
+      },
+      {
+        "kind" : "text",
+        "text" : "], "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "colors"
+      },
+      {
+        "kind" : "text",
+        "text" : ": ["
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15NucleusGraphics5ColorV",
+        "text" : "Color"
+      },
+      {
+        "kind" : "text",
+        "text" : "]) -> (offset"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s6UInt32V",
+        "text" : "UInt32"
+      },
+      {
+        "kind" : "text",
+        "text" : ", length"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s6UInt32V",
+        "text" : "UInt32"
+      },
+      {
+        "kind" : "text",
+        "text" : ")?"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusGraphics"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Type Method",
+    "symbolKind" : "method",
+    "title" : "append(to:verbs:points:scalars:colors:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "static"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "append"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "to"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "blob"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "inout"
+            },
+            {
+              "kind" : "text",
+              "text" : " [Swift"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s5UInt8V",
+              "text" : "UInt8"
+            },
+            {
+              "kind" : "text",
+              "text" : "], "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "verbs"
+            },
+            {
+              "kind" : "text",
+              "text" : ": ["
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPathVerb",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15NucleusGraphics13PaintPathVerbO",
+              "text" : "PaintPathVerb"
+            },
+            {
+              "kind" : "text",
+              "text" : "] = [], "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "points"
+            },
+            {
+              "kind" : "text",
+              "text" : ": [Swift"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sf",
+              "text" : "Float"
+            },
+            {
+              "kind" : "text",
+              "text" : "] = [], "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scalars"
+            },
+            {
+              "kind" : "text",
+              "text" : ": [Swift"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sf",
+              "text" : "Float"
+            },
+            {
+              "kind" : "text",
+              "text" : "] = [], "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "colors"
+            },
+            {
+              "kind" : "text",
+              "text" : ": ["
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/Color",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15NucleusGraphics5ColorV",
+              "text" : "Color"
+            },
+            {
+              "kind" : "text",
+              "text" : "] = []) -> (offset"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s6UInt32V",
+              "text" : "UInt32"
+            },
+            {
+              "kind" : "text",
+              "text" : ", length"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s6UInt32V",
+              "text" : "UInt32"
+            },
+            {
+              "kind" : "text",
+              "text" : ")?"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusgraphics\/paintpayload\/append(to:verbs:points:scalars:colors:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusGraphics",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/Color": {
+  "abstract" : [
+    {
+      "text" : "A color, stored in Nucleus’s working space, ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/ColorSpace\/extendedSRGB",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Color"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/Color",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Color"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Color",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/color"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/ColorSpace/extendedSRGB": {
+  "abstract" : [
+    {
+      "text" : "sRGB extended sign-symmetrically beyond ",
+      "type" : "text"
+    },
+    {
+      "code" : "0...1",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ": Nucleus’s working",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "space. Negative components and components above one carry colors",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "outside the sRGB gamut; values above one also carry brightness above",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "standard white.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "extendedSRGB"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics10ColorSpaceV",
+      "text" : "ColorSpace"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/ColorSpace\/extendedSRGB",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "extendedSRGB",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/colorspace\/extendedsrgb"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintPathVerb": {
+  "abstract" : [
+    {
+      "text" : "A path verb. Each consumes a fixed number of floats from the point region:",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "move",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "\/",
+      "type" : "text"
+    },
+    {
+      "code" : "line",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " two, ",
+      "type" : "text"
+    },
+    {
+      "code" : "quad",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " four, ",
+      "type" : "text"
+    },
+    {
+      "code" : "cubic",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " six, ",
+      "type" : "text"
+    },
+    {
+      "code" : "arc",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " six (oval origin, oval",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "size, start\/sweep angles in degrees), ",
+      "type" : "text"
+    },
+    {
+      "code" : "close",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " none. Mirrors",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "nucleus::skia::PathVerb",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Raw values are the byte discriminators encoded in ",
+      "type" : "text"
+    },
+    {
+      "code" : "PaintPayload",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PaintPathVerb"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPathVerb",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PaintPathVerb"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintPathVerb",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintpathverb"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintPayload": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PaintPayload"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPayload",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PaintPayload"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintPayload",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintpayload"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintPayload/append(to:verbs:points:scalars:colors:)": {
+  "abstract" : [
+    {
+      "text" : "Append one command’s variable-length data to ",
+      "type" : "text"
+    },
+    {
+      "code" : "blob",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and return the slice",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "to record on the command. Appending is the only mutation, so offsets of",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "already-written commands never move — which is what makes the command",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "array’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "==",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " a sound re-registration gate. Returns nil without changing",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the blob if the slice cannot be represented or the path is inconsistent.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "append"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "inout"
+    },
+    {
+      "kind" : "text",
+      "text" : " [Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    },
+    {
+      "kind" : "text",
+      "text" : "], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "verbs"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics13PaintPathVerbO",
+      "text" : "PaintPathVerb"
+    },
+    {
+      "kind" : "text",
+      "text" : "], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "points"
+    },
+    {
+      "kind" : "text",
+      "text" : ": [Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : "], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scalars"
+    },
+    {
+      "kind" : "text",
+      "text" : ": [Swift"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : "], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "colors"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics5ColorV",
+      "text" : "Color"
+    },
+    {
+      "kind" : "text",
+      "text" : "]) -> (offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ", length"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPayload\/append(to:verbs:points:scalars:colors:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "append(to:verbs:points:scalars:colors:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintpayload\/append(to:verbs:points:scalars:colors:)"
+}
+}
+}

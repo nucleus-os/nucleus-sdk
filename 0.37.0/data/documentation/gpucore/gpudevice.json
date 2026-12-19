@@ -1,0 +1,3446 @@
+{
+  "abstract" : [
+    {
+      "text" : "A full graphics and compute device with profiling and indirect execution.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUCore9GPUDeviceP",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "protocol"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "GPUDevice"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUCore"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "GPUDevice"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Protocol",
+    "symbolKind" : "protocol",
+    "title" : "GPUDevice"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "protocol"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "GPUDevice"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUCore12RenderDeviceP",
+              "text" : "RenderDevice"
+            },
+            {
+              "kind" : "text",
+              "text" : ", ~Copyable"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Associated-Types",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/ComputePass"
+      ],
+      "title" : "Associated Types"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/lastFrameStats",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/passTimings",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/resolvedTimestampFrame",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/resolvedTimestamps",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/surfaceFormat",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/timestampFrequency"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/acquireSurface()",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/barrier(after:before:pass:)-3q9mp",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/barrier(after:before:pass:)-3ui2z",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/beginCompute(label:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/bind(_:_:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/copy(_:slice:mip:region:to:offset:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/copy(_:slice:mip:to:slice:mip:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/copy(_:to:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/dispatch(groups:groupSize:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/dispatchIndirect(arguments:offset:groupSize:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/drawIndexedIndirect(indices:arguments:offset:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/drawIndirect(arguments:offset:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/drawMesh(threadgroups:objectThreads:meshThreads:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/drawMeshIndirect(arguments:offset:objectThreads:meshThreads:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/endCompute(_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/generateMipmaps(_:pass:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/gpuClockNow()",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/interpolate(_:_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/makeComputePipeline(_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/makeInterpolator(_:upscaler:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/makeSampler(_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/makeTextureTable(_:capacity:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/makeUpscaler(_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/makeView(of:slice:mip:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/popDebugGroup()",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/pushDebugGroup(_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/resizeSurface(width:height:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/setConstants(_:slot:pass:)-5i66s",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/setConstants(_:slot:pass:)-8ebba",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/setConstants(_:stage:slot:pass:)-4y06z",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/setConstants(_:stage:slot:pass:)-877op",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/setEntry(_:of:to:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/timestamp(_:pass:)-9pw92",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/timestamp(_:pass:)-outv",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/upscale(_:_:)",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/write(_:to:slice:mip:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpucore\/gpudevice"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUCore",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice": {
+  "abstract" : [
+    {
+      "text" : "A full graphics and compute device with profiling and indirect execution.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GPUDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GPUDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GPUDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/ComputePass": {
+  "abstract" : [
+    {
+      "text" : "The backend’s state for one open compute pass (Metal: its command encoder).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "associatedtype"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ComputePass"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/ComputePass",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "ComputePass",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/computepass"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/acquireSurface()": {
+  "abstract" : [
+    {
+      "text" : "The surface image for this frame, if the device presents to one.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "acquireSurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/acquireSurface()",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "acquireSurface()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/acquiresurface()"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/barrier(after:before:pass:)-3q9mp": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "barrier"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "after"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore6StagesV",
+      "text" : "Stages"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "before"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore6StagesV",
+      "text" : "Stages"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/barrier(after:before:pass:)-3q9mp",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "barrier(after:before:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/barrier(after:before:pass:)-3q9mp"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/barrier(after:before:pass:)-3ui2z": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "barrier"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "after"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore6StagesV",
+      "text" : "Stages"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "before"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore6StagesV",
+      "text" : "Stages"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/barrier(after:before:pass:)-3ui2z",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "barrier(after:before:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/barrier(after:before:pass:)-3ui2z"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/beginCompute(label:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "beginCompute"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "label"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s12StaticStringV",
+      "text" : "StaticString"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/beginCompute(label:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "beginCompute(label:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/begincompute(label:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/bind(_:_:pass:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bind"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore21ComputePipelineHandlea",
+      "text" : "ComputePipelineHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13ArgumentTableV",
+      "text" : "ArgumentTable"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/bind(_:_:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "bind(_:_:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/bind(_:_:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/copy(_:slice:mip:region:to:offset:pass:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "copy"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "mip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "region"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureRegionV",
+      "text" : "TextureRegion"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12BufferHandlea",
+      "text" : "BufferHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/copy(_:slice:mip:region:to:offset:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "copy(_:slice:mip:region:to:offset:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/copy(_:slice:mip:region:to:offset:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/copy(_:slice:mip:to:slice:mip:pass:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "copy"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "mip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "mip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/copy(_:slice:mip:to:slice:mip:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "copy(_:slice:mip:to:slice:mip:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/copy(_:slice:mip:to:slice:mip:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/copy(_:to:pass:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "copy"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/copy(_:to:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "copy(_:to:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/copy(_:to:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/dispatch(groups:groupSize:pass:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "dispatch"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "groups"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD3V",
+      "text" : "SIMD3"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "groupSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD3V",
+      "text" : "SIMD3"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/dispatch(groups:groupSize:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "dispatch(groups:groupSize:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/dispatch(groups:groupsize:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/dispatchIndirect(arguments:offset:groupSize:pass:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "dispatchIndirect"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "arguments"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12BufferHandlea",
+      "text" : "BufferHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "groupSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD3V",
+      "text" : "SIMD3"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/dispatchIndirect(arguments:offset:groupSize:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "dispatchIndirect(arguments:offset:groupSize:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/dispatchindirect(arguments:offset:groupsize:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/drawIndexedIndirect(indices:arguments:offset:pass:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "drawIndexedIndirect"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "indices"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12BufferHandlea",
+      "text" : "BufferHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "arguments"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12BufferHandlea",
+      "text" : "BufferHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/drawIndexedIndirect(indices:arguments:offset:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "drawIndexedIndirect(indices:arguments:offset:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/drawindexedindirect(indices:arguments:offset:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/drawIndirect(arguments:offset:pass:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "drawIndirect"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "arguments"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12BufferHandlea",
+      "text" : "BufferHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/drawIndirect(arguments:offset:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "drawIndirect(arguments:offset:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/drawindirect(arguments:offset:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/drawMesh(threadgroups:objectThreads:meshThreads:pass:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "drawMesh"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "threadgroups"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD3V",
+      "text" : "SIMD3"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "objectThreads"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD3V",
+      "text" : "SIMD3"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "meshThreads"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD3V",
+      "text" : "SIMD3"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/drawMesh(threadgroups:objectThreads:meshThreads:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "drawMesh(threadgroups:objectThreads:meshThreads:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/drawmesh(threadgroups:objectthreads:meshthreads:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/drawMeshIndirect(arguments:offset:objectThreads:meshThreads:pass:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "drawMeshIndirect"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "arguments"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12BufferHandlea",
+      "text" : "BufferHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "objectThreads"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD3V",
+      "text" : "SIMD3"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "meshThreads"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD3V",
+      "text" : "SIMD3"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/drawMeshIndirect(arguments:offset:objectThreads:meshThreads:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "drawMeshIndirect(arguments:offset:objectThreads:meshThreads:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/drawmeshindirect(arguments:offset:objectthreads:meshthreads:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/endCompute(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "endCompute"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/endCompute(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "endCompute(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/endcompute(_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/generateMipmaps(_:pass:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "generateMipmaps"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/generateMipmaps(_:pass:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "generateMipmaps(_:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/generatemipmaps(_:pass:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/gpuClockNow()": {
+  "abstract" : [
+    {
+      "text" : "The GPU clock now, in timestamp ticks (profiler calibration).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "gpuClockNow"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/gpuClockNow()",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "gpuClockNow()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/gpuclocknow()"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/interpolate(_:_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "interpolate"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore18InterpolatorHandlea",
+      "text" : "InterpolatorHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore17InterpolateInputsV",
+      "text" : "InterpolateInputs"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/interpolate(_:_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "interpolate(_:_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/interpolate(_:_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/lastFrameStats": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "lastFrameStats"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10FrameStatsV",
+      "text" : "FrameStats"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/lastFrameStats",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "lastFrameStats",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/lastframestats"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/makeComputePipeline(_:)": {
+  "abstract" : [
+    {
+      "text" : "A compute pipeline from the shader library’s kernel ",
+      "type" : "text"
+    },
+    {
+      "code" : "entry",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeComputePipeline"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore15ComputePipelinea",
+      "text" : "ComputePipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/makeComputePipeline(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "makeComputePipeline(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/makecomputepipeline(_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/makeInterpolator(_:upscaler:)": {
+  "abstract" : [
+    {
+      "text" : "A frame interpolator, optionally paired with an upscaler, or nil when the device has none.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeInterpolator"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore22InterpolatorDescriptorV",
+      "text" : "InterpolatorDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "upscaler"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore14UpscalerHandlea",
+      "text" : "UpscalerHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12Interpolatora",
+      "text" : "Interpolator"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/makeInterpolator(_:upscaler:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "makeInterpolator(_:upscaler:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/makeinterpolator(_:upscaler:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/makeSampler(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeSampler"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore17SamplerDescriptorV",
+      "text" : "SamplerDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUSamplera",
+      "text" : "GPUSampler"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/makeSampler(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "makeSampler(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/makesampler(_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/makeTextureTable(_:capacity:)": {
+  "abstract" : [
+    {
+      "text" : "A bindless texture table of ",
+      "type" : "text"
+    },
+    {
+      "code" : "capacity",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " entries, which shaders index with a uint.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeTextureTable"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "capacity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore15GPUTextureTablea",
+      "text" : "GPUTextureTable"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/makeTextureTable(_:capacity:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "makeTextureTable(_:capacity:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/maketexturetable(_:capacity:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/makeUpscaler(_:)": {
+  "abstract" : [
+    {
+      "text" : "A temporal upscaler, or nil when the device has none.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeUpscaler"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore18UpscalerDescriptorV",
+      "text" : "UpscalerDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8Upscalera",
+      "text" : "Upscaler"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/makeUpscaler(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "makeUpscaler(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/makeupscaler(_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/makeView(of:slice:mip:)": {
+  "abstract" : [
+    {
+      "text" : "A 2D view of one slice (a cube face, or cube × 6 + face of a cube array) at one mip level:",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "a render target for that face, or a mip to write from compute. Shares the texture’s memory",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and keeps it alive.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "of"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "mip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/makeView(of:slice:mip:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "makeView(of:slice:mip:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/makeview(of:slice:mip:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/passTimings": {
+  "abstract" : [
+    {
+      "text" : "Per-section GPU times of the most recently resolved frame (from encoder timestamps).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "passTimings"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4SpanV",
+      "text" : "Span"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10PassTimingV",
+      "text" : "PassTiming"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/passTimings",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "passTimings",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/passtimings"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/popDebugGroup()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "popDebugGroup"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/popDebugGroup()",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "popDebugGroup()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/popdebuggroup()"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/pushDebugGroup(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "pushDebugGroup"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s12StaticStringV",
+      "text" : "StaticString"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/pushDebugGroup(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "pushDebugGroup(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/pushdebuggroup(_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/resizeSurface(width:height:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resizeSurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/resizeSurface(width:height:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "resizeSurface(width:height:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/resizesurface(width:height:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/resolvedTimestampFrame": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resolvedTimestampFrame"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/resolvedTimestampFrame",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "resolvedTimestampFrame",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/resolvedtimestampframe"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/resolvedTimestamps": {
+  "abstract" : [
+    {
+      "text" : "That frame’s raw timestamps, for profilers, and the number of the frame they belong to.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resolvedTimestamps"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4SpanV",
+      "text" : "Span"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore7GPUTickV",
+      "text" : "GPUTick"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/resolvedTimestamps",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "resolvedTimestamps",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/resolvedtimestamps"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/setConstants(_:slot:pass:)-5i66s": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setConstants"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP12setConstants_4slot4passyqd___Si11ComputePassQzts15BitwiseCopyableRd__lF1TL_qd__mfp",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slot"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/setConstants(_:slot:pass:)-5i66s",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "setConstants(_:slot:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/setconstants(_:slot:pass:)-5i66s"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/setConstants(_:slot:pass:)-8ebba": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setConstants"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4SpanV",
+      "text" : "Span"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP12setConstants_4slot4passys4SpanVyqd__G_Si11ComputePassQzts15BitwiseCopyableRd__lF1TL_qd__mfp",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slot"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/setConstants(_:slot:pass:)-8ebba",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "setConstants(_:slot:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/setconstants(_:slot:pass:)-8ebba"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/setConstants(_:stage:slot:pass:)-4y06z": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setConstants"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4SpanV",
+      "text" : "Span"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP12setConstants_5stage4slot4passys4SpanVyqd__G_AA11RenderStageOSi0I4PassQzts15BitwiseCopyableRd__lF1TL_qd__mfp",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "stage"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore11RenderStageO",
+      "text" : "RenderStage"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slot"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/setConstants(_:stage:slot:pass:)-4y06z",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "setConstants(_:stage:slot:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/setconstants(_:stage:slot:pass:)-4y06z"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/setConstants(_:stage:slot:pass:)-877op": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setConstants"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP12setConstants_5stage4slot4passyqd___AA11RenderStageOSi0H4PassQzts15BitwiseCopyableRd__lF1TL_qd__mfp",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "stage"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore11RenderStageO",
+      "text" : "RenderStage"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slot"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/setConstants(_:stage:slot:pass:)-877op",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "setConstants(_:stage:slot:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/setconstants(_:stage:slot:pass:)-877op"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/setEntry(_:of:to:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setEntry"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "of"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore15GPUTextureTablea",
+      "text" : "GPUTextureTable"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/setEntry(_:of:to:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "setEntry(_:of:to:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/setentry(_:of:to:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/surfaceFormat": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "surfaceFormat"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureFormatO",
+      "text" : "TextureFormat"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/surfaceFormat",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "surfaceFormat",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/surfaceformat"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/timestamp(_:pass:)-9pw92": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "timestamp"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s12StaticStringV",
+      "text" : "StaticString"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore12RenderDeviceP0B4PassQa",
+      "text" : "RenderPass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/timestamp(_:pass:)-9pw92",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "timestamp(_:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/timestamp(_:pass:)-9pw92"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/timestamp(_:pass:)-outv": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "timestamp"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s12StaticStringV",
+      "text" : "StaticString"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUDeviceP11ComputePassQa",
+      "text" : "ComputePass"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/timestamp(_:pass:)-outv",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "timestamp(_:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/timestamp(_:pass:)-outv"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/timestampFrequency": {
+  "abstract" : [
+    {
+      "text" : "GPU ticks per second.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "timestampFrequency"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/timestampFrequency",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "timestampFrequency",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/timestampfrequency"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/upscale(_:_:)": {
+  "abstract" : [
+    {
+      "text" : "Outside any pass.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "upscale"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore14UpscalerHandlea",
+      "text" : "UpscalerHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13UpscaleInputsV",
+      "text" : "UpscaleInputs"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/upscale(_:_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "upscale(_:_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/upscale(_:_:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice/write(_:to:slice:mip:)": {
+  "abstract" : [
+    {
+      "text" : "Uploads mip level ",
+      "type" : "text"
+    },
+    {
+      "code" : "mip",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " of slice ",
+      "type" : "text"
+    },
+    {
+      "code" : "slice",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " (a cube face: cube × 6 + face) of a CPU-access",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "texture, tightly packed. A 3D texture takes all its depth layers at once (slice 0).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "write"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7RawSpanV",
+      "text" : "RawSpan"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "mip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice\/write(_:to:slice:mip:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "write(_:to:slice:mip:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice\/write(_:to:slice:mip:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice": {
+  "abstract" : [
+    {
+      "text" : "The common resource and direct drawing operations of graphics backends.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Render through scoped frame and pass encoders. Check pipeline creation",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "for unsupported formats and shader features.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RenderDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RenderDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "RenderDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice"
+}
+}
+}

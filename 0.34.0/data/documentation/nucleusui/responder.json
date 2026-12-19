@@ -1,0 +1,957 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI9ResponderC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Responder"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Responder"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "Responder"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Responder"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ViewController",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherited By",
+      "type" : "inheritedBy"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/init()"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/acceptsFirstResponder",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/nextResponder"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/becomeFirstResponder()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/clearAction(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/deliverEvent(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/handleEvent(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/performAction(_:event:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/resignFirstResponder()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/setAction(_:handler:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/tryToPerform(_:event:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/responder"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Responder"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Responder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Responder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder/acceptsFirstResponder": {
+  "abstract" : [
+    {
+      "text" : "Whether this responder will accept keyboard focus. Corresponds to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSResponder.acceptsFirstResponder",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; ",
+      "type" : "text"
+    },
+    {
+      "code" : "false",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " by default, so a plain view",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "is not focusable until it opts in.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "acceptsFirstResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/acceptsFirstResponder",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "acceptsFirstResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder\/acceptsfirstresponder"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder/becomeFirstResponder()": {
+  "abstract" : [
+    {
+      "text" : "Called when this responder is about to become first responder. Return",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "false",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " to refuse. Corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSResponder.becomeFirstResponder()",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "becomeFirstResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/becomeFirstResponder()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "becomeFirstResponder()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder\/becomefirstresponder()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder/clearAction(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "clearAction"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI8ActionIDV",
+      "text" : "ActionID"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/clearAction(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "clearAction(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder\/clearaction(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder/deliverEvent(_:)": {
+  "abstract" : [
+    {
+      "text" : "Deliver ",
+      "type" : "text"
+    },
+    {
+      "code" : "event",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " to this responder, then up the chain until one handles",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "it. The routing counterpart to ",
+      "type" : "text"
+    },
+    {
+      "code" : "performAction",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ": that walks the chain for",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "a ",
+      "type" : "text"
+    },
+    {
+      "inlineContent" : [
+        {
+          "text" : "semantic action",
+          "type" : "text"
+        }
+      ],
+      "type" : "emphasis"
+    },
+    {
+      "text" : ", this walks it for a ",
+      "type" : "text"
+    },
+    {
+      "inlineContent" : [
+        {
+          "text" : "raw event",
+          "type" : "text"
+        }
+      ],
+      "type" : "emphasis"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deliverEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI13EventHandlingO",
+      "text" : "EventHandling"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/deliverEvent(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deliverEvent(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder\/deliverevent(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder/handleEvent(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "handleEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI13EventHandlingO",
+      "text" : "EventHandling"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/handleEvent(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "handleEvent(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder\/handleevent(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder/init()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/init()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder\/init()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder/nextResponder": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "nextResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ResponderC",
+      "text" : "Responder"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/nextResponder",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "nextResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder\/nextresponder"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder/performAction(_:event:)": {
+  "abstract" : [
+    {
+      "text" : "Walk the responder chain until one responder handles ",
+      "type" : "text"
+    },
+    {
+      "code" : "action",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Returns",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "whether any did. An unhandled action is a normal outcome, not an error —",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSApplication.sendAction(_:to:from:)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "performAction"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI8ActionIDV",
+      "text" : "ActionID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "event"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/performAction(_:event:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "performAction(_:event:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder\/performaction(_:event:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder/resignFirstResponder()": {
+  "abstract" : [
+    {
+      "text" : "Called when this responder is about to lose first-responder status.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Return ",
+      "type" : "text"
+    },
+    {
+      "code" : "false",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " to refuse to give it up.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resignFirstResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/resignFirstResponder()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resignFirstResponder()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder\/resignfirstresponder()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder/setAction(_:handler:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setAction"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI8ActionIDV",
+      "text" : "ActionID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "handler"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/setAction(_:handler:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setAction(_:handler:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder\/setaction(_:handler:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder/tryToPerform(_:event:)": {
+  "abstract" : [
+    {
+      "text" : "Invoke ",
+      "type" : "text"
+    },
+    {
+      "code" : "action",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " on this responder alone. Returns whether a handler was",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "registered. Corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSResponder.tryToPerform(_:with:)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tryToPerform"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI8ActionIDV",
+      "text" : "ActionID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "event"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder\/tryToPerform(_:event:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "tryToPerform(_:event:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder\/trytoperform(_:event:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "View",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ViewController": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ViewController"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ViewController",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ViewController"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ViewController",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/viewcontroller"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Window"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Window"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Window",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window"
+}
+}
+}

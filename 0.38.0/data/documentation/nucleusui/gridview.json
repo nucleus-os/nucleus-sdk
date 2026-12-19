@@ -1,0 +1,705 @@
+{
+  "abstract" : [
+    {
+      "text" : "A row-major grid with fixed, flexible, and content-sized tracks.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI8GridViewC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "GridView"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "GridView"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "GridView"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "GridView"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    },
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Accessible"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/init(columns:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/arrangedSubviews",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/columnGap",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/columns",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/rowGap",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/rows"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/addArrangedSubview(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/layout()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/measure(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/removeArrangedSubview(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/replaceArrangedSubviews(with:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/gridview"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Accessible": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Accessible",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Accessible",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/accessible"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GridView": {
+  "abstract" : [
+    {
+      "text" : "A row-major grid with fixed, flexible, and content-sized tracks.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GridView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GridView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GridView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gridview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GridView/addArrangedSubview(_:)": {
+  "abstract" : [
+    {
+      "text" : "Adopt a layout member once, keeping existing membership stable.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "addArrangedSubview"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/addArrangedSubview(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "addArrangedSubview(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gridview\/addarrangedsubview(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GridView/arrangedSubviews": {
+  "abstract" : [
+    {
+      "text" : "Layout members in native child order.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "arrangedSubviews"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/arrangedSubviews",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "arrangedSubviews",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gridview\/arrangedsubviews"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GridView/columnGap": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "columnGap"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/columnGap",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "columnGap",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gridview\/columngap"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GridView/columns": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "columns"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9GridTrackO",
+      "text" : "GridTrack"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/columns",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "columns",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gridview\/columns"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GridView/init(columns:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "columns"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9GridTrackO",
+      "text" : "GridTrack"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/init(columns:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(columns:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gridview\/init(columns:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GridView/layout()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layout"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/layout()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layout()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gridview\/layout()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GridView/measure(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "measure"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17LayoutConstraintsV",
+      "text" : "LayoutConstraints"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/measure(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "measure(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gridview\/measure(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GridView/removeArrangedSubview(_:)": {
+  "abstract" : [
+    {
+      "text" : "Remove the view only if it still belongs to this layout.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "removeArrangedSubview"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/removeArrangedSubview(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "removeArrangedSubview(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gridview\/removearrangedsubview(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GridView/replaceArrangedSubviews(with:)": {
+  "abstract" : [
+    {
+      "text" : "Replace layout members without detaching retained views or private siblings.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "replaceArrangedSubviews"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "with"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/replaceArrangedSubviews(with:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "replaceArrangedSubviews(with:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gridview\/replacearrangedsubviews(with:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GridView/rowGap": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rowGap"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/rowGap",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rowGap",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gridview\/rowgap"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GridView/rows": {
+  "abstract" : [
+    {
+      "text" : "Explicit row policies. Rows beyond this array are content-sized.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rows"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9GridTrackO",
+      "text" : "GridTrack"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GridView\/rows",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rows",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gridview\/rows"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "View",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view"
+}
+}
+}

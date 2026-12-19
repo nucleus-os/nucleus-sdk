@@ -1,0 +1,194 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "GPUProfile",
+    "modules" : [
+      {
+        "name" : "GPUProfile"
+      }
+    ],
+    "role" : "collection",
+    "roleHeading" : "Framework",
+    "symbolKind" : "module",
+    "title" : "GPUProfile"
+  },
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Structures",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/GPUProfiler",
+        "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/GPUTimestamp"
+      ],
+      "title" : "Structures"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/Profile"
+      ],
+      "title" : "Enumerations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpuprofile"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUProfile/documentation/GPUProfile": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUProfile",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuprofile"
+},
+"doc://org.nucleus-os.GPUProfile/documentation/GPUProfile/GPUProfiler": {
+  "abstract" : [
+    {
+      "text" : "Turns each frame’s GPU timestamps into Tracy GPU zones, in one Tracy GPU context created on",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the first submission. Owned by the renderer that reads the timestamps.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GPUProfiler"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/GPUProfiler",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GPUProfiler"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GPUProfiler",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuprofile\/gpuprofiler"
+},
+"doc://org.nucleus-os.GPUProfile/documentation/GPUProfile/GPUTimestamp": {
+  "abstract" : [
+    {
+      "text" : "One GPU timestamp: the end of the section ",
+      "type" : "text"
+    },
+    {
+      "code" : "label",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " (or the frame’s start), in GPU ticks.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GPUTimestamp"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/GPUTimestamp",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GPUTimestamp"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GPUTimestamp",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuprofile\/gputimestamp"
+},
+"doc://org.nucleus-os.GPUProfile/documentation/GPUProfile/Profile": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Profile"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/Profile",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Profile"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Profile",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuprofile\/profile"
+}
+}
+}

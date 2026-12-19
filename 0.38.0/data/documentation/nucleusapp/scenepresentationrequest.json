@@ -1,0 +1,473 @@
+{
+  "abstract" : [
+    {
+      "text" : "Typed portable request made before a scene is built. A Wayland host maps the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "role to its surface protocol while retaining anchors, exclusive zones,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "keyboard interactivity, and configure\/ack state entirely in its adapter.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:10NucleusApp24ScenePresentationRequestV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ScenePresentationRequest"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusApp"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ScenePresentationRequest"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "ScenePresentationRequest"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ScenePresentationRequest"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusApp\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusApp\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest\/init(id:title:role:activationPolicy:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest\/activationPolicy",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest\/id",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest\/role",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest\/title"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusapp\/scenepresentationrequest"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusApp/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusApp",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/ScenePresentationRequest": {
+  "abstract" : [
+    {
+      "text" : "Typed portable request made before a scene is built. A Wayland host maps the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "role to its surface protocol while retaining anchors, exclusive zones,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "keyboard interactivity, and configure\/ack state entirely in its adapter.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ScenePresentationRequest"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ScenePresentationRequest"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ScenePresentationRequest",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenepresentationrequest"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/ScenePresentationRequest/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenepresentationrequest\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/ScenePresentationRequest/activationPolicy": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "activationPolicy"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp21SceneActivationPolicyO",
+      "text" : "SceneActivationPolicy"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest\/activationPolicy",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "activationPolicy",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenepresentationrequest\/activationpolicy"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/ScenePresentationRequest/id": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp7SceneIDV",
+      "text" : "SceneID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest\/id",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "id",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenepresentationrequest\/id"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/ScenePresentationRequest/init(id:title:role:activationPolicy:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp7SceneIDV",
+      "text" : "SceneID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "title"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "role"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10WindowRoleO",
+      "text" : "WindowRole"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "activationPolicy"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp21SceneActivationPolicyO",
+      "text" : "SceneActivationPolicy"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest\/init(id:title:role:activationPolicy:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(id:title:role:activationPolicy:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenepresentationrequest\/init(id:title:role:activationpolicy:)"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/ScenePresentationRequest/role": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "role"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10WindowRoleO",
+      "text" : "WindowRole"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest\/role",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "role",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenepresentationrequest\/role"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/ScenePresentationRequest/title": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "title"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest\/title",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "title",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenepresentationrequest\/title"
+},
+"doc://org.nucleus-os.NucleusApp/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusApp/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

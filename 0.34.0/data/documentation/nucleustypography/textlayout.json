@@ -1,0 +1,1514 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:17NucleusTypography10TextLayoutV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "TextLayout"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusTypography"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "TextLayout"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "TextLayout"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "TextLayout"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTypography\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Operators",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/==(_:_:)"
+      ],
+      "title" : "Operators"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/init(attributedText:containerWidth:paragraphStyle:textSystem:)",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/init(runs:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/init(text:font:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/alignment",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/containerWidth",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/didExceedMaximumLineCount",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/firstBaselineOffsetFromTop",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/font",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/intrinsicSize",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/isEmpty",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/lastBaselineOffsetFromBottom",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/lineBreakMode",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/lines",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/numberOfLines",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/paragraphStyle",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/text",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/textRuns",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/usedRect"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/caretGeometry(atUTF16Offset:affinity:in:)",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/glyphPosition(at:in:)",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/selectionRects(forUTF16Range:in:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/measureWidth(_:font:in:)"
+      ],
+      "title" : "Type Methods"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleustypography\/textlayout"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusTypography/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusTypography",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextLayout"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextLayout"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextLayout",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/==(_:_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "=="
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography10TextLayoutV",
+      "text" : "TextLayout"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography10TextLayoutV",
+      "text" : "TextLayout"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/==(_:_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "==(_:_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/==(_:_:)"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/alignment": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "alignment"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics0B9AlignmentO",
+      "text" : "TextAlignment"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/alignment",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "alignment",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/alignment"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/caretGeometry(atUTF16Offset:affinity:in:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "caretGeometry"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "atUTF16Offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "affinity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics0B8AffinityO",
+      "text" : "TextAffinity"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography10TextSystemC",
+      "text" : "TextSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography17TextCaretGeometryV",
+      "text" : "TextCaretGeometry"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/caretGeometry(atUTF16Offset:affinity:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "caretGeometry(atUTF16Offset:affinity:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/caretgeometry(atutf16offset:affinity:in:)"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/containerWidth": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "containerWidth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/containerWidth",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "containerWidth",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/containerwidth"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/didExceedMaximumLineCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "didExceedMaximumLineCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/didExceedMaximumLineCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "didExceedMaximumLineCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/didexceedmaximumlinecount"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/firstBaselineOffsetFromTop": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "firstBaselineOffsetFromTop"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/firstBaselineOffsetFromTop",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "firstBaselineOffsetFromTop",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/firstbaselineoffsetfromtop"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/font": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "font"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography4FontV",
+      "text" : "Font"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/font",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "font",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/font"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/glyphPosition(at:in:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "glyphPosition"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry5PointV",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography10TextSystemC",
+      "text" : "TextSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics0B13GlyphPositionV",
+      "text" : "TextGlyphPosition"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/glyphPosition(at:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "glyphPosition(at:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/glyphposition(at:in:)"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/init(attributedText:containerWidth:paragraphStyle:textSystem:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "attributedText"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography14AttributedTextV",
+      "text" : "AttributedText"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "containerWidth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "paragraphStyle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography14ParagraphStyleV",
+      "text" : "ParagraphStyle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "textSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography10TextSystemC",
+      "text" : "TextSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/init(attributedText:containerWidth:paragraphStyle:textSystem:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(attributedText:containerWidth:paragraphStyle:textSystem:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/init(attributedtext:containerwidth:paragraphstyle:textsystem:)"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/init(runs:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "runs"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography7TextRunV",
+      "text" : "TextRun"
+    },
+    {
+      "kind" : "text",
+      "text" : "], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "containerWidth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "alignment"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics0B9AlignmentO",
+      "text" : "TextAlignment"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "lineBreakMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics13LineBreakModeO",
+      "text" : "LineBreakMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "numberOfLines"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "textSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography10TextSystemC",
+      "text" : "TextSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/init(runs:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(runs:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/init(runs:containerwidth:alignment:linebreakmode:numberoflines:textsystem:)"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/init(text:font:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "font"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography4FontV",
+      "text" : "Font"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "containerWidth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "alignment"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics0B9AlignmentO",
+      "text" : "TextAlignment"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "lineBreakMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics13LineBreakModeO",
+      "text" : "LineBreakMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "numberOfLines"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "textSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography10TextSystemC",
+      "text" : "TextSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/init(text:font:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(text:font:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/init(text:font:containerwidth:alignment:linebreakmode:numberoflines:textsystem:)"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/intrinsicSize": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "intrinsicSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry4SizeV",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/intrinsicSize",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "intrinsicSize",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/intrinsicsize"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/isEmpty": {
+  "abstract" : [
+    {
+      "text" : "Whether this layout has any text to paint.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isEmpty"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/isEmpty",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isEmpty",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/isempty"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/lastBaselineOffsetFromBottom": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "lastBaselineOffsetFromBottom"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/lastBaselineOffsetFromBottom",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "lastBaselineOffsetFromBottom",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/lastbaselineoffsetfrombottom"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/lineBreakMode": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "lineBreakMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics13LineBreakModeO",
+      "text" : "LineBreakMode"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/lineBreakMode",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "lineBreakMode",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/linebreakmode"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/lines": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "lines"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics0B10LayoutLineV",
+      "text" : "TextLayoutLine"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/lines",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "lines",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/lines"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/measureWidth(_:font:in:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "measureWidth"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "font"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography4FontV",
+      "text" : "Font"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography10TextSystemC",
+      "text" : "TextSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/measureWidth(_:font:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "measureWidth(_:font:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/measurewidth(_:font:in:)"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/numberOfLines": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "numberOfLines"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/numberOfLines",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "numberOfLines",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/numberoflines"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/paragraphStyle": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "paragraphStyle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography14ParagraphStyleV",
+      "text" : "ParagraphStyle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/paragraphStyle",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "paragraphStyle",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/paragraphstyle"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/selectionRects(forUTF16Range:in:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectionRects"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forUTF16Range"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography10TextSystemC",
+      "text" : "TextSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics0B13SelectionRectV",
+      "text" : "TextSelectionRect"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/selectionRects(forUTF16Range:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectionRects(forUTF16Range:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/selectionrects(forutf16range:in:)"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/text": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/text",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "text",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/text"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/textRuns": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textRuns"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography7TextRunV",
+      "text" : "TextRun"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/textRuns",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "textRuns",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/textruns"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/usedRect": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "usedRect"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry4RectV",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/usedRect",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "usedRect",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/usedrect"
+},
+"doc://org.nucleus-os.NucleusTypography/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusTypography/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

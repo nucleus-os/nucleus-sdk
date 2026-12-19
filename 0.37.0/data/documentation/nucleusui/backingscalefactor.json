@@ -1,0 +1,999 @@
+{
+  "abstract" : [
+    {
+      "text" : "Scale between AppKit-style logical points and backing pixels.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI18BackingScaleFactorV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "BackingScaleFactor"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "BackingScaleFactor"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "BackingScaleFactor"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "BackingScaleFactor"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Public UI APIs stay in points. Producers convert only at explicit",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "platform\/host boundaries: inbound compositor frame\/input data arrives in",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "backing pixels, while NucleusUI view layout, radii, shadows, and text remain",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "point-space model values.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/init(_:)-8as5t",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/init(_:)-jash"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/backingPixelsPerPoint",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/singlePixelLength",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/value"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/backingPixels(fromPoints:)-3krhy",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/backingPixels(fromPoints:)-3pjgy",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/backingPixels(fromPoints:)-5u5oc",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/backingPixels(fromPoints:)-5yuy0",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/backingPixels(fromPoints:)-95kmg",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/points(fromBackingPixels:)-2j2s1",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/points(fromBackingPixels:)-5ab3x",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/points(fromBackingPixels:)-5npu9",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/points(fromBackingPixels:)-64klm",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/points(fromBackingPixels:)-yxpq"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/one"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/backingscalefactor"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor": {
+  "abstract" : [
+    {
+      "text" : "Scale between AppKit-style logical points and backing pixels.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BackingScaleFactor"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BackingScaleFactor"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BackingScaleFactor",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/backingPixels(fromPoints:)-3krhy": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "backingPixels"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromPoints"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/backingPixels(fromPoints:)-3krhy",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "backingPixels(fromPoints:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/backingpixels(frompoints:)-3krhy"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/backingPixels(fromPoints:)-3pjgy": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "backingPixels"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromPoints"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Sizea",
+      "text" : "Size"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/backingPixels(fromPoints:)-3pjgy",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "backingPixels(fromPoints:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/backingpixels(frompoints:)-3pjgy"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/backingPixels(fromPoints:)-5u5oc": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "backingPixels"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromPoints"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/backingPixels(fromPoints:)-5u5oc",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "backingPixels(fromPoints:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/backingpixels(frompoints:)-5u5oc"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/backingPixels(fromPoints:)-5yuy0": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "backingPixels"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromPoints"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/backingPixels(fromPoints:)-5yuy0",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "backingPixels(fromPoints:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/backingpixels(frompoints:)-5yuy0"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/backingPixels(fromPoints:)-95kmg": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "backingPixels"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromPoints"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/backingPixels(fromPoints:)-95kmg",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "backingPixels(fromPoints:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/backingpixels(frompoints:)-95kmg"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/backingPixelsPerPoint": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "backingPixelsPerPoint"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/backingPixelsPerPoint",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "backingPixelsPerPoint",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/backingpixelsperpoint"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/init(_:)-8as5t": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/init(_:)-8as5t",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/init(_:)-8as5t"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/init(_:)-jash": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/init(_:)-jash",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/init(_:)-jash"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/one": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "one"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18BackingScaleFactorV",
+      "text" : "BackingScaleFactor"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/one",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "one",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/one"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/points(fromBackingPixels:)-2j2s1": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "points"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromBackingPixels"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/points(fromBackingPixels:)-2j2s1",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "points(fromBackingPixels:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/points(frombackingpixels:)-2j2s1"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/points(fromBackingPixels:)-5ab3x": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "points"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromBackingPixels"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/points(fromBackingPixels:)-5ab3x",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "points(fromBackingPixels:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/points(frombackingpixels:)-5ab3x"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/points(fromBackingPixels:)-5npu9": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "points"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromBackingPixels"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/points(fromBackingPixels:)-5npu9",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "points(fromBackingPixels:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/points(frombackingpixels:)-5npu9"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/points(fromBackingPixels:)-64klm": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "points"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromBackingPixels"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/points(fromBackingPixels:)-64klm",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "points(fromBackingPixels:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/points(frombackingpixels:)-64klm"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/points(fromBackingPixels:)-yxpq": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "points"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromBackingPixels"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Sizea",
+      "text" : "Size"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/points(fromBackingPixels:)-yxpq",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "points(fromBackingPixels:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/points(frombackingpixels:)-yxpq"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/singlePixelLength": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "singlePixelLength"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/singlePixelLength",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "singlePixelLength",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/singlepixellength"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackingScaleFactor/value": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "value"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackingScaleFactor\/value",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "value",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backingscalefactor\/value"
+},
+"doc://org.nucleus-os.NucleusUI/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

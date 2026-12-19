@@ -1,0 +1,2314 @@
+{
+  "abstract" : [
+    {
+      "text" : "The editing model behind ",
+      "type" : "text"
+    },
+    {
+      "code" : "TextField",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ": text, selection, composition, and undo.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:18NucleusTextEditing0B11EditorModelV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "TextEditorModel"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusTextEditing"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "TextEditorModel"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "TextEditorModel"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "TextEditorModel"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "A value type with no view, layout, or platform dependency, so the whole",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "editing contract is testable without a window. ",
+              "type" : "text"
+            },
+            {
+              "code" : "TextField",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " owns one and",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "renders it; an input method drives it through the same public API a keystroke",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "does.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/s8CopyableP",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/s23CustomStringConvertibleP",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/s9EscapableP",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/init(text:isSecure:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/affinity",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/canRedo",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/canUndo",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/displayText",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/hasMarkedText",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/isCopyable",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/isEmpty",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/isSecure",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/markedRange",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/maximumLength",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/selection",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/text",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/utf16Count"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/alignedOffset(_:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/closeUndoGroup()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/commitMarkedText(_:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/copyableSelection()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteBackward()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteForward()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteSelection()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteSurroundingText(beforeBytes:afterBytes:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteWordBackward()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteWordForward()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/discardUndoHistory()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/insert(_:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/moveCaret(_:extendingSelection:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/redo()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/replace(range:with:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/selectAll()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/setCaret(at:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/setMarkedText(_:selectedRange:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/setSecure(_:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/setSelection(_:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/surroundingText(maximumBytes:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/takeSecureBytes()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/undo()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/unmarkText()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/utf16Offset(forUTF8:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/utf8Offset(forUTF16:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/CustomStringConvertible-Implementations",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleustextediting\/texteditormodel"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusTextEditing/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusTextEditing",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel": {
+  "abstract" : [
+    {
+      "text" : "The editing model behind ",
+      "type" : "text"
+    },
+    {
+      "code" : "TextField",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ": text, selection, composition, and undo.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextEditorModel"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextEditorModel"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextEditorModel",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/CustomStringConvertible-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/CustomStringConvertible-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "CustomStringConvertible Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/customstringconvertible-implementations"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/affinity": {
+  "abstract" : [
+    {
+      "text" : "Caret affinity at a soft line wrap, where one offset has two valid",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "on-screen positions: end of the wrapped line or start of the next.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "affinity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics0B8AffinityO",
+      "text" : "TextAffinity"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/affinity",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "affinity",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/affinity"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/alignedOffset(_:)": {
+  "abstract" : [
+    {
+      "text" : "Snap an arbitrary offset to the nearest grapheme boundary at or before",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "it, so no API can leave the caret inside a cluster.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "alignedOffset"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/alignedOffset(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "alignedOffset(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/alignedoffset(_:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/canRedo": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "canRedo"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/canRedo",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "canRedo",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/canredo"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/canUndo": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "canUndo"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/canUndo",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "canUndo",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/canundo"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/closeUndoGroup()": {
+  "abstract" : [
+    {
+      "text" : "End the current coalescing run, so the next edit starts a fresh undo",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "step. Called on caret moves and by a field losing focus.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "closeUndoGroup"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/closeUndoGroup()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "closeUndoGroup()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/closeundogroup()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/commitMarkedText(_:)": {
+  "abstract" : [
+    {
+      "text" : "Accept ",
+      "type" : "text"
+    },
+    {
+      "code" : "string",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " as the final result of the composition. The committed",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "text is a normal edit and therefore undoable, unlike the preedit updates",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "that preceded it.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "commitMarkedText"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/commitMarkedText(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "commitMarkedText(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/commitmarkedtext(_:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/copyableSelection()": {
+  "abstract" : [
+    {
+      "text" : "The selected text, or ",
+      "type" : "text"
+    },
+    {
+      "code" : "nil",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " for a secure field or an empty selection.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "copyableSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/copyableSelection()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "copyableSelection()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/copyableselection()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/deleteBackward()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteBackward"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteBackward()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteBackward()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/deletebackward()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/deleteForward()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteForward"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteForward()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteForward()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/deleteforward()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/deleteSelection()": {
+  "abstract" : [
+    {
+      "text" : "Remove the selection as one undoable edit.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteSelection()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteSelection()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/deleteselection()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/deleteSurroundingText(beforeBytes:afterBytes:)": {
+  "abstract" : [
+    {
+      "text" : "Delete text around the caret at an input method’s request, in UTF-8",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "bytes before and after — ",
+      "type" : "text"
+    },
+    {
+      "code" : "zwp_text_input_v3.delete_surrounding_text",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteSurroundingText"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "beforeBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "afterBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteSurroundingText(beforeBytes:afterBytes:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteSurroundingText(beforeBytes:afterBytes:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/deletesurroundingtext(beforebytes:afterbytes:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/deleteWordBackward()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteWordBackward"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteWordBackward()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteWordBackward()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/deletewordbackward()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/deleteWordForward()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteWordForward"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteWordForward()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteWordForward()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/deletewordforward()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/discardUndoHistory()": {
+  "abstract" : [
+    {
+      "text" : "Drop the undo and redo history outright.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "discardUndoHistory"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/discardUndoHistory()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "discardUndoHistory()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/discardundohistory()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/displayText": {
+  "abstract" : [
+    {
+      "text" : "What a viewer should see. Secure fields mask by ",
+      "type" : "text"
+    },
+    {
+      "inlineContent" : [
+        {
+          "text" : "grapheme",
+          "type" : "text"
+        }
+      ],
+      "type" : "emphasis"
+    },
+    {
+      "text" : ", so one",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "bullet per user-perceived character rather than per code unit — a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "combining sequence must not leak its length.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "displayText"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/displayText",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "displayText",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/displaytext"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/hasMarkedText": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hasMarkedText"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/hasMarkedText",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hasMarkedText",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/hasmarkedtext"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/init(text:isSecure:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "isSecure"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/init(text:isSecure:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(text:isSecure:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/init(text:issecure:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/insert(_:)": {
+  "abstract" : [
+    {
+      "text" : "Insert ",
+      "type" : "text"
+    },
+    {
+      "code" : "string",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " at the caret, replacing any selection. Committing an",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "input method’s composition goes through here too.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "insert"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/insert(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "insert(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/insert(_:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/isCopyable": {
+  "abstract" : [
+    {
+      "text" : "Whether the contents may be placed on the clipboard. A secure field’s",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "never may.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isCopyable"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/isCopyable",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isCopyable",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/iscopyable"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/isEmpty": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isEmpty"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/isEmpty",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isEmpty",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/isempty"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/isSecure": {
+  "abstract" : [
+    {
+      "text" : "Masks ",
+      "type" : "text"
+    },
+    {
+      "code" : "displayText",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and suppresses every path that would let the contents",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "escape — see ",
+      "type" : "text"
+    },
+    {
+      "code" : "isCopyable",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", ",
+      "type" : "text"
+    },
+    {
+      "code" : "accessibilityValue",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", and ",
+      "type" : "text"
+    },
+    {
+      "code" : "description",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isSecure"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/isSecure",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isSecure",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/issecure"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/markedRange": {
+  "abstract" : [
+    {
+      "text" : "The uncommitted composition region, if an input method is mid-composition.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Marked text is ",
+      "type" : "text"
+    },
+    {
+      "inlineContent" : [
+        {
+          "text" : "in",
+          "type" : "text"
+        }
+      ],
+      "type" : "emphasis"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "text",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " — that is what lets it lay out and draw in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "place — but it is provisional and gets replaced wholesale on the next",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "preedit update or commit.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "markedRange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/markedRange",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "markedRange",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/markedrange"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/maximumLength": {
+  "abstract" : [
+    {
+      "text" : "Rejects insertions that would take the text past this many UTF-16 units.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "nil",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " means unlimited.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "maximumLength"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/maximumLength",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "maximumLength",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/maximumlength"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/moveCaret(_:extendingSelection:)": {
+  "abstract" : [
+    {
+      "text" : "Move the caret, or extend the selection by moving only its head.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "moveCaret"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextEditing0B8MovementO",
+      "text" : "TextMovement"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "extendingSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/moveCaret(_:extendingSelection:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "moveCaret(_:extendingSelection:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/movecaret(_:extendingselection:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/redo()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "redo"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/redo()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "redo()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/redo()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/replace(range:with:)": {
+  "abstract" : [
+    {
+      "text" : "Replace an explicit range. Closes any open undo group, because a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "programmatic replacement is not a continuation of the user’s typing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "replace"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "range"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "with"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/replace(range:with:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "replace(range:with:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/replace(range:with:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/selectAll()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectAll"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/selectAll()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectAll()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/selectall()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/selection": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selection"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextEditing0B9SelectionV",
+      "text" : "TextSelection"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/selection",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selection",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/selection"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/setCaret(at:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setCaret"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/setCaret(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setCaret(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/setcaret(at:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/setMarkedText(_:selectedRange:)": {
+  "abstract" : [
+    {
+      "text" : "Install or update an input method’s provisional text.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setMarkedText"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "selectedRange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">?)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/setMarkedText(_:selectedRange:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setMarkedText(_:selectedRange:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/setmarkedtext(_:selectedrange:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/setSecure(_:)": {
+  "abstract" : [
+    {
+      "text" : "Change secure-entry policy and destroy state that could recover text",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "from before the transition.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setSecure"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/setSecure(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setSecure(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/setsecure(_:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/setSelection(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextEditing0B9SelectionV",
+      "text" : "TextSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/setSelection(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setSelection(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/setselection(_:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/surroundingText(maximumBytes:)": {
+  "abstract" : [
+    {
+      "text" : "Context an input method needs to compose sensibly: the text around the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "caret plus the caret and anchor as UTF-8 offsets into ",
+      "type" : "text"
+    },
+    {
+      "inlineContent" : [
+        {
+          "text" : "that",
+          "type" : "text"
+        }
+      ],
+      "type" : "emphasis"
+    },
+    {
+      "text" : " string.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "surroundingText"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "maximumBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> (text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", cursor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", anchor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/surroundingText(maximumBytes:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "surroundingText(maximumBytes:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/surroundingtext(maximumbytes:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/takeSecureBytes()": {
+  "abstract" : [
+    {
+      "text" : "Take the contents as a scrubable buffer and clear the model.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "takeSecureBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextEditing11SecureBytesV",
+      "text" : "SecureBytes"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/takeSecureBytes()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "takeSecureBytes()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/takesecurebytes()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/text": {
+  "abstract" : [
+    {
+      "text" : "The real text, always — masking is a presentation concern and applies to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "displayText",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", never to what is stored or edited.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/text",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "text",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/text"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/undo()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "undo"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/undo()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "undo()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/undo()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/unmarkText()": {
+  "abstract" : [
+    {
+      "text" : "Abandon the composition, removing its provisional text.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "unmarkText"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/unmarkText()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "unmarkText()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/unmarktext()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/utf16Count": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "utf16Count"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/utf16Count",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "utf16Count",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/utf16count"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/utf16Offset(forUTF8:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "utf16Offset"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forUTF8"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/utf16Offset(forUTF8:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "utf16Offset(forUTF8:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/utf16offset(forutf8:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/utf8Offset(forUTF16:)": {
+  "abstract" : [
+    {
+      "text" : "UTF-8 byte offset for a UTF-16 offset. Input-method protocols",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "(",
+      "type" : "text"
+    },
+    {
+      "code" : "zwp_text_input_v3",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " among them) index surrounding text in UTF-8 bytes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "utf8Offset"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forUTF16"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/utf8Offset(forUTF16:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "utf8Offset(forUTF16:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/utf8offset(forutf16:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusTextEditing/s23CustomStringConvertibleP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/s23CustomStringConvertibleP",
+  "title" : "Swift.CustomStringConvertible",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusTextEditing/s8CopyableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/s8CopyableP",
+  "title" : "Swift.Copyable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusTextEditing/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusTextEditing/s9EscapableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/s9EscapableP",
+  "title" : "Swift.Escapable",
+  "type" : "unresolvable"
+}
+}
+}

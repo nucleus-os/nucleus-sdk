@@ -1,0 +1,247 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation",
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/easeOut"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:16NucleusAnimation11BezierCurveV7easeOutACvpZ",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "static"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "easeOut"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:16NucleusAnimation11BezierCurveV",
+        "text" : "BezierCurve"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusAnimation"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Type Property",
+    "symbolKind" : "property",
+    "title" : "easeOut"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "static"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "easeOut"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:16NucleusAnimation11BezierCurveV",
+              "text" : "BezierCurve"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusanimation\/beziercurve\/easeout"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusAnimation",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve": {
+  "abstract" : [
+    {
+      "text" : "Cubic-bezier timing function. Apple ",
+      "type" : "text"
+    },
+    {
+      "code" : "CAMediaTimingFunction",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " layout:",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "two control points in [0, 1] × [0, 1] define the easing curve between",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "(0, 0) and (1, 1). The consumer evaluator solves for ",
+      "type" : "text"
+    },
+    {
+      "code" : "y(t)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " per frame.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BezierCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BezierCurve"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BezierCurve",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve/easeOut": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "easeOut"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:16NucleusAnimation11BezierCurveV",
+      "text" : "BezierCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve\/easeOut",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "easeOut",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve\/easeout"
+}
+}
+}

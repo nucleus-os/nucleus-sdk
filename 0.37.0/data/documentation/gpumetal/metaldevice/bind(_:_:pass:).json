@@ -1,0 +1,420 @@
+{
+  "abstract" : [
+    {
+      "text" : "Inherited from ",
+      "type" : "text"
+    },
+    {
+      "code" : "GPUDevice.bind(_:_:pass:)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/bind(_:_:pass:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "extendedModule" : "GPUMetal",
+    "externalID" : "s:8GPUMetal11MetalDeviceV4bind__4passy7GPUCore9GPUHandleVyAF23ComputePipelineResourceOG_AF13ArgumentTableVSo04MTL4H14CommandEncoder_ptF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "bind"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUCore21ComputePipelineHandlea",
+        "text" : "ComputePipelineHandle"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUCore13ArgumentTableV",
+        "text" : "ArgumentTable"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "pass"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "any"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "c:objc(pl)MTL4ComputeCommandEncoder",
+        "text" : "MTL4ComputeCommandEncoder"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUMetal"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "bind(_:_:pass:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "mutating"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "bind"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "_"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "pipeline"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputePipelineHandle",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUCore21ComputePipelineHandlea",
+              "text" : "ComputePipelineHandle"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "_"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "table"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ArgumentTable",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUCore13ArgumentTableV",
+              "text" : "ArgumentTable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "pass"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "any"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "c:objc(pl)MTL4ComputeCommandEncoder",
+              "text" : "MTL4ComputeCommandEncoder"
+            },
+            {
+              "kind" : "text",
+              "text" : ")"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpumetal\/metaldevice\/bind(_:_:pass:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ArgumentTable": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ArgumentTable"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ArgumentTable",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ArgumentTable"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ArgumentTable",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/argumenttable"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ComputePipelineHandle": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ComputePipelineHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ComputePipelineHandle",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ComputePipelineHandle"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ComputePipelineHandle",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/computepipelinehandle"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUMetal",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MetalDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MetalDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MetalDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/bind(_:_:pass:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bind"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore21ComputePipelineHandlea",
+      "text" : "ComputePipelineHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13ArgumentTableV",
+      "text" : "ArgumentTable"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pass"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "any"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(pl)MTL4ComputeCommandEncoder",
+      "text" : "MTL4ComputeCommandEncoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/bind(_:_:pass:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "bind(_:_:pass:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/bind(_:_:pass:)"
+}
+}
+}

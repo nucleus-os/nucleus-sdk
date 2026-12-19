@@ -1,0 +1,1881 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:18NucleusTextEditing0B11EditorModelV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "TextEditorModel"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "TextEditorModel"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "TextEditorModel"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "TextEditorModel"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/s8CopyableP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s23CustomStringConvertibleP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s9EscapableP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/init(text:isSecure:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/affinity",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/canRedo",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/canUndo",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/displayText",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/hasMarkedText",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/isCopyable",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/isEmpty",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/isSecure",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/markedRange",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/maximumLength",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/selection",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/text",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/utf16Count"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/alignedOffset(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/closeUndoGroup()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/commitMarkedText(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/copyableSelection()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/deleteBackward()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/deleteForward()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/deleteSelection()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/deleteSurroundingText(beforeBytes:afterBytes:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/deleteWordBackward()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/deleteWordForward()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/discardUndoHistory()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/insert(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/moveCaret(_:extendingSelection:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/redo()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/replace(range:with:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/selectAll()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/setCaret(at:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/setMarkedText(_:selectedRange:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/setSecure(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/setSelection(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/surroundingText(maximumBytes:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/takeSecureBytes()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/undo()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/unmarkText()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/utf16Offset(forUTF8:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/utf8Offset(forUTF16:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/CustomStringConvertible-Implementations",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/texteditormodel"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextEditorModel"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextEditorModel"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextEditorModel",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/CustomStringConvertible-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/CustomStringConvertible-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "CustomStringConvertible Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/customstringconvertible-implementations"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/affinity": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "affinity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics0B8AffinityO",
+      "text" : "TextAffinity"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/affinity",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "affinity",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/affinity"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/alignedOffset(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "alignedOffset"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/alignedOffset(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "alignedOffset(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/alignedoffset(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/canRedo": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "canRedo"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/canRedo",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "canRedo",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/canredo"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/canUndo": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "canUndo"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/canUndo",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "canUndo",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/canundo"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/closeUndoGroup()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "closeUndoGroup"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/closeUndoGroup()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "closeUndoGroup()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/closeundogroup()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/commitMarkedText(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "commitMarkedText"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/commitMarkedText(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "commitMarkedText(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/commitmarkedtext(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/copyableSelection()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "copyableSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/copyableSelection()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "copyableSelection()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/copyableselection()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/deleteBackward()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteBackward"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/deleteBackward()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteBackward()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/deletebackward()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/deleteForward()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteForward"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/deleteForward()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteForward()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/deleteforward()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/deleteSelection()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/deleteSelection()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteSelection()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/deleteselection()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/deleteSurroundingText(beforeBytes:afterBytes:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteSurroundingText"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "beforeBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "afterBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/deleteSurroundingText(beforeBytes:afterBytes:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteSurroundingText(beforeBytes:afterBytes:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/deletesurroundingtext(beforebytes:afterbytes:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/deleteWordBackward()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteWordBackward"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/deleteWordBackward()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteWordBackward()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/deletewordbackward()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/deleteWordForward()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteWordForward"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/deleteWordForward()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteWordForward()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/deletewordforward()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/discardUndoHistory()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "discardUndoHistory"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/discardUndoHistory()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "discardUndoHistory()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/discardundohistory()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/displayText": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "displayText"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/displayText",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "displayText",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/displaytext"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/hasMarkedText": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hasMarkedText"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/hasMarkedText",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hasMarkedText",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/hasmarkedtext"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/init(text:isSecure:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "isSecure"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/init(text:isSecure:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(text:isSecure:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/init(text:issecure:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/insert(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "insert"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/insert(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "insert(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/insert(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/isCopyable": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isCopyable"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/isCopyable",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isCopyable",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/iscopyable"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/isEmpty": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isEmpty"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/isEmpty",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isEmpty",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/isempty"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/isSecure": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isSecure"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/isSecure",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isSecure",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/issecure"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/markedRange": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "markedRange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/markedRange",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "markedRange",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/markedrange"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/maximumLength": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "maximumLength"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/maximumLength",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "maximumLength",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/maximumlength"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/moveCaret(_:extendingSelection:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "moveCaret"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextEditing0B8MovementO",
+      "text" : "TextMovement"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "extendingSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/moveCaret(_:extendingSelection:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "moveCaret(_:extendingSelection:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/movecaret(_:extendingselection:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/redo()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "redo"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/redo()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "redo()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/redo()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/replace(range:with:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "replace"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "range"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "with"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/replace(range:with:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "replace(range:with:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/replace(range:with:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/selectAll()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectAll"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/selectAll()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectAll()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/selectall()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/selection": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selection"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextEditing0B9SelectionV",
+      "text" : "TextSelection"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/selection",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selection",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/selection"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/setCaret(at:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setCaret"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/setCaret(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setCaret(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/setcaret(at:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/setMarkedText(_:selectedRange:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setMarkedText"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "selectedRange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">?)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/setMarkedText(_:selectedRange:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setMarkedText(_:selectedRange:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/setmarkedtext(_:selectedrange:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/setSecure(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setSecure"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/setSecure(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setSecure(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/setsecure(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/setSelection(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextEditing0B9SelectionV",
+      "text" : "TextSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/setSelection(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setSelection(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/setselection(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/surroundingText(maximumBytes:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "surroundingText"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "maximumBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> (text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", cursor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", anchor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/surroundingText(maximumBytes:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "surroundingText(maximumBytes:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/surroundingtext(maximumbytes:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/takeSecureBytes()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "takeSecureBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextEditing11SecureBytesV",
+      "text" : "SecureBytes"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/takeSecureBytes()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "takeSecureBytes()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/takesecurebytes()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/text": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/text",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "text",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/text"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/undo()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "undo"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/undo()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "undo()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/undo()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/unmarkText()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "unmarkText"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/unmarkText()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "unmarkText()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/unmarktext()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/utf16Count": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "utf16Count"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/utf16Count",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "utf16Count",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/utf16count"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/utf16Offset(forUTF8:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "utf16Offset"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forUTF8"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/utf16Offset(forUTF8:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "utf16Offset(forUTF8:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/utf16offset(forutf8:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TextEditorModel/utf8Offset(forUTF16:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "utf8Offset"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forUTF16"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TextEditorModel\/utf8Offset(forUTF16:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "utf8Offset(forUTF16:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/texteditormodel\/utf8offset(forutf16:)"
+},
+"doc://org.nucleus-os.NucleusUI/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s23CustomStringConvertibleP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s23CustomStringConvertibleP",
+  "title" : "Swift.CustomStringConvertible",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s8CopyableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s8CopyableP",
+  "title" : "Swift.Copyable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s9EscapableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s9EscapableP",
+  "title" : "Swift.Escapable",
+  "type" : "unresolvable"
+}
+}
+}

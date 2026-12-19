@@ -1,0 +1,451 @@
+{
+  "abstract" : [
+    {
+      "text" : "This world-space transform re-expressed relative to ",
+      "type" : "text"
+    },
+    {
+      "code" : "camera",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and narrowed to Float:",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "Float(self × translation(camera))",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Its input is then a camera-relative position, small",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "enough for Float wherever the world is.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath",
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Matrix4x4"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Matrix4x4\/relative(to:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "conformance" : {
+      "availabilityPrefix" : [
+        {
+          "text" : "Available when",
+          "type" : "text"
+        }
+      ],
+      "conformancePrefix" : [
+        {
+          "text" : "Conforms when",
+          "type" : "text"
+        }
+      ],
+      "constraints" : [
+        {
+          "code" : "Scalar",
+          "type" : "codeVoice"
+        },
+        {
+          "text" : " is ",
+          "type" : "text"
+        },
+        {
+          "code" : "Double",
+          "type" : "codeVoice"
+        },
+        {
+          "text" : ".",
+          "type" : "text"
+        }
+      ]
+    },
+    "extendedModule" : "GPUMath",
+    "externalID" : "s:7GPUMath9Matrix4x4VAASdRszrlE8relative2toACySfGs5SIMD3VySdG_tF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "relative"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "to"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUMath5DVec3a",
+        "text" : "DVec3"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+        "text" : "Matrix4x4"
+      },
+      {
+        "kind" : "text",
+        "text" : "<"
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sf",
+        "text" : "Float"
+      },
+      {
+        "kind" : "text",
+        "text" : ">"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUMath"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "relative(to:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "relative"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "to"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "camera"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/DVec3",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUMath5DVec3a",
+              "text" : "DVec3"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Matrix4x4",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+              "text" : "Matrix4x4"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sf",
+              "text" : "Float"
+            },
+            {
+              "kind" : "text",
+              "text" : ">"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpumath\/matrix4x4\/relative(to:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUMath",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/DVec3": {
+  "abstract" : [
+    {
+      "text" : "World positions: metres, double precision (scene origins reach 10⁷ m).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DVec3"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/DVec3",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DVec3"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DVec3",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/dvec3"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Matrix4x4": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Matrix4x4"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Matrix4x4",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Matrix4x4"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Matrix4x4",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/matrix4x4"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Matrix4x4/relative(to:)": {
+  "abstract" : [
+    {
+      "text" : "This world-space transform re-expressed relative to ",
+      "type" : "text"
+    },
+    {
+      "code" : "camera",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and narrowed to Float:",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "Float(self × translation(camera))",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Its input is then a camera-relative position, small",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "enough for Float wherever the world is.",
+      "type" : "text"
+    }
+  ],
+  "conformance" : {
+    "availabilityPrefix" : [
+      {
+        "text" : "Available when",
+        "type" : "text"
+      }
+    ],
+    "conformancePrefix" : [
+      {
+        "text" : "Conforms when",
+        "type" : "text"
+      }
+    ],
+    "constraints" : [
+      {
+        "code" : "Scalar",
+        "type" : "codeVoice"
+      },
+      {
+        "text" : " is ",
+        "type" : "text"
+      },
+      {
+        "code" : "Double",
+        "type" : "codeVoice"
+      },
+      {
+        "text" : ".",
+        "type" : "text"
+      }
+    ]
+  },
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "relative"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath5DVec3a",
+      "text" : "DVec3"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+      "text" : "Matrix4x4"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Matrix4x4\/relative(to:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "relative(to:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/matrix4x4\/relative(to:)"
+}
+}
+}

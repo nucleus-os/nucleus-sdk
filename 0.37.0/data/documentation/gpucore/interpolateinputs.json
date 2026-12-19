@@ -1,0 +1,1198 @@
+{
+  "abstract" : [
+    {
+      "text" : "One interpolation’s inputs: ",
+      "type" : "text"
+    },
+    {
+      "code" : "color",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and ",
+      "type" : "text"
+    },
+    {
+      "code" : "previousColor",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " are the two real frames (final,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "display-referred); depth, motion, jitter and the matrices describe ",
+      "type" : "text"
+    },
+    {
+      "code" : "color",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUCore17InterpolateInputsV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "InterpolateInputs"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUCore"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "InterpolateInputs"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "InterpolateInputs"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "InterpolateInputs"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/s15BitwiseCopyableP",
+        "doc:\/\/org.nucleus-os.GPUCore\/s8SendableP",
+        "doc:\/\/org.nucleus-os.GPUCore\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/init(color:previousColor:depth:motion:output:motionScale:jitter:deltaTime:near:far:fovYDegrees:aspect:reset:depthReversed:worldToView:viewToClip:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/aspect",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/color",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/deltaTime",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/depth",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/depthReversed",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/far",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/fovYDegrees",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/jitter",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/motion",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/motionScale",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/near",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/output",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/previousColor",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/reset",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/viewToClip",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/worldToView"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpucore\/interpolateinputs"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUCore",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs": {
+  "abstract" : [
+    {
+      "text" : "One interpolation’s inputs: ",
+      "type" : "text"
+    },
+    {
+      "code" : "color",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and ",
+      "type" : "text"
+    },
+    {
+      "code" : "previousColor",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " are the two real frames (final,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "display-referred); depth, motion, jitter and the matrices describe ",
+      "type" : "text"
+    },
+    {
+      "code" : "color",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InterpolateInputs"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InterpolateInputs"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InterpolateInputs",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/aspect": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "aspect"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/aspect",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "aspect",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/aspect"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/color": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "color"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/color",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "color",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/color"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/deltaTime": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deltaTime"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/deltaTime",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deltaTime",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/deltatime"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/depth": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "depth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/depth",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "depth",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/depth"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/depthReversed": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "depthReversed"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/depthReversed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "depthReversed",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/depthreversed"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/far": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "far"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/far",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "far",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/far"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/fovYDegrees": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "fovYDegrees"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/fovYDegrees",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "fovYDegrees",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/fovydegrees"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/init(color:previousColor:depth:motion:output:motionScale:jitter:deltaTime:near:far:fovYDegrees:aspect:reset:depthReversed:worldToView:viewToClip:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "color"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "previousColor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "depth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "motion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "output"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "motionScale"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD2V",
+      "text" : "SIMD2"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "jitter"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD2V",
+      "text" : "SIMD2"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "deltaTime"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "near"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "far"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fovYDegrees"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "aspect"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "reset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "depthReversed"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "worldToView"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+      "text" : "Matrix4x4"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "viewToClip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+      "text" : "Matrix4x4"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/init(color:previousColor:depth:motion:output:motionScale:jitter:deltaTime:near:far:fovYDegrees:aspect:reset:depthReversed:worldToView:viewToClip:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(color:previousColor:depth:motion:output:motionScale:jitter:deltaTime:near:far:fovYDegrees:aspect:reset:depthReversed:worldToView:viewToClip:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/init(color:previouscolor:depth:motion:output:motionscale:jitter:deltatime:near:far:fovydegrees:aspect:reset:depthreversed:worldtoview:viewtoclip:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/jitter": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "jitter"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD2V",
+      "text" : "SIMD2"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/jitter",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "jitter",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/jitter"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/motion": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "motion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/motion",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "motion",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/motion"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/motionScale": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "motionScale"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD2V",
+      "text" : "SIMD2"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/motionScale",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "motionScale",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/motionscale"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/near": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "near"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/near",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "near",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/near"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/output": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "output"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/output",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "output",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/output"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/previousColor": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "previousColor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/previousColor",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "previousColor",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/previouscolor"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/reset": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/reset",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reset",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/reset"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/viewToClip": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "viewToClip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+      "text" : "Matrix4x4"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/viewToClip",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "viewToClip",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/viewtoclip"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/InterpolateInputs/worldToView": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "worldToView"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+      "text" : "Matrix4x4"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/InterpolateInputs\/worldToView",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "worldToView",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/interpolateinputs\/worldtoview"
+},
+"doc://org.nucleus-os.GPUCore/s15BitwiseCopyableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s15BitwiseCopyableP",
+  "title" : "Swift.BitwiseCopyable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

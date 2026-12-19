@@ -1,0 +1,363 @@
+{
+  "abstract" : [
+    {
+      "text" : "Inherited from ",
+      "type" : "text"
+    },
+    {
+      "code" : "RenderDevice.beginRender(_:label:)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/beginRender(_:label:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "extendedModule" : "GPUMetal",
+    "externalID" : "s:8GPUMetal11MetalDeviceV11beginRender_5labelSo04MTL4E14CommandEncoder_p7GPUCore0E14PassDescriptorV_s12StaticStringVtF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "beginRender"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUCore20RenderPassDescriptorV",
+        "text" : "RenderPassDescriptor"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "label"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s12StaticStringV",
+        "text" : "StaticString"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "any"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "c:objc(pl)MTL4RenderCommandEncoder",
+        "text" : "MTL4RenderCommandEncoder"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUMetal"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "beginRender(_:label:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "mutating"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "beginRender"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "_"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "descriptor"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderPassDescriptor",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUCore20RenderPassDescriptorV",
+              "text" : "RenderPassDescriptor"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "label"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s12StaticStringV",
+              "text" : "StaticString"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "any"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "c:objc(pl)MTL4RenderCommandEncoder",
+              "text" : "MTL4RenderCommandEncoder"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpumetal\/metaldevice\/beginrender(_:label:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderPassDescriptor": {
+  "abstract" : [
+    {
+      "text" : "A render pass’s targets: up to eight colour attachments and an optional depth attachment.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RenderPassDescriptor"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderPassDescriptor",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RenderPassDescriptor"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "RenderPassDescriptor",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderpassdescriptor"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUMetal",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MetalDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MetalDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MetalDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/beginRender(_:label:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "beginRender"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore20RenderPassDescriptorV",
+      "text" : "RenderPassDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "label"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s12StaticStringV",
+      "text" : "StaticString"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "any"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(pl)MTL4RenderCommandEncoder",
+      "text" : "MTL4RenderCommandEncoder"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/beginRender(_:label:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "beginRender(_:label:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/beginrender(_:label:)"
+}
+}
+}

@@ -1,0 +1,947 @@
+{
+  "abstract" : [
+    {
+      "text" : "Context-owned UI request\/cache layer over ",
+      "type" : "text"
+    },
+    {
+      "code" : "ImageResource",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI20ImageRequestPipelineC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ImageRequestPipeline"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ImageRequestPipeline"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "ImageRequestPipeline"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ImageRequestPipeline"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "This layer resolves source identity and coalesces registration. It does not",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "decode pixels: registrations feed the existing renderer-owned",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "code" : "ImageDecodeQueue",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " when published. Resolving a file, ",
+              "type" : "text"
+            },
+            {
+              "code" : "data:",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : ", or remote",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "source reads its bytes off the main actor and its header for the image’s",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "size, and is cached apart from registrations, so the same source at",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "another size, or measured with ",
+              "type" : "text"
+            },
+            {
+              "code" : "resolve(_:)",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : ", is read once.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/cachedDecodedByteCost",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/cachedEntryCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/consumerCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/inFlightRequestCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/negativeEntryCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/remoteImageLoader"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/cachedResolution(for:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/handleMemoryPressure()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/invalidateHostResources()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/request(_:completion:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/resolve(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/shutdown()"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Aliases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/Completion",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/Diagnostic"
+      ],
+      "title" : "Type Aliases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/imagerequestpipeline"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline": {
+  "abstract" : [
+    {
+      "text" : "Context-owned UI request\/cache layer over ",
+      "type" : "text"
+    },
+    {
+      "code" : "ImageResource",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ImageRequestPipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ImageRequestPipeline"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ImageRequestPipeline",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/Completion": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Completion"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/Completion",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Completion"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ImageRequestPipeline.Completion",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/completion"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/Diagnostic": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Diagnostic"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/Diagnostic",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Diagnostic"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ImageRequestPipeline.Diagnostic",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/diagnostic"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/cachedDecodedByteCost": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cachedDecodedByteCost"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/cachedDecodedByteCost",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cachedDecodedByteCost",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/cacheddecodedbytecost"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/cachedEntryCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cachedEntryCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/cachedEntryCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cachedEntryCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/cachedentrycount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/cachedResolution(for:)": {
+  "abstract" : [
+    {
+      "text" : "The source’s resolution, when the pipeline holds it, without reading.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cachedResolution"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "for"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18ImageRequestSourceO",
+      "text" : "ImageRequestSource"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI19ResolvedImageSourceV",
+      "text" : "ResolvedImageSource"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/cachedResolution(for:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cachedResolution(for:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/cachedresolution(for:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/consumerCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "consumerCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/consumerCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "consumerCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/consumercount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/handleMemoryPressure()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "handleMemoryPressure"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/handleMemoryPressure()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "handleMemoryPressure()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/handlememorypressure()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/inFlightRequestCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "inFlightRequestCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/inFlightRequestCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "inFlightRequestCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/inflightrequestcount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/invalidateHostResources()": {
+  "abstract" : [
+    {
+      "text" : "Separates registrations from a replaced renderer\/resource host",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "generation. Outstanding work is cancelled because it names the old host.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidateHostResources"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/invalidateHostResources()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "invalidateHostResources()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/invalidatehostresources()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/negativeEntryCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "negativeEntryCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/negativeEntryCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "negativeEntryCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/negativeentrycount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/remoteImageLoader": {
+  "abstract" : [
+    {
+      "text" : "Fetches ",
+      "type" : "text"
+    },
+    {
+      "code" : ".remote",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " sources. Without one, a remote request fails as",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "unresolved. The owner of a transport installs it, as a React Native",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "runtime installs its HTTP client for the context its views are in.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "remoteImageLoader"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17RemoteImageLoaderV",
+      "text" : "RemoteImageLoader"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/remoteImageLoader",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "remoteImageLoader",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/remoteimageloader"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/request(_:completion:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "request"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI12ImageRequestV",
+      "text" : "ImageRequest"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "completion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI20ImageRequestPipelineC10Completiona",
+      "text" : "Completion"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17ImageRequestTokenC",
+      "text" : "ImageRequestToken"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/request(_:completion:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "request(_:completion:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/request(_:completion:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/resolve(_:)": {
+  "abstract" : [
+    {
+      "text" : "Reads a file, ",
+      "type" : "text"
+    },
+    {
+      "code" : "data:",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", or remote source and its header, from the cache",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "when it holds the source and a remote source’s cache policy allows.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Concurrent calls for one source share one read. An icon resolves per",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "size through ",
+      "type" : "text"
+    },
+    {
+      "code" : "request(_:completion:)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " alone, and is invalid here.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resolve"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18ImageRequestSourceO",
+      "text" : "ImageRequestSource"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6ResultO",
+      "text" : "Result"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI19ResolvedImageSourceV",
+      "text" : "ResolvedImageSource"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI19ImageRequestFailureO",
+      "text" : "ImageRequestFailure"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/resolve(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resolve(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/resolve(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageRequestPipeline/shutdown()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "shutdown"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageRequestPipeline\/shutdown()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "shutdown()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imagerequestpipeline\/shutdown()"
+},
+"doc://org.nucleus-os.NucleusUI/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

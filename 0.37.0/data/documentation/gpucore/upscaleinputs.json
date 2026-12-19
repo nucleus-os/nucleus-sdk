@@ -1,0 +1,1093 @@
+{
+  "abstract" : [
+    {
+      "text" : "One frame’s upscaler inputs. ",
+      "type" : "text"
+    },
+    {
+      "code" : "depth",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is device depth (reversed-Z when ",
+      "type" : "text"
+    },
+    {
+      "code" : "depthReversed",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ");",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "motion",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " holds previous − current position in UV units, scaled to pixels by ",
+      "type" : "text"
+    },
+    {
+      "code" : "motionScale",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ";",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "jitter",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is this frame’s sample offset in input pixels; normals are world-space.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUCore13UpscaleInputsV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "UpscaleInputs"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUCore"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "UpscaleInputs"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "UpscaleInputs"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "UpscaleInputs"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/s15BitwiseCopyableP",
+        "doc:\/\/org.nucleus-os.GPUCore\/s8SendableP",
+        "doc:\/\/org.nucleus-os.GPUCore\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/init(color:depth:motion:output:jitter:motionScale:reset:depthReversed:worldToView:viewToClip:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/color",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/depth",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/depthReversed",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/diffuseAlbedo",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/jitter",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/motion",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/motionScale",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/normal",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/output",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/reset",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/roughness",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/specularAlbedo",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/specularHitDistance",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/viewToClip",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/worldToView"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpucore\/upscaleinputs"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUCore",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs": {
+  "abstract" : [
+    {
+      "text" : "One frame’s upscaler inputs. ",
+      "type" : "text"
+    },
+    {
+      "code" : "depth",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is device depth (reversed-Z when ",
+      "type" : "text"
+    },
+    {
+      "code" : "depthReversed",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ");",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "motion",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " holds previous − current position in UV units, scaled to pixels by ",
+      "type" : "text"
+    },
+    {
+      "code" : "motionScale",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ";",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "jitter",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is this frame’s sample offset in input pixels; normals are world-space.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "UpscaleInputs"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "UpscaleInputs"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "UpscaleInputs",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/color": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "color"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/color",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "color",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/color"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/depth": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "depth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/depth",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "depth",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/depth"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/depthReversed": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "depthReversed"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/depthReversed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "depthReversed",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/depthreversed"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/diffuseAlbedo": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "diffuseAlbedo"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/diffuseAlbedo",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "diffuseAlbedo",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/diffusealbedo"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/init(color:depth:motion:output:jitter:motionScale:reset:depthReversed:worldToView:viewToClip:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "color"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "depth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "motion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "output"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "jitter"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD2V",
+      "text" : "SIMD2"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "motionScale"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD2V",
+      "text" : "SIMD2"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "reset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "depthReversed"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "worldToView"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+      "text" : "Matrix4x4"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "viewToClip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+      "text" : "Matrix4x4"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/init(color:depth:motion:output:jitter:motionScale:reset:depthReversed:worldToView:viewToClip:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(color:depth:motion:output:jitter:motionScale:reset:depthReversed:worldToView:viewToClip:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/init(color:depth:motion:output:jitter:motionscale:reset:depthreversed:worldtoview:viewtoclip:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/jitter": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "jitter"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD2V",
+      "text" : "SIMD2"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/jitter",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "jitter",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/jitter"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/motion": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "motion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/motion",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "motion",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/motion"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/motionScale": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "motionScale"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD2V",
+      "text" : "SIMD2"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/motionScale",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "motionScale",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/motionscale"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/normal": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "normal"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/normal",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "normal",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/normal"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/output": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "output"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/output",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "output",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/output"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/reset": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/reset",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reset",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/reset"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/roughness": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "roughness"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/roughness",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "roughness",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/roughness"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/specularAlbedo": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "specularAlbedo"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/specularAlbedo",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "specularAlbedo",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/specularalbedo"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/specularHitDistance": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "specularHitDistance"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/specularHitDistance",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "specularHitDistance",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/specularhitdistance"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/viewToClip": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "viewToClip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+      "text" : "Matrix4x4"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/viewToClip",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "viewToClip",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/viewtoclip"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/UpscaleInputs/worldToView": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "worldToView"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath9Matrix4x4V",
+      "text" : "Matrix4x4"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/UpscaleInputs\/worldToView",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "worldToView",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/upscaleinputs\/worldtoview"
+},
+"doc://org.nucleus-os.GPUCore/s15BitwiseCopyableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s15BitwiseCopyableP",
+  "title" : "Swift.BitwiseCopyable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

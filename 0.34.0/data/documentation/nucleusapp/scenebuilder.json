@@ -1,0 +1,722 @@
+{
+  "abstract" : [
+    {
+      "text" : "Result builder for scene bodies (",
+      "type" : "text"
+    },
+    {
+      "code" : "@SceneBuilder var body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "). Normalizes each scene to an",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "existential and collects a block into a ",
+      "type" : "text"
+    },
+    {
+      "code" : "_SceneList",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", with the usual optional \/ either \/",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "array forms so ",
+      "type" : "text"
+    },
+    {
+      "code" : "if",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", ",
+      "type" : "text"
+    },
+    {
+      "code" : "if\/else",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", and ",
+      "type" : "text"
+    },
+    {
+      "code" : "for",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " work in a body. ",
+      "type" : "text"
+    },
+    {
+      "code" : "@MainActor",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " because the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "scenes it constructs are main-actor-isolated (",
+      "type" : "text"
+    },
+    {
+      "code" : "Scene",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is ",
+      "type" : "text"
+    },
+    {
+      "code" : "@MainActor",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ").",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:10NucleusApp12SceneBuilderO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "SceneBuilder"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusApp"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "SceneBuilder"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "SceneBuilder"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@resultBuilder"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "SceneBuilder"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/s8SendableP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Type-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder\/buildArray(_:)",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder\/buildBlock(_:)",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder\/buildEither(first:)",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder\/buildEither(second:)",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder\/buildExpression(_:)",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder\/buildOptional(_:)"
+      ],
+      "title" : "Type Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusapp\/scenebuilder"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusApp",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/SceneBuilder": {
+  "abstract" : [
+    {
+      "text" : "Result builder for scene bodies (",
+      "type" : "text"
+    },
+    {
+      "code" : "@SceneBuilder var body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "). Normalizes each scene to an",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "existential and collects a block into a ",
+      "type" : "text"
+    },
+    {
+      "code" : "_SceneList",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", with the usual optional \/ either \/",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "array forms so ",
+      "type" : "text"
+    },
+    {
+      "code" : "if",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", ",
+      "type" : "text"
+    },
+    {
+      "code" : "if\/else",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", and ",
+      "type" : "text"
+    },
+    {
+      "code" : "for",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " work in a body. ",
+      "type" : "text"
+    },
+    {
+      "code" : "@MainActor",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " because the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "scenes it constructs are main-actor-isolated (",
+      "type" : "text"
+    },
+    {
+      "code" : "Scene",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is ",
+      "type" : "text"
+    },
+    {
+      "code" : "@MainActor",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ").",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SceneBuilder"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SceneBuilder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SceneBuilder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenebuilder"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/SceneBuilder/buildArray(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "buildArray"
+    },
+    {
+      "kind" : "text",
+      "text" : "(["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp10_SceneListV",
+      "text" : "_SceneList"
+    },
+    {
+      "kind" : "text",
+      "text" : "]) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp10_SceneListV",
+      "text" : "_SceneList"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder\/buildArray(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "buildArray(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenebuilder\/buildarray(_:)"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/SceneBuilder/buildBlock(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "buildBlock"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "keyword",
+      "text" : "any"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp5SceneP",
+      "text" : "Scene"
+    },
+    {
+      "kind" : "text",
+      "text" : "...) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp10_SceneListV",
+      "text" : "_SceneList"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder\/buildBlock(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "buildBlock(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenebuilder\/buildblock(_:)"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/SceneBuilder/buildEither(first:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "buildEither"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "first"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp10_SceneListV",
+      "text" : "_SceneList"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp10_SceneListV",
+      "text" : "_SceneList"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder\/buildEither(first:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "buildEither(first:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenebuilder\/buildeither(first:)"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/SceneBuilder/buildEither(second:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "buildEither"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "second"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp10_SceneListV",
+      "text" : "_SceneList"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp10_SceneListV",
+      "text" : "_SceneList"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder\/buildEither(second:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "buildEither(second:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenebuilder\/buildeither(second:)"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/SceneBuilder/buildExpression(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "buildExpression"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "S"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp12SceneBuilderO15buildExpressionyAA0C0_pxAaERzlFZ1SL_xmfp",
+      "text" : "S"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "any"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp5SceneP",
+      "text" : "Scene"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder\/buildExpression(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "buildExpression(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenebuilder\/buildexpression(_:)"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/SceneBuilder/buildOptional(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "buildOptional"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp10_SceneListV",
+      "text" : "_SceneList"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp10_SceneListV",
+      "text" : "_SceneList"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder\/buildOptional(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "buildOptional(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenebuilder\/buildoptional(_:)"
+},
+"doc://org.nucleus-os.NucleusApp/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

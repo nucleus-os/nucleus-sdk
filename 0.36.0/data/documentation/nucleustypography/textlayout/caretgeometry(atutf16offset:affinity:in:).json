@@ -1,0 +1,477 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography",
+        "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/caretGeometry(atUTF16Offset:affinity:in:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:17NucleusTypography10TextLayoutV13caretGeometry13atUTF16Offset8affinity2inAA0c5CaretF0VSgSi_0aC7Metrics0C8AffinityOAA0C6SystemCtF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "caretGeometry"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "atUTF16Offset"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "affinity"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:18NucleusTextMetrics0B8AffinityO",
+        "text" : "TextAffinity"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "in"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:17NucleusTypography10TextSystemC",
+        "text" : "TextSystem"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:17NucleusTypography17TextCaretGeometryV",
+        "text" : "TextCaretGeometry"
+      },
+      {
+        "kind" : "text",
+        "text" : "?"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusTypography"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "caretGeometry(atUTF16Offset:affinity:in:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "caretGeometry"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "atUTF16Offset"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "offset"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "affinity"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextAffinity",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:18NucleusTextMetrics0B8AffinityO",
+              "text" : "TextAffinity"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .downstream, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "in"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "textSystem"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextSystem",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:17NucleusTypography10TextSystemC",
+              "text" : "TextSystem"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextCaretGeometry",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:17NucleusTypography17TextCaretGeometryV",
+              "text" : "TextCaretGeometry"
+            },
+            {
+              "kind" : "text",
+              "text" : "?"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleustypography\/textlayout\/caretgeometry(atutf16offset:affinity:in:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusTypography",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextAffinity": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextAffinity"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextAffinity",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextAffinity"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextAffinity",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textaffinity"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextCaretGeometry": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextCaretGeometry"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextCaretGeometry",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextCaretGeometry"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextCaretGeometry",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textcaretgeometry"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextLayout"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextLayout"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextLayout",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextLayout/caretGeometry(atUTF16Offset:affinity:in:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "caretGeometry"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "atUTF16Offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "affinity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextMetrics0B8AffinityO",
+      "text" : "TextAffinity"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography10TextSystemC",
+      "text" : "TextSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17NucleusTypography17TextCaretGeometryV",
+      "text" : "TextCaretGeometry"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextLayout\/caretGeometry(atUTF16Offset:affinity:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "caretGeometry(atUTF16Offset:affinity:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textlayout\/caretgeometry(atutf16offset:affinity:in:)"
+},
+"doc://org.nucleus-os.NucleusTypography/documentation/NucleusTypography/TextSystem": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextSystem"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTypography\/documentation\/NucleusTypography\/TextSystem",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextSystem"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextSystem",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustypography\/textsystem"
+}
+}
+}

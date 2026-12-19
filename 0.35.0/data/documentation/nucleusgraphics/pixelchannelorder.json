@@ -1,0 +1,539 @@
+{
+  "abstract" : [
+    {
+      "text" : "The channel orders a raw pixel buffer can arrive in.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15NucleusGraphics17PixelChannelOrderO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "PixelChannelOrder"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusGraphics"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "PixelChannelOrder"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "PixelChannelOrder"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "PixelChannelOrder"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Notifications carry pixels over D-Bus rather than a path, and the sender",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "chooses the layout — so this is not a menu of conveniences, it is the set",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "that actually shows up.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/s12CaseIterableP",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/SH",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/SY",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/argb",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/bgr",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/bgra",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/rgb",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/rgba"
+      ],
+      "title" : "Enumeration Cases"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/hasAlpha",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/sourceBytesPerPixel"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/Equatable-Implementations",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/RawRepresentable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusgraphics\/pixelchannelorder"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusGraphics/SH": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusGraphics/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusGraphics/SY": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusGraphics",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PixelChannelOrder": {
+  "abstract" : [
+    {
+      "text" : "The channel orders a raw pixel buffer can arrive in.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PixelChannelOrder"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PixelChannelOrder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PixelChannelOrder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/pixelchannelorder"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PixelChannelOrder/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/pixelchannelorder\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PixelChannelOrder/RawRepresentable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/RawRepresentable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "RawRepresentable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/pixelchannelorder\/rawrepresentable-implementations"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PixelChannelOrder/argb": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "argb"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/argb",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PixelChannelOrder.argb",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/pixelchannelorder\/argb"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PixelChannelOrder/bgr": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bgr"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/bgr",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PixelChannelOrder.bgr",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/pixelchannelorder\/bgr"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PixelChannelOrder/bgra": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bgra"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/bgra",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PixelChannelOrder.bgra",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/pixelchannelorder\/bgra"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PixelChannelOrder/hasAlpha": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hasAlpha"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/hasAlpha",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hasAlpha",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/pixelchannelorder\/hasalpha"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PixelChannelOrder/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/pixelchannelorder\/init(rawvalue:)"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PixelChannelOrder/rgb": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rgb"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/rgb",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PixelChannelOrder.rgb",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/pixelchannelorder\/rgb"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PixelChannelOrder/rgba": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rgba"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/rgba",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PixelChannelOrder.rgba",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/pixelchannelorder\/rgba"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PixelChannelOrder/sourceBytesPerPixel": {
+  "abstract" : [
+    {
+      "text" : "Bytes per pixel in the ",
+      "type" : "text"
+    },
+    {
+      "inlineContent" : [
+        {
+          "text" : "source",
+          "type" : "text"
+        }
+      ],
+      "type" : "emphasis"
+    },
+    {
+      "text" : " layout.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "sourceBytesPerPixel"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PixelChannelOrder\/sourceBytesPerPixel",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "sourceBytesPerPixel",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/pixelchannelorder\/sourcebytesperpixel"
+},
+"doc://org.nucleus-os.NucleusGraphics/s12CaseIterableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/s12CaseIterableP",
+  "title" : "Swift.CaseIterable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusGraphics/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusGraphics/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}
