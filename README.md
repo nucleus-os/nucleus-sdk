@@ -1,0 +1,92 @@
+# Nucleus SDK
+
+> **Use at your own risk.** Experimental builds can cause system instability,
+> data loss or service interruptions. Nucleus comes without warranty to the
+> extent permitted by law. See the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0)
+> and the SDK's `LICENSE`, `NOTICE` and `THIRD-PARTY-NOTICES.txt`.
+
+The Swift package for building apps and games on [Nucleus](https://github.com/nucleus-os/nucleus).
+It is generated from a verified revision of the Nucleus repository and published as version
+tags; `main` holds the newest. Changes go to the Nucleus repository, not here.
+
+Use the [latest version](https://github.com/nucleus-os/nucleus-sdk/releases/latest):
+
+```swift
+.package(url: "https://github.com/nucleus-os/nucleus-sdk", .upToNextMinor(from: "<latest version>"))
+```
+
+`swift package update` then takes only versions that keep the API you build
+against. A version that removes or changes public API raises the middle
+number, and you move to it by changing the requirement. Its
+[release](https://github.com/nucleus-os/nucleus-sdk/releases) lists what
+it breaks and what else changed. `from:` would accept every version below 1.0,
+the breaking ones included.
+
+Build and distribute the app with the runtime from the same resolved SDK.
+The package does not check the version of a separately installed runtime.
+
+Products:
+
+- `Nucleus` includes NucleusUI and the app model. Use `View(flow:)` or
+  `View(grid:)` with `setArrangedBody` for automatic layout. Read logical
+  frames, insets, overflow and baselines from `view.layoutResult`.
+- `NucleusGPU` provides math, device interfaces, profiling, Metal 4 and Linux
+  Vulkan 1.4 direct drawing. Use `RenderDevice` for shared triangle passes.
+  The Linux `NucleusShaders` build plugin compiles annotated Slang entry
+  points to SPIR-V. See the [SDK skill](skills/nucleus-sdk/SKILL.md#gpu-frames-in-a-window)
+  for supported targets and buffer layouts.
+- `NucleusFoundation` provides shared low-level utilities.
+- `NucleusDesktop` exposes the Linux desktop host and window contracts.
+- `NucleusSessionProtocol` provides the Linux desktop session channels.
+
+For layout clients migrating from the standalone products, remove the
+`Aufbau` and `AufbauCore` dependencies and rebuild with `import Nucleus`.
+Use unqualified names such as `LayoutStyle` and `LayoutGrid` in place of
+`AufbauCore.LayoutStyle` and `AufbauCore.LayoutGrid`. These values now
+belong to NucleusUI. Move placement to arranged views and implement
+`measure(_:)` on custom leaves. The standalone tree, host protocol and
+solver entry points have been removed. This change breaks source and binary
+compatibility.
+
+Both platforms use Swift 6.4 and `swift build`, and an application compiles
+none of Nucleus. A target needs `.interoperabilityMode(.Cxx)` only for C++
+of its own.
+
+- macOS 27 on Apple silicon with Xcode uses one prebuilt static archive. An
+  application needs no linker setting and has no framework to embed or sign.
+- Linux on x86_64 with glibc 2.43 or newer (Ubuntu 26.04 LTS or newer) uses the official
+  swift.org toolchain and one prebuilt static archive. It needs no
+  development package beyond those the toolchain's own installation names.
+  A desktop already has the system libraries an application loads. A
+  container or server may need them:
+
+  ```sh
+  sudo apt install libdrm2 libfontconfig1 libgbm1 libsystemd0 libvulkan1 libwayland-client0 libxkbcommon0
+  ```
+
+  An application runs on a processor of the x86-64-v3 level, which adds AVX2,
+  BMI2 and FMA: Intel's Core processors since Haswell and AMD's since
+  Excavator. On a lesser processor the program names the requirement and exits.
+
+  Nucleus is linked into the program. To link the Swift runtime in as well, so
+  that the program runs without a Swift installation, build with LLD, which
+  the toolchain includes:
+
+  ```sh
+  swift build -c release --static-swift-stdlib -Xswiftc -use-ld=lld
+  ```
+
+- API documentation: <https://nucleus-os.github.io/nucleus-sdk/>
+- Samples: <https://github.com/nucleus-os/samples>
+
+## Agent skill
+
+This repository is also a Claude Code plugin marketplace whose `nucleus-sdk` skill teaches an
+agent to build on the SDK:
+
+```text
+/plugin marketplace add nucleus-os/nucleus-sdk
+/plugin install nucleus-sdk@nucleus-os
+```
+
+Add `#<version>` to the marketplace to pin the skill to the SDK version a project uses.
