@@ -12,6 +12,12 @@ application imports `Nucleus`. Import `NucleusDesktop` to name the host’s
 `NucleusDesktopWindow`, `NucleusDesktopPopup` and `NucleusDesktopSubsurface`
 handles in callbacks and stored properties.
 
+For a standalone Linux desktop process, enter `NucleusDesktopHost.runMainLoop`
+from a synchronous main entry point. Inside its main-actor closure, use
+`await NucleusDesktopHost(configuration:asyncRenderWakeSink:)` and handle
+a nil result before creating windows. Return the process exit status from
+the closure. An ordinary `App` already enters the loop through `App.main()`.
+
 - `Nucleus`: NucleusUI (views, controls, text, layout, events) and the app model (`App`, scenes,
   windows), with each platform's host chosen at runtime. Use `Font`, `TextRun`,
   `TextLayout` and `TextLayoutLine` through `import Nucleus`. Supply the owning
@@ -58,7 +64,7 @@ let package = Package(
     name: "MyApp",
     platforms: [.macOS("27")],
     dependencies: [
-        .package(url: "https://github.com/nucleus-os/nucleus-sdk", .upToNextMinor(from: "<latest version>"))
+        .package(url: "https://github.com/nucleus-os/nucleus-sdk", exact: "<latest version>")
     ],
     targets: [
         .executableTarget(
@@ -73,12 +79,12 @@ let package = Package(
 ```
 
 - Nucleus is linked into the program. Add no linker setting or runpath, and embed no Nucleus
-  framework in an app bundle. Remove both from a project written for version 0.0.1.
-- One package serves macOS 27 on Apple silicon (Xcode's Swift 6.4) and Linux on x86_64 with glibc
-  2.43 or newer, such as Ubuntu 26.04 LTS (the official swift.org Swift 6.4 toolchain). Linux builds
-  need no development package beyond the toolchain's own. A desktop has the system libraries an app
-  loads. A container may need `libdrm2 libfontconfig1 libgbm1 libsystemd0 libvulkan1
-  libwayland-client0 libxkbcommon0`. Keep app code to Nucleus's API
+  framework in an app bundle. Remove both from a project that still has them.
+- Swift 6.4.4 is the one supported version. One package serves macOS 27 on Apple silicon (Xcode
+  27.3) and Linux on x86_64 with glibc 2.43 or newer, such as Ubuntu 26.04 LTS (the official
+  swift.org toolchain). Linux builds need no development package beyond the toolchain's own. A
+  desktop has the system libraries an app loads. A container may need `libdrm2 libfontconfig1
+  libgbm1 libsystemd0 libvulkan1 libwayland-client0 libxkbcommon0`. Keep app code to Nucleus's API
   and put platform frameworks such as Metal behind `#if canImport(Metal)` so it builds on both.
 - Add `.interoperabilityMode(.Cxx)` only to a target that uses C++ of its own.
 - A Linux app needs an x86-64-v3 processor (AVX2, BMI2 and FMA: Intel Core since Haswell, AMD since
@@ -88,12 +94,10 @@ let package = Package(
 - On Linux, `App.main()` opens Wayland windows through any compositor with xdg-shell, viewporter,
   and fractional-scale support; the window renders with Vulkan at the compositor's preferred
   scale. Input, text input, the clipboard, and external images on Linux are still to come.
-- Depend with `.upToNextMinor(from:)`. A version that removes or changes public API raises the middle
-  number, `0.N.P` to `0.N+1.0`, and one that does not raises the last. `swift package update` then
-  takes compatible versions alone. `from:` accepts every version below 1.0, the breaking ones
-  included, and `exact:` takes no update at all.
-- To move to a version that breaks the API, read what it breaks in its release notes and in those of
-  each breaking version between, change the requirement, then fix the code:
+- Depend with `exact:`. Any version before 0.1 may remove or change public API, and `from:` and
+  `.upToNextMinor(from:)` would accept it on `swift package update`.
+- To move to a newer version, read what it breaks in its release notes and in those of each version
+  between, change the requirement, then fix the code:
   `gh release view <version> --repo nucleus-os/nucleus-sdk`.
 - On Linux `swift build -c release --static-swift-stdlib -Xswiftc -use-ld=lld` links the Swift
   runtime in as well, so the program runs without a Swift installation. Without LLD that link fails
@@ -105,6 +109,44 @@ let package = Package(
   `swift package unedit nucleus-sdk` returns to the published version.
 
 ## An app
+
+For Web, select an SDK with `NucleusWeb.json`. Check the resolved project
+with `nucleus doctor --platform web` and add `--yes` to fetch missing
+downloads. Run `nucleus run --platform web` for a loopback URL or
+`nucleus run --platform web --check --capture frame.png --json` for
+a headless first-frame check in Chrome or Chromium. Choose a new PNG
+path. These commands require a Web-capable CLI. Use that CLI
+on Linux x86_64. Keep the native SwiftPM lockfile and run
+`nucleus build --platform web --output site` with a new output directory.
+Use `--archive FILE` for a local copy of the selected download. Serve
+the full site over HTTPS or localhost with `application/wasm` for Wasm.
+The Web target supports Chromium with hardware WebGPU. Use explicit model
+updates because Swift Observation is unavailable in this browser SDK.
+
+Android builds currently require an SDK candidate and the development CLI.
+From a locked Swift package on Linux x86_64, run
+`nucleus doctor --platform android --json` to inspect prerequisites.
+With consent, add `--yes` to install verified tools in the user cache.
+Supply JDK 17 and host libraries separately. Use `--device SERIAL` to
+check a selected Android 17 arm64 target. For a local ZIP whose SDK
+commit carries `NucleusAndroid.json`,
+resolve SwiftPM dependencies, set `NUCLEUS_ANDROID_SDKS` to an absolute
+installation root and use `nucleus sdk install --platform android --archive FILE`
+with the matching ZIP. The CLI reads the descriptor from the pinned
+commit under `.build/checkouts/nucleus-sdk`. Keep one executable target under `Sources/`
+depending only on Nucleus. With a matching SwiftPM lockfile, supply
+`Android/application.json` (for example
+`{"applicationId":"dev.nucleus.beacon","target":"Beacon","entry":"BeaconApp"}`)
+and run `nucleus build --platform android --json` from the package root.
+Use `Android/assets` and `Android/res` for Android resources. This
+produces a debug APK. For an authorized Android 17 arm64 device, use
+`nucleus devices --json` then `nucleus run --platform android --device SERIAL --check`.
+Add `--capture FILE` only for an explicit display capture. Keep the same
+debug signing key for updates. Persist `$HOME/.android` across isolated
+builds or supply a stable absolute `ANDROID_USER_HOME`. Gradle state
+defaults to `$HOME/.gradle` unless `GRADLE_USER_HOME` is set.
+The CLI refuses to replace an installation
+it does not own. The published Swift package alone lacks this support.
 
 ```swift
 import Nucleus
@@ -165,6 +207,13 @@ final class RootView: View {
   clipped to sRGB. An HDR photo with a gain map (Ultra HDR, ISO 21496-1) shows brighter than
   standard white as far as the display's current headroom allows, and its SDR version on a
   standard display.
+- In root layout, read `window?.windowScene?.insets` in logical points.
+  Use `safeArea` for controls clear of bars and cutouts or `unobscured` to
+  include the keyboard. Backgrounds can fill the window. Android reports
+  these edges and hosts without inset reporting return zero.
+- On Android, read `uiContext.services.filesDirectory` from a view for the
+  app's private files. Handle a missing directory and persist relative
+  names, since Android supplies the current path on attachment.
 - A scene's backing store follows its content: 8-bit sRGB until something draws a color beyond
   sRGB, then half-float extended sRGB. `WindowScene.displayHeadroom` says how far above
   standard white (`1`) the display shows colors now (`current`) and at most (`potential`);

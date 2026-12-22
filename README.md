@@ -9,18 +9,34 @@ The Swift package for building apps and games on [Nucleus](https://github.com/nu
 It is generated from a verified revision of the Nucleus repository and published as version
 tags; `main` holds the newest. Changes go to the Nucleus repository, not here.
 
+## Web support
+
+| Capability | Supported configuration |
+| --- | --- |
+| Build host | Linux x86_64, Swift 6.4.4, Python 3.12+, Node, bubblewrap, GNU tar and xz |
+| Browser | Chromium with hardware WebGPU, one application window |
+| Application | SwiftPM executable using `Nucleus`, explicit model updates |
+| Deployment | Static site served over HTTPS or localhost |
+
+Swift Observation is unavailable in the browser runtime. Safari, Firefox
+and mobile browsers remain unqualified. With a Web-capable Nucleus CLI,
+run `swift package resolve`, then `nucleus doctor --platform web --yes`
+and `nucleus run --platform web` from the application directory.
+Produce a deployable site with `nucleus build --platform web --output site`.
+
+## Package selection
+
 Use the [latest version](https://github.com/nucleus-os/nucleus-sdk/releases/latest):
 
 ```swift
-.package(url: "https://github.com/nucleus-os/nucleus-sdk", .upToNextMinor(from: "<latest version>"))
+.package(url: "https://github.com/nucleus-os/nucleus-sdk", exact: "<latest version>")
 ```
 
-`swift package update` then takes only versions that keep the API you build
-against. A version that removes or changes public API raises the middle
-number, and you move to it by changing the requirement. Its
+Any version before 0.1 may remove or change public API, so name the one you
+build against and move to another by changing the requirement. Its
 [release](https://github.com/nucleus-os/nucleus-sdk/releases) lists what
-it breaks and what else changed. `from:` would accept every version below 1.0,
-the breaking ones included.
+it breaks and what else changed. `from:` and `.upToNextMinor(from:)` would
+accept breaking versions.
 
 Build and distribute the app with the runtime from the same resolved SDK.
 The package does not check the version of a separately installed runtime.
@@ -48,11 +64,17 @@ belong to NucleusUI. Move placement to arranged views and implement
 solver entry points have been removed. This change breaks source and binary
 compatibility.
 
-Both platforms use Swift 6.4 and `swift build`, and an application compiles
-none of Nucleus. A target needs `.interoperabilityMode(.Cxx)` only for C++
+Session clients that set `SessionConfiguration.displayDevicePath` pass the
+list `displayDevicePaths` instead. An empty list drives every display
+device of the seat. `renderDevicePath` names only the GPU that renders for
+display devices without a GPU of their own, and a session with none of
+those refuses it. This change breaks source and binary compatibility.
+
+Swift 6.4.4 is the one supported version, on both platforms. Build with
+`swift build`. An application compiles none of Nucleus. A target needs `.interoperabilityMode(.Cxx)` only for C++
 of its own.
 
-- macOS 27 on Apple silicon with Xcode uses one prebuilt static archive. An
+- macOS 27 on Apple silicon with Xcode 27.3 uses one prebuilt static archive. An
   application needs no linker setting and has no framework to embed or sign.
 - Linux on x86_64 with glibc 2.43 or newer (Ubuntu 26.04 LTS or newer) uses the official
   swift.org toolchain and one prebuilt static archive. It needs no
