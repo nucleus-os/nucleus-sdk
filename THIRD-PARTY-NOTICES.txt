@@ -8,19 +8,19 @@ NucleusSkia components
 abseil-cpp @ fd9aa96c94f60aa86933ba121e4f7f009dcdf509  
 dawn @ afdeef949122882257993ac2d154b64095949386  webgpu_dawn.lib
 dng_sdk @ dbe0a676450d9b8c71bf00688bb306409b779e90  libdng_sdk.a
-expat @ 6154446fccefbf3ca644894f598969113b0c7bcd  libexpat.a
+expat @ 6154446fccefbf3ca644894f598969113b0c7bcd  libexpat.a, expat.lib
 freetype @ d68990db70d9066096c2a6af805af631a6af9ab2  libfreetype2.a
-harfbuzz @ 9cb1fee51069b206effb4736e443b038d230789d  libharfbuzz.a
-icu @ d578f2e8b7bd5938e21cfb6bf15c079e0aa5b738  libicu.a
-libjpeg-turbo @ e14cbfaa85529d47f9f55b0f104a579c1061f9ad  libjpeg.a, libjpeg12.a, libjpeg16.a
-libpng @ d5515b5b8be3901aac04e5bd8bd5c89f287bcd33  libpng.a
-libwebp @ 845d5476a866141ba35ac133f856fa62f0b7445f  libwebp.a, libwebp_sse41.a
+harfbuzz @ 9cb1fee51069b206effb4736e443b038d230789d  libharfbuzz.a, harfbuzz.lib
+icu @ d578f2e8b7bd5938e21cfb6bf15c079e0aa5b738  libicu.a, icu.lib
+libjpeg-turbo @ e14cbfaa85529d47f9f55b0f104a579c1061f9ad  libjpeg.a, libjpeg.lib, libjpeg12.a, libjpeg12.lib, libjpeg16.a, libjpeg16.lib
+libpng @ d5515b5b8be3901aac04e5bd8bd5c89f287bcd33  libpng.a, libpng.lib
+libwebp @ 845d5476a866141ba35ac133f856fa62f0b7445f  libwebp.a, libwebp.lib, libwebp_sse41.a, libwebp_sse41.lib
 piex @ bb217acdca1cc0c16b704669dd6f91a1b509c406  libpiex.a
-skcms @ 8545bf8ac90e133321053bad6cce3f8c33788984  libskcms.a
-skia @ 8545bf8ac90e133321053bad6cce3f8c33788984  libskia.a, libskparagraph.a, libskresources.a, libskshaper.a, libskunicode_core.a, libskunicode_icu.a, libsvg.a
+skcms @ 8545bf8ac90e133321053bad6cce3f8c33788984  libskcms.a, skcms.lib
+skia @ 8545bf8ac90e133321053bad6cce3f8c33788984  libskia.a, skia.lib, libskparagraph.a, skparagraph.lib, libskresources.a, skresources.lib, libskshaper.a, skshaper.lib, libskunicode_core.a, skunicode_core.lib, libskunicode_icu.a, skunicode_icu.lib, libsvg.a, svg.lib
 vulkanmemoryallocator @ eb744ea7a2b17040121b4bbb4d6f9e8a77e3cae7  
-wuffs @ e3f919ccfe3ef542cfc983a82146070258fb57f8  libwuffs.a
-zlib @ 646b7f569718921d7d4b5b8e22572ff6c76f2596  libzlib.a
+wuffs @ e3f919ccfe3ef542cfc983a82146070258fb57f8  libwuffs.a, wuffs.lib
+zlib @ 646b7f569718921d7d4b5b8e22572ff6c76f2596  libzlib.a, zlib.lib
 
 Swift runtime and packages
 swift-argument-parser  Apache-2.0 WITH Swift-exception

@@ -82,10 +82,10 @@ let package = Package(
   framework in an app bundle. Remove both from a project that still has them.
 - Swift 6.4.4 is the one supported version. One package serves macOS 27 on Apple silicon (Xcode
   27.3) and Linux on x86_64 with glibc 2.43 or newer, such as Ubuntu 26.04 LTS (the official
-  swift.org toolchain). Linux builds need no development package beyond the toolchain's own. A
+  swift.org toolchain), and Windows x86_64 with Visual Studio build tools. Linux builds need no development package beyond the toolchain's own. A
   desktop has the system libraries an app loads. A container may need `libdrm2 libfontconfig1
   libgbm1 libsystemd0 libvulkan1 libwayland-client0 libxkbcommon0`. Keep app code to Nucleus's API
-  and put platform frameworks such as Metal behind `#if canImport(Metal)` so it builds on both.
+  and put platform frameworks such as Metal behind `#if canImport(Metal)` so it builds across the supported platforms.
 - Add `.interoperabilityMode(.Cxx)` only to a target that uses C++ of its own.
 - A Linux app needs an x86-64-v3 processor (AVX2, BMI2 and FMA: Intel Core since Haswell, AMD since
   Excavator), because the SDK is compiled for it. On an older processor the program exits with
@@ -110,6 +110,17 @@ let package = Package(
 
 ## An app
 
+On Windows x86_64, use Swift 6.4.4, the Visual Studio C++ build tools and
+Windows SDK 10.0.26100.0. Error STL1000 means a target enables
+`.interoperabilityMode(.Cxx)` with build tools 14.52 or newer. Remove it
+unless the target uses C++ of its own, which needs 14.51 or older as the
+newest build tools installed.
+`App.main()` selects a graphics path automatically.
+A custom entry point can call `MyApp.main(windowsGraphics: .automatic(preferences: [.direct3D12]))`
+to prefer Dawn, or `.required(.vulkan)` to disallow fallback. Parse overrides
+with `WindowsGraphicsPath(rawValue:)` and reject unknown values. This API
+requires a Windows slice and is unavailable in SDK 0.0.2.
+
 For Web, select an SDK with `NucleusWeb.json`. Check the resolved project
 with `nucleus doctor --platform web` and add `--yes` to fetch missing
 downloads. Run `nucleus run --platform web` for a loopback URL or
@@ -123,7 +134,7 @@ the full site over HTTPS or localhost with `application/wasm` for Wasm.
 The Web target supports Chromium with hardware WebGPU. Use explicit model
 updates because Swift Observation is unavailable in this browser SDK.
 
-Android builds currently require an SDK candidate and the development CLI.
+Use SDK 0.0.2 or later and the [Nucleus CLI](https://github.com/nucleus-os/cli) for Android.
 From a locked Swift package on Linux x86_64, run
 `nucleus doctor --platform android --json` to inspect prerequisites.
 With consent, add `--yes` to install verified tools in the user cache.
@@ -146,7 +157,7 @@ debug signing key for updates. Persist `$HOME/.android` across isolated
 builds or supply a stable absolute `ANDROID_USER_HOME`. Gradle state
 defaults to `$HOME/.gradle` unless `GRADLE_USER_HOME` is set.
 The CLI refuses to replace an installation
-it does not own. The published Swift package alone lacks this support.
+it does not own.
 
 ```swift
 import Nucleus
@@ -227,8 +238,79 @@ and use successive targets for elapsed time. `deadlineNanoseconds` is optional.
 Only use a deadline when the platform supplies one. A missing refresh interval
 can indicate variable refresh or missing feedback. Do not add a display timer.
 
+### GPUView
+
+Start here for content your app draws itself. Depend on the
+`NucleusGPUView` product, which includes `Nucleus` and `NucleusGPU`. It opens
+the window's device, prepares on a worker, reuses images, follows the view's
+size and asks for no frames while hidden or at rest. The same view code runs
+on Linux, macOS, Windows, Android and the Web. Only the shaders differ.
+
+```swift
+import Foundation
+import NucleusGPUView
+
+@MainActor
+final class DiscView: View {
+    private let viewport: GPUView<DiscRenderer>
+    private var energy = 1.0
+
+    override init() {
+        viewport = GPUView(
+            shaders: GPUViewShaders(
+                directory: Bundle.module.resourceURL!, uniformBuffers: [0: 16])
+        ) { try DiscRenderer(device: &$0) }
+        super.init()
+        addSubview(viewport)
+        viewport.update = { [weak self] frame in
+            guard let self else { return nil }
+            energy *= exp(-4 * min(frame.elapsed, 0.05))
+            return GPUViewUpdate(Float(energy), continues: energy > 0.001)
+        }
+    }
+
+    override func layout() { viewport.frame = bounds }
+}
+```
+
+- Keep `GPUView` as a child and handle input in its parent.
+- `DiscRenderer` conforms to `GPUViewRenderer`. Declare a struct that holds
+  pipelines or buffers `~Copyable`. `makeTargets` creates what one image
+  needs, such as uniforms and depth. Return a class if it holds resources.
+  `draw` records one frame whose last pass draws `output`.
+- `update` returns the values to draw and whether to continue. After
+  `continues: false` the view rests until `setNeedsDraw()` or a new size.
+  `elapsed` is zero after a rest and is not clamped after a stall.
+- Declare every uniform slot with its byte count and every storage slot.
+  Metal ignores both.
+- `GPUViewShaders(directory:)` loads the `.spv` files the `NucleusShaders`
+  plugin makes on Linux, and `default.metallib` on macOS. Process the `.metal`
+  files as resources there. Give entry points the same names in both.
+- On Windows it loads `.dxil` files, and no plugin makes them yet. Compile
+  each entry with `slangc file.slang -entry NAME -target dxil -profile sm_6_0
+  -o NAME.dxil`, with DXC beside it to sign the result, and add the files as
+  resources. The view draws with Direct3D 12 in Vulkan windows too.
+- On Android it takes the same SPIR-V as Linux. Pass the modules in memory
+  with `GPUViewShaders(modules:)`, or name a directory that holds the `.spv`
+  files. Name the target's format `.gpuViewOutput` in pipelines, since Android
+  has no BGRA images. The view keeps its images while the app is paused and
+  shows them again when its surface returns.
+- On the Web, `GPUViewShaders(entries: ["NAME"], uniformBuffers:)` loads the
+  WGSL that the web build makes from the same `.slang` files. `Bundle` does not
+  exist there, so choose with `#if arch(wasm32)`. A page may not block, so
+  `WebGPUDevice` has no `.readback` buffers.
+- For soft edges or translucency, return `encodeGPUViewOutput(color, coverage)`
+  from the last fragment shader, with straight, linear color. Without it,
+  edges come out too light. In Slang, `#include "NucleusGPUView.slangh"`, which
+  the plugin finds. For Metal, copy `Shaders/NucleusGPUView.h` from the SDK
+  package beside your shaders and include it.
+- Watch `stateDidChange` for `.failed`, and call `retry()` to start over.
+  macOS stops a frame that holds the GPU for about a tenth of a second, which
+  arrives here as a failure.
+
 ### Linux
 
+Use `ExternalImageView` directly for a producer with its own device.
 Use `RenderDevice & ~Copyable` for direct drawing shared between Metal and
 Vulkan. The Linux backend currently accepts opaque single-sample triangle
 lists and strips with a cleared BGRA8 sRGB target and optional cleared D32

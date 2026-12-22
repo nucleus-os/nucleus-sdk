@@ -9,13 +9,26 @@ The Swift package for building apps and games on [Nucleus](https://github.com/nu
 It is generated from a verified revision of the Nucleus repository and published as version
 tags; `main` holds the newest. Changes go to the Nucleus repository, not here.
 
+## Windows support
+
+Windows x86_64 uses Swift 6.4.4, the Visual Studio C++ build tools and the
+Windows 10.0.26100.0 SDK. Build and launch a SwiftPM application with
+`swift run`, which builds with the newest build tools installed. Leave
+`.interoperabilityMode(.Cxx)` off a target without C++ of its own: it reads
+the build tools' C++ library, and 14.52 and newer refuse the Clang in Swift
+6.4.4 with error STL1000. A target that needs it builds where the newest
+build tools installed are 14.51 or older. The Win32 host
+chooses Vulkan 1.4 or Direct3D 12 through Dawn at launch. An application can
+require a path with `App.main(windowsGraphics:)`. Distribute the Swift
+runtime and `icudtl.dat` alongside the executable as required by the build.
+
 ## Web support
 
 | Capability | Supported configuration |
 | --- | --- |
 | Build host | Linux x86_64, Swift 6.4.4, Python 3.12+, Node, bubblewrap, GNU tar and xz |
 | Browser | Chromium with hardware WebGPU, one application window |
-| Application | SwiftPM executable using `Nucleus`, explicit model updates |
+| Application | SwiftPM executable using `Nucleus`, and optionally `NucleusGPUView`, explicit model updates |
 | Deployment | Static site served over HTTPS or localhost |
 
 Swift Observation is unavailable in the browser runtime. Safari, Firefox
@@ -38,6 +51,10 @@ build against and move to another by changing the requirement. Its
 it breaks and what else changed. `from:` and `.upToNextMinor(from:)` would
 accept breaking versions.
 
+On macOS, delete `.build/out` after changing the version. An incremental build
+across SDK versions can fail to link with undefined symbols such as
+`enum case for GPUCore.LoadOp.clear`.
+
 Build and distribute the app with the runtime from the same resolved SDK.
 The package does not check the version of a separately installed runtime.
 
@@ -46,11 +63,15 @@ Products:
 - `Nucleus` includes NucleusUI and the app model. Use `View(flow:)` or
   `View(grid:)` with `setArrangedBody` for automatic layout. Read logical
   frames, insets, overflow and baselines from `view.layoutResult`.
-- `NucleusGPU` provides math, device interfaces, profiling, Metal 4 and Linux
-  Vulkan 1.4 direct drawing. Use `RenderDevice` for shared triangle passes.
+- `NucleusGPU` provides math, device interfaces, profiling, and direct drawing
+  with Metal 4, Vulkan 1.4 on Linux, Vulkan 1.3 on Android and Direct3D 12 on
+  Windows. Use `RenderDevice` for shared triangle passes.
   The Linux `NucleusShaders` build plugin compiles annotated Slang entry
   points to SPIR-V. See the [SDK skill](skills/nucleus-sdk/SKILL.md#gpu-frames-in-a-window)
   for supported targets and buffer layouts.
+- `NucleusGPUView` adds `GPUView`: a view that shows what your
+  renderer draws and manages its device, images, resizing and frame requests.
+  It includes `Nucleus` and `NucleusGPU`.
 - `NucleusFoundation` provides shared low-level utilities.
 - `NucleusDesktop` exposes the Linux desktop host and window contracts.
 - `NucleusSessionProtocol` provides the Linux desktop session channels.
@@ -70,7 +91,7 @@ device of the seat. `renderDevicePath` names only the GPU that renders for
 display devices without a GPU of their own, and a session with none of
 those refuses it. This change breaks source and binary compatibility.
 
-Swift 6.4.4 is the one supported version, on both platforms. Build with
+Swift 6.4.4 is the one supported version across platforms. Build with
 `swift build`. An application compiles none of Nucleus. A target needs `.interoperabilityMode(.Cxx)` only for C++
 of its own.
 
