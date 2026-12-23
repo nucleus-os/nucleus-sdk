@@ -127,9 +127,13 @@ newest build tools installed.
 Use `nucleus run --platform windows --graphics vulkan` or
 `--graphics direct3d12` to require one graphics path. A conflict with
 the app's required path fails launch. On Linux x86_64, add `--proton`
-after provisioning the Windows toolchain and Proton. Check both with
-`nucleus doctor --platform windows --proton`. A checked Proton run
-uses a private X server and disposable prefix.
+and inspect prerequisites with `nucleus doctor --platform windows --proton`.
+With CLI v0.0.4 or later, add `--yes` to provision the Windows toolchain
+and verified GE-Proton runner without Steam. For ambiguous GPU selection,
+set `NUCLEUS_TEST_DRM_RENDER_NODE` to the NVIDIA display GPU's render node.
+Only set `XWIN_ACCEPT_LICENSE=1` for installation after the user accepts
+the Microsoft license. A checked Proton run uses a private X server and
+disposable prefix.
 A custom entry point can call `MyApp.main(windowsGraphics: .automatic(preferences: [.direct3D12]))`
 to prefer Dawn, or `.required(.vulkan)` to disallow fallback. Parse overrides
 with `WindowsGraphicsPath(rawValue:)` and reject unknown values. This API
@@ -221,8 +225,26 @@ final class RootView: View {
   cover pointer, touch, scroll, magnify, rotate, and keys. A pen arrives as pointer events whose
   `pointerTool` is `.stylus` or `.eraser`, with its `pressure`. A view that takes keys overrides
   `acceptsFirstResponder` to return `true`.
+- Recognize gestures with `addGestureRecognizer(_:)` rather than by tracking raw events:
+  `TapGestureRecognizer`, `LongPressGestureRecognizer`, `PanGestureRecognizer`,
+  `SwipeGestureRecognizer`, `PinchGestureRecognizer`, `RotationGestureRecognizer`, and
+  `HoverGestureRecognizer`. Each calls its `action` as `state` changes. They follow UIKit: one
+  wins, `require(toFail:)` orders two, and a `GestureRecognizerDelegate` lets two recognize
+  together. Subclass `GestureRecognizer` for others. A recognized gesture cancels the press of
+  the view under it. `ScrollView.panGestureRecognizer` is the scroll view's own.
 - A scroll in the `.mayBegin` phase means fingers came to rest on the trackpad without moving:
   a view animating its own scroll, as `ScrollView` does when flung, stops.
+- A `ScrollView` lets fingers pull content past its edges and springs back. Choose this per axis
+  with `verticalScrollElasticity` and `horizontalScrollElasticity`: `.always` also stretches
+  content that fits. Pull to refresh reads `overscroll` in `onScroll`; `contentOffset` lies
+  outside `minimumOffset` and `maximumOffset` meanwhile. Set `decelerationRate = .fast` with
+  `restingOffset` for paging.
+- Content that glides or animates moves without the application. Setting `onScroll` runs the
+  application for each of those frames, so set it only on a view that must follow the offset,
+  and read `contentOffset` when a single answer is enough.
+- On Linux, dragged content also moves without the application, so a `ScrollView` subclass sees
+  only the start and end of a gesture in `handleEvent(_:)`. One that needs every scroll event
+  overrides `class var isCompatibleWithResponsiveScrolling` to return `false`.
 - Pointer motion and scrolling arrive once per frame: a drag event's `coalescedEvents` holds
   the samples merged into it, oldest first, for a view that follows the whole stroke.
 - A `Color` names the space its components are in: `Color(r:g:b:a:)` is sRGB, and
@@ -255,13 +277,16 @@ can indicate variable refresh or missing feedback. Do not add a display timer.
 ### GPUView
 
 Start here for content your app draws itself. Depend on the
-`NucleusGPUView` product, which includes `Nucleus` and `NucleusGPU`. It opens
+`NucleusGPUView` product, which includes `Nucleus` and `NucleusGPU`. A file
+that declares views imports `Nucleus` too. One that only draws leaves it out, so
+its own types may share names with the UI toolkit's. The view opens
 the window's device, prepares on a worker, reuses images, follows the view's
 size and asks for no frames while hidden or at rest. The same view code runs
 on Linux, macOS, Windows, Android and the Web. Only the shaders differ.
 
 ```swift
 import Foundation
+import Nucleus
 import NucleusGPUView
 
 @MainActor
@@ -287,11 +312,15 @@ final class DiscView: View {
 }
 ```
 
-- Keep `GPUView` as a child and handle input in its parent.
-- `DiscRenderer` conforms to `GPUViewRenderer`. Declare a struct that holds
-  pipelines or buffers `~Copyable`. `makeTargets` creates what one image
-  needs, such as uniforms and depth. Return a class if it holds resources.
-  `draw` records one frame whose last pass draws `output`.
+- Keep `GPUView` as a child and handle input in its parent. To find the pixel
+  under the pointer, scale the location by `viewport.pixelSize` over `bounds`.
+- `DiscRenderer` conforms to `GPUViewRenderer`. Make it a `final class`. It
+  needs no `Sendable`, and may hold ordinary mutable classes. A struct that
+  holds pipelines or buffers must be `~Copyable`. Its initializer must create
+  everything that can throw in local variables, then set every property.
+- `makeTargets` creates what one image needs, such as uniforms and depth.
+  Return a class if it holds resources. `draw` records one frame whose last
+  pass draws `output`.
 - `update` returns the values to draw and whether to continue. After
   `continues: false` the view rests until `setNeedsDraw()` or a new size.
   `elapsed` is zero after a rest and is not clamped after a stall.
