@@ -1,0 +1,445 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ColorAttachment"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUCore15ColorAttachmentV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ColorAttachment"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUCore"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ColorAttachment"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "ColorAttachment"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@frozen"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ColorAttachment"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/s15BitwiseCopyableP",
+        "doc:\/\/org.nucleus-os.GPUCore\/s8SendableP",
+        "doc:\/\/org.nucleus-os.GPUCore\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ColorAttachment\/init(_:load:store:resolve:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ColorAttachment\/load",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ColorAttachment\/resolve",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ColorAttachment\/store",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ColorAttachment\/texture"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpucore\/colorattachment"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUCore",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ColorAttachment": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ColorAttachment"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ColorAttachment",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ColorAttachment"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ColorAttachment",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/colorattachment"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ColorAttachment/init(_:load:store:resolve:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "load"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore6LoadOpO",
+      "text" : "LoadOp"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "store"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "resolve"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ColorAttachment\/init(_:load:store:resolve:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(_:load:store:resolve:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/colorattachment\/init(_:load:store:resolve:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ColorAttachment/load": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "load"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore6LoadOpO",
+      "text" : "LoadOp"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ColorAttachment\/load",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "load",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/colorattachment\/load"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ColorAttachment/resolve": {
+  "abstract" : [
+    {
+      "text" : "A single-sample texture the multisampled ",
+      "type" : "text"
+    },
+    {
+      "code" : "texture",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " resolves into (the average of each",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "pixel’s samples) as the pass ends, or ",
+      "type" : "text"
+    },
+    {
+      "code" : ".none",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resolve"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ColorAttachment\/resolve",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resolve",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/colorattachment\/resolve"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ColorAttachment/store": {
+  "abstract" : [
+    {
+      "text" : "Keep the (multisampled) texture’s contents after the pass.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "store"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ColorAttachment\/store",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "store",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/colorattachment\/store"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ColorAttachment/texture": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "texture"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ColorAttachment\/texture",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "texture",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/colorattachment\/texture"
+},
+"doc://org.nucleus-os.GPUCore/s15BitwiseCopyableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s15BitwiseCopyableP",
+  "title" : "Swift.BitwiseCopyable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

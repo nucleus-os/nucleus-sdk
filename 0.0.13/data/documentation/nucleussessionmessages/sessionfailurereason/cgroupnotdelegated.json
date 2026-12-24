@@ -1,0 +1,201 @@
+{
+  "abstract" : [
+    {
+      "text" : "The session found itself in a unit the user’s systemd manager did not",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "delegate to it, or on a hierarchy other than a unified cgroup v2 one,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "so it cannot own its processes’ cgroups.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages",
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/SessionFailureReason"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/SessionFailureReason\/cgroupNotDelegated"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:22NucleusSessionMessages0B13FailureReasonO18cgroupNotDelegatedyA2CmF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "case"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "cgroupNotDelegated"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusSessionMessages"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Case",
+    "symbolKind" : "case",
+    "title" : "SessionFailureReason.cgroupNotDelegated"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "case"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "cgroupNotDelegated"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleussessionmessages\/sessionfailurereason\/cgroupnotdelegated"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusSessionMessages",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages/SessionFailureReason": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SessionFailureReason"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/SessionFailureReason",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SessionFailureReason"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SessionFailureReason",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages\/sessionfailurereason"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages/SessionFailureReason/cgroupNotDelegated": {
+  "abstract" : [
+    {
+      "text" : "The session found itself in a unit the user’s systemd manager did not",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "delegate to it, or on a hierarchy other than a unified cgroup v2 one,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "so it cannot own its processes’ cgroups.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cgroupNotDelegated"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/SessionFailureReason\/cgroupNotDelegated",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "SessionFailureReason.cgroupNotDelegated",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages\/sessionfailurereason\/cgroupnotdelegated"
+}
+}
+}

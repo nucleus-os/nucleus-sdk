@@ -1,0 +1,469 @@
+{
+  "abstract" : [
+    {
+      "text" : "Creates a recognizer that calls ",
+      "type" : "text"
+    },
+    {
+      "code" : "action",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " as its gesture develops.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TapGestureRecognizer"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TapGestureRecognizer\/init(action:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI20TapGestureRecognizerC6actionACyAA0dE0CYbScMYccSg_tcfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "action"
+      },
+      {
+        "kind" : "text",
+        "text" : ": (("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI17GestureRecognizerC",
+        "text" : "GestureRecognizer"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s4Voida",
+        "text" : "Void"
+      },
+      {
+        "kind" : "text",
+        "text" : ")?)"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(action:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "override"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "action"
+            },
+            {
+              "kind" : "text",
+              "text" : ": (@"
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "attribute",
+              "text" : "@Sendable"
+            },
+            {
+              "kind" : "text",
+              "text" : " ("
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizer",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI17GestureRecognizerC",
+              "text" : "GestureRecognizer"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s4Voida",
+              "text" : "Void"
+            },
+            {
+              "kind" : "text",
+              "text" : ")? = nil)"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/tapgesturerecognizer\/init(action:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GestureRecognizer": {
+  "abstract" : [
+    {
+      "text" : "Decides whether the pointer, touch and trackpad input over a view is one",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "particular gesture. Corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "UIGestureRecognizer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GestureRecognizer"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizer",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GestureRecognizer"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GestureRecognizer",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gesturerecognizer"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GestureRecognizer/State-swift.enum/ended": {
+  "abstract" : [
+    {
+      "text" : "A continuous gesture finished, or a discrete one, such as a tap,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "was recognized.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ended"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizer\/State-swift.enum\/ended",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "GestureRecognizer.State.ended",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gesturerecognizer\/state-swift.enum\/ended"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GestureRecognizer/action": {
+  "abstract" : [
+    {
+      "text" : "Called each time the gesture begins, changes, ends or is cancelled.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "action"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17GestureRecognizerC",
+      "text" : "GestureRecognizer"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizer\/action",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "action",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gesturerecognizer\/action"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TapGestureRecognizer": {
+  "abstract" : [
+    {
+      "text" : "Recognizes one or more taps or clicks. Discrete: ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizer\/action",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "is called once, with the state ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizer\/State-swift.enum\/ended",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "UITapGestureRecognizer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TapGestureRecognizer"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TapGestureRecognizer",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TapGestureRecognizer"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TapGestureRecognizer",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/tapgesturerecognizer"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/TapGestureRecognizer/init(action:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a recognizer that calls ",
+      "type" : "text"
+    },
+    {
+      "code" : "action",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " as its gesture develops.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "action"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17GestureRecognizerC",
+      "text" : "GestureRecognizer"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/TapGestureRecognizer\/init(action:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(action:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/tapgesturerecognizer\/init(action:)"
+}
+}
+}

@@ -1,0 +1,334 @@
+{
+  "abstract" : [
+    {
+      "text" : "Frames DXGI accepted for a window that showed.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12PresentationStatus"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12PresentationStatus\/presented"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8GPUD3D1202D3B18PresentationStatusV9presenteds6UInt64Vvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "presented"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s6UInt64V",
+        "text" : "UInt64"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUD3D12"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "presented"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Windows"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "presented"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s6UInt64V",
+              "text" : "UInt64"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpud3d12\/d3d12presentationstatus\/presented"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUD3D12",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device": {
+  "abstract" : [
+    {
+      "text" : "Direct3D 12 rendering to private targets at feature level 12.0 and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "shader model 6.0. Shaders are signed DXIL containers keyed by entry",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "point. Buffer slot ",
+      "type" : "text"
+    },
+    {
+      "code" : "n",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " reads register ",
+      "type" : "text"
+    },
+    {
+      "code" : "b<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when it is a uniform buffer",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and ",
+      "type" : "text"
+    },
+    {
+      "code" : "u<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when it is a storage buffer; sampled texture slot ",
+      "type" : "text"
+    },
+    {
+      "code" : "n",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " reads",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "t<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "D3D12Device"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "D3D12Device"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "D3D12Device",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12PresentationStatus": {
+  "abstract" : [
+    {
+      "text" : "What became of the frames a ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " drew to its surface. A frame",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "is submitted once its work reaches the queue, accepted once DXGI took it",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "for the window, and displayed once the display showed it; each count",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "includes the next.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "D3D12PresentationStatus"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12PresentationStatus",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "D3D12PresentationStatus"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "D3D12PresentationStatus",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12presentationstatus"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12PresentationStatus/presented": {
+  "abstract" : [
+    {
+      "text" : "Frames DXGI accepted for a window that showed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "presented"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12PresentationStatus\/presented",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "presented",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12presentationstatus\/presented"
+}
+}
+}

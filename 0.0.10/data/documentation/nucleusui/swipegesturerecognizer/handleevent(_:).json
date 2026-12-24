@@ -1,0 +1,438 @@
+{
+  "abstract" : [
+    {
+      "text" : "Follow one event of the input this recognizer accepted, in ",
+      "type" : "text"
+    },
+    {
+      "code" : "view",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "’s",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "coordinates. Each touch has its own ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Event\/deviceID",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Event\/sequenceID",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ". The default does nothing.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/SwipeGestureRecognizer"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/SwipeGestureRecognizer\/handleEvent(_:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI22SwipeGestureRecognizerC11handleEventyyAA0G0VF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "handleEvent"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI5EventV",
+        "text" : "Event"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "handleEvent(_:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "override"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "handleEvent"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "_"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "event"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Event",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI5EventV",
+              "text" : "Event"
+            },
+            {
+              "kind" : "text",
+              "text" : ")"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/swipegesturerecognizer\/handleevent(_:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Event": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Event"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Event",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Event"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Event",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/event"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Event/deviceID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deviceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI13InputDeviceIDV",
+      "text" : "InputDeviceID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Event\/deviceID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deviceID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/event\/deviceid"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Event/sequenceID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "sequenceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15InputSequenceIDV",
+      "text" : "InputSequenceID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Event\/sequenceID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "sequenceID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/event\/sequenceid"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/SwipeGestureRecognizer": {
+  "abstract" : [
+    {
+      "text" : "Recognizes a quick stroke in one direction. Discrete. Corresponds to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "UISwipeGestureRecognizer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SwipeGestureRecognizer"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/SwipeGestureRecognizer",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SwipeGestureRecognizer"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SwipeGestureRecognizer",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/swipegesturerecognizer"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/SwipeGestureRecognizer/handleEvent(_:)": {
+  "abstract" : [
+    {
+      "text" : "Follow one event of the input this recognizer accepted, in ",
+      "type" : "text"
+    },
+    {
+      "code" : "view",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "’s",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "coordinates. Each touch has its own ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Event\/deviceID",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Event\/sequenceID",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ". The default does nothing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "handleEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/SwipeGestureRecognizer\/handleEvent(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "handleEvent(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/swipegesturerecognizer\/handleevent(_:)"
+}
+}
+}

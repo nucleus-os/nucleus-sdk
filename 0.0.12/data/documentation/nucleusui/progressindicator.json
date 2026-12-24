@@ -1,0 +1,1125 @@
+{
+  "abstract" : [
+    {
+      "text" : "A bar showing progress through a task, or a level.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI17ProgressIndicatorC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ProgressIndicator"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ProgressIndicator"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "ProgressIndicator"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ProgressIndicator"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "The bar in the reference is used both ways — a download’s progress and the",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "current volume are the same control — so there is no separate level",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "indicator.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    },
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Accessible"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/init()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/init(progress:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/barCornerRadius",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/environmentDependencies",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/fillColor",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/intrinsicContentSize",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/isIndeterminate",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/orientation-swift.property",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/progress",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/trackColor"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/draw(in:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/environmentDidChange(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/fillColor(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/indeterminate(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/layout()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/orientation(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/progress(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/trackColor(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/viewDidChangeEffectiveAppearance()"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/Orientation-swift.enum"
+      ],
+      "title" : "Enumerations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/progressindicator"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Accessible": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Accessible",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Accessible",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/accessible"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator": {
+  "abstract" : [
+    {
+      "text" : "A bar showing progress through a task, or a level.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ProgressIndicator"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ProgressIndicator"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ProgressIndicator",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/Orientation-swift.enum": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Orientation"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/Orientation-swift.enum",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Orientation"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ProgressIndicator.Orientation",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/orientation-swift.enum"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/barCornerRadius": {
+  "abstract" : [
+    {
+      "text" : "Rounding for both track and fill. Defaults to fully rounded ends, which",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "is what the reference uses everywhere.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "barCornerRadius"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/barCornerRadius",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "barCornerRadius",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/barcornerradius"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/draw(in:)": {
+  "abstract" : [
+    {
+      "text" : "Paints the revealed part of the fill over the track in the same backing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "draw"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15GraphicsContextC",
+      "text" : "GraphicsContext"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/draw(in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "draw(in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/draw(in:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/environmentDependencies": {
+  "abstract" : [
+    {
+      "text" : "Environment domains this view consumes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "environmentDependencies"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI20UIEnvironmentChangesV",
+      "text" : "UIEnvironmentChanges"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/environmentDependencies",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "environmentDependencies",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/environmentdependencies"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/environmentDidChange(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "environmentDidChange"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI20UIEnvironmentChangesV",
+      "text" : "UIEnvironmentChanges"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/environmentDidChange(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "environmentDidChange(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/environmentdidchange(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/fillColor": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "fillColor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ColorSpecV",
+      "text" : "ColorSpec"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/fillColor",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "fillColor",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/fillcolor"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/fillColor(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "fillColor"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ColorSpecV",
+      "text" : "ColorSpec"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/fillColor(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "fillColor(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/fillcolor(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/indeterminate(_:)": {
+  "abstract" : [
+    {
+      "text" : "Show that work goes on without saying how much is left.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "indeterminate"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/indeterminate(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "indeterminate(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/indeterminate(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/init()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/init()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/init()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/init(progress:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "convenience"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "progress"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/init(progress:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(progress:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/init(progress:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/intrinsicContentSize": {
+  "abstract" : [
+    {
+      "text" : "A bar has a natural thickness and no natural length — the layout decides",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "how long it is.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "intrinsicContentSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/intrinsicContentSize",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "intrinsicContentSize",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/intrinsiccontentsize"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/isIndeterminate": {
+  "abstract" : [
+    {
+      "text" : "Whether the bar shows that work goes on without saying how much is left.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isIndeterminate"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/isIndeterminate",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isIndeterminate",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/isindeterminate"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/layout()": {
+  "abstract" : [
+    {
+      "text" : "The single layer masks both the track and fill at its rounded ends.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layout"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/layout()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layout()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/layout()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/orientation(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "orientation"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17ProgressIndicatorC",
+      "text" : "ProgressIndicator"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17ProgressIndicatorC11OrientationO",
+      "text" : "Orientation"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/orientation(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "orientation(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/orientation(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/orientation-swift.property": {
+  "abstract" : [
+    {
+      "text" : "The direction of the fill and the axis of the intrinsic thickness.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "orientation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17ProgressIndicatorC",
+      "text" : "ProgressIndicator"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17ProgressIndicatorC11OrientationO",
+      "text" : "Orientation"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/orientation-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "orientation",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/orientation-swift.property"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/progress": {
+  "abstract" : [
+    {
+      "text" : "Progress from 0 to 1.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "progress"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/progress",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "progress",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/progress"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/progress(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "progress"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/progress(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "progress(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/progress(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/trackColor": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "trackColor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ColorSpecV",
+      "text" : "ColorSpec"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/trackColor",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "trackColor",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/trackcolor"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/trackColor(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "trackColor"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ColorSpecV",
+      "text" : "ColorSpec"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/trackColor(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "trackColor(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/trackcolor(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator/viewDidChangeEffectiveAppearance()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "viewDidChangeEffectiveAppearance"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator\/viewDidChangeEffectiveAppearance()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "viewDidChangeEffectiveAppearance()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator\/viewdidchangeeffectiveappearance()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "View",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view"
+}
+}
+}

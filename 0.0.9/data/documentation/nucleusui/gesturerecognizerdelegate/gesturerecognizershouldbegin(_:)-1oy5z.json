@@ -1,0 +1,406 @@
+{
+  "abstract" : [
+    {
+      "text" : "Whether ",
+      "type" : "text"
+    },
+    {
+      "code" : "recognizer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " may recognize now. Returning ",
+      "type" : "text"
+    },
+    {
+      "code" : "false",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " makes it",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "fail. The default is ",
+      "type" : "text"
+    },
+    {
+      "code" : "true",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizerDelegate"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizerDelegate\/gestureRecognizerShouldBegin(_:)-1oy5z"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "extendedModule" : "NucleusUI",
+    "externalID" : "s:9NucleusUI25GestureRecognizerDelegatePAAE07gestureD11ShouldBeginySbAA0cD0CF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "gestureRecognizerShouldBegin"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:9NucleusUI17GestureRecognizerC",
+        "text" : "GestureRecognizer"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sb",
+        "text" : "Bool"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "gestureRecognizerShouldBegin(_:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "gestureRecognizerShouldBegin"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "_"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "recognizer"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizer",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:9NucleusUI17GestureRecognizerC",
+              "text" : "GestureRecognizer"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sb",
+              "text" : "Bool"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/gesturerecognizerdelegate\/gesturerecognizershouldbegin(_:)-1oy5z"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GestureRecognizer": {
+  "abstract" : [
+    {
+      "text" : "Decides whether the pointer, touch and trackpad input over a view is one",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "particular gesture. Corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "UIGestureRecognizer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GestureRecognizer"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizer",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GestureRecognizer"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GestureRecognizer",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gesturerecognizer"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GestureRecognizerDelegate": {
+  "abstract" : [
+    {
+      "text" : "Decides how a ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizer",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " works with its view and with other",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "recognizers. Corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "UIGestureRecognizerDelegate",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Every method has",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "a default.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GestureRecognizerDelegate"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizerDelegate",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GestureRecognizerDelegate"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GestureRecognizerDelegate",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gesturerecognizerdelegate"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GestureRecognizerDelegate/gestureRecognizerShouldBegin(_:)-1oy5z": {
+  "abstract" : [
+    {
+      "text" : "Whether ",
+      "type" : "text"
+    },
+    {
+      "code" : "recognizer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " may recognize now. Returning ",
+      "type" : "text"
+    },
+    {
+      "code" : "false",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " makes it",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "fail. The default is ",
+      "type" : "text"
+    },
+    {
+      "code" : "true",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "gestureRecognizerShouldBegin"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17GestureRecognizerC",
+      "text" : "GestureRecognizer"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GestureRecognizerDelegate\/gestureRecognizerShouldBegin(_:)-1oy5z",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "gestureRecognizerShouldBegin(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/gesturerecognizerdelegate\/gesturerecognizershouldbegin(_:)-1oy5z"
+}
+}
+}

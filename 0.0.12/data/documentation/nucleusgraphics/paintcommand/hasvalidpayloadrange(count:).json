@@ -1,0 +1,304 @@
+{
+  "abstract" : [
+    {
+      "text" : "Whether the payload slice fits in a blob of ",
+      "type" : "text"
+    },
+    {
+      "code" : "count",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " bytes on this target.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/hasValidPayloadRange(count:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15NucleusGraphics12PaintCommandV20hasValidPayloadRange5countSbSi_tF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "hasValidPayloadRange"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "count"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sb",
+        "text" : "Bool"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusGraphics"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "hasValidPayloadRange(count:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "hasValidPayloadRange"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "count"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sb",
+              "text" : "Bool"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusgraphics\/paintcommand\/hasvalidpayloadrange(count:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusGraphics",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand": {
+  "abstract" : [
+    {
+      "text" : "One paint draw command. Passed as a ",
+      "type" : "text"
+    },
+    {
+      "code" : "Span",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " between Swift modules in the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "same process — there is no serialization and no second implementation, so",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "kind",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is stored as the enum itself rather than a raw discriminant plus a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "lossy accessor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PaintCommand"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PaintCommand"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintCommand",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommand/hasValidPayloadRange(count:)": {
+  "abstract" : [
+    {
+      "text" : "Whether the payload slice fits in a blob of ",
+      "type" : "text"
+    },
+    {
+      "code" : "count",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " bytes on this target.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hasValidPayloadRange"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "count"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommand\/hasValidPayloadRange(count:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hasValidPayloadRange(count:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommand\/hasvalidpayloadrange(count:)"
+}
+}
+}

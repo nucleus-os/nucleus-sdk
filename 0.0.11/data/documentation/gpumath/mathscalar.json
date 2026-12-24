@@ -1,0 +1,597 @@
+{
+  "abstract" : [
+    {
+      "text" : "A floating-point scalar with the transcendental functions the math needs (the platform’s",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "libm, which is what glam calls through Rust’s std as well).",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/MathScalar"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUMath10MathScalarP",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "protocol"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "MathScalar"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUMath"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "MathScalar"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Protocol",
+    "symbolKind" : "protocol",
+    "title" : "MathScalar"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "protocol"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "MathScalar"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SB",
+              "text" : "BinaryFloatingPoint"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Se",
+              "text" : "Decodable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SE",
+              "text" : "Encodable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s10SIMDScalarP",
+              "text" : "SIMDScalar"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s8SendableP",
+              "text" : "Sendable"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "where"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Self"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s10SIMDScalarP12SIMD2StorageQa",
+              "text" : "SIMD2Storage"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s15BitwiseCopyableP",
+              "text" : "BitwiseCopyable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Self"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s10SIMDScalarP12SIMD2StorageQa",
+              "text" : "SIMD2Storage"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s8SendableP",
+              "text" : "Sendable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Self"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s10SIMDScalarP12SIMD4StorageQa",
+              "text" : "SIMD4Storage"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s15BitwiseCopyableP",
+              "text" : "BitwiseCopyable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Self"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s10SIMDScalarP12SIMD4StorageQa",
+              "text" : "SIMD4Storage"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s8SendableP",
+              "text" : "Sendable"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMath\/s18AdditiveArithmeticP",
+        "doc:\/\/org.nucleus-os.GPUMath\/SB",
+        "doc:\/\/org.nucleus-os.GPUMath\/s15BitwiseCopyableP",
+        "doc:\/\/org.nucleus-os.GPUMath\/SL",
+        "doc:\/\/org.nucleus-os.GPUMath\/Se",
+        "doc:\/\/org.nucleus-os.GPUMath\/SE",
+        "doc:\/\/org.nucleus-os.GPUMath\/SQ",
+        "doc:\/\/org.nucleus-os.GPUMath\/s25ExpressibleByFloatLiteralP",
+        "doc:\/\/org.nucleus-os.GPUMath\/s27ExpressibleByIntegerLiteralP",
+        "doc:\/\/org.nucleus-os.GPUMath\/SF",
+        "doc:\/\/org.nucleus-os.GPUMath\/SH",
+        "doc:\/\/org.nucleus-os.GPUMath\/Sj",
+        "doc:\/\/org.nucleus-os.GPUMath\/s10SIMDScalarP",
+        "doc:\/\/org.nucleus-os.GPUMath\/s8SendableP",
+        "doc:\/\/org.nucleus-os.GPUMath\/s16SendableMetatypeP",
+        "doc:\/\/org.nucleus-os.GPUMath\/s13SignedNumericP",
+        "doc:\/\/org.nucleus-os.GPUMath\/Sx"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Type-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/MathScalar\/cos(_:)",
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/MathScalar\/sin(_:)",
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/MathScalar\/tan(_:)"
+      ],
+      "title" : "Type Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpumath\/mathscalar"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUMath/SB": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/SB",
+  "title" : "Swift.BinaryFloatingPoint",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/SE": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/SE",
+  "title" : "Swift.Encodable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/SF": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/SF",
+  "title" : "Swift.FloatingPoint",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/SH": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/SL": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/SL",
+  "title" : "Swift.Comparable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/Se": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/Sj": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/Sj",
+  "title" : "Swift.Numeric",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/Sx": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/Sx",
+  "title" : "Swift.Strideable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUMath",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/MathScalar": {
+  "abstract" : [
+    {
+      "text" : "A floating-point scalar with the transcendental functions the math needs (the platform’s",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "libm, which is what glam calls through Rust’s std as well).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MathScalar"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/MathScalar",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MathScalar"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MathScalar",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/mathscalar"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/MathScalar/cos(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cos"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/MathScalar\/cos(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "cos(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/mathscalar\/cos(_:)"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/MathScalar/sin(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "sin"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/MathScalar\/sin(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "sin(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/mathscalar\/sin(_:)"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/MathScalar/tan(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tan"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/MathScalar\/tan(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "tan(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/mathscalar\/tan(_:)"
+},
+"doc://org.nucleus-os.GPUMath/s10SIMDScalarP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/s10SIMDScalarP",
+  "title" : "Swift.SIMDScalar",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/s13SignedNumericP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/s13SignedNumericP",
+  "title" : "Swift.SignedNumeric",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/s15BitwiseCopyableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/s15BitwiseCopyableP",
+  "title" : "Swift.BitwiseCopyable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/s18AdditiveArithmeticP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/s18AdditiveArithmeticP",
+  "title" : "Swift.AdditiveArithmetic",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/s25ExpressibleByFloatLiteralP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/s25ExpressibleByFloatLiteralP",
+  "title" : "Swift.ExpressibleByFloatLiteral",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/s27ExpressibleByIntegerLiteralP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/s27ExpressibleByIntegerLiteralP",
+  "title" : "Swift.ExpressibleByIntegerLiteral",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

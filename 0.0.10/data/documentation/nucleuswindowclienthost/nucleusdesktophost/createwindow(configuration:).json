@@ -1,0 +1,420 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/createWindow(configuration:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:23NucleusWindowClientHost0a7DesktopD0C06createB013configuration0abC7Wayland0aeB0C0abC9Contracts0aeB13ConfigurationV_tAI0aeB5ErrorOYKF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "createWindow"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "configuration"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB13ConfigurationV",
+        "text" : "NucleusDesktopWindowConfiguration"
+      },
+      {
+        "kind" : "text",
+        "text" : ") "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "throws"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+        "text" : "NucleusDesktopWindowError"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:26NucleusWindowClientWayland0a7DesktopB0C",
+        "text" : "NucleusDesktopWindow"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusWindowClientHost"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "createWindow(configuration:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "createWindow"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "configuration"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientContracts\/documentation\/NucleusWindowClientContracts\/NucleusDesktopWindowConfiguration",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB13ConfigurationV",
+              "text" : "NucleusDesktopWindowConfiguration"
+            },
+            {
+              "kind" : "text",
+              "text" : ") "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "throws"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientContracts\/documentation\/NucleusWindowClientContracts\/NucleusDesktopWindowError",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+              "text" : "NucleusDesktopWindowError"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:26NucleusWindowClientWayland0a7DesktopB0C",
+              "text" : "NucleusDesktopWindow"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/createwindow(configuration:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusWindowClientContracts/documentation/NucleusWindowClientContracts/NucleusDesktopWindowConfiguration": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindowConfiguration"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientContracts\/documentation\/NucleusWindowClientContracts\/NucleusDesktopWindowConfiguration",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindowConfiguration"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "NucleusDesktopWindowConfiguration",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientcontracts\/nucleusdesktopwindowconfiguration"
+},
+"doc://org.nucleus-os.NucleusWindowClientContracts/documentation/NucleusWindowClientContracts/NucleusDesktopWindowError": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindowError"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientContracts\/documentation\/NucleusWindowClientContracts\/NucleusDesktopWindowError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindowError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "NucleusDesktopWindowError",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientcontracts\/nucleusdesktopwindowerror"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusWindowClientHost",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost": {
+  "abstract" : [
+    {
+      "text" : "The public Linux desktop host boundary.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopHost"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopHost"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "NucleusDesktopHost",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost/createWindow(configuration:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createWindow"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB13ConfigurationV",
+      "text" : "NucleusDesktopWindowConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "NucleusDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26NucleusWindowClientWayland0a7DesktopB0C",
+      "text" : "NucleusDesktopWindow"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/createWindow(configuration:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createWindow(configuration:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/createwindow(configuration:)"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopWindow": {
+  "abstract" : [
+    {
+      "text" : "A top-level application window: an ",
+      "type" : "text"
+    },
+    {
+      "code" : "xdg_toplevel",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " surface on the desktop compositor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindow"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindow"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "NucleusDesktopWindow",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow"
+}
+}
+}

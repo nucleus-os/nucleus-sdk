@@ -1,0 +1,394 @@
+{
+  "abstract" : [
+    {
+      "text" : "Why presentation stopped, once it did. A lost surface hands out no",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "more images; release it, and the device when it was removed.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12PresentationStatus"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12PresentationStatus\/loss"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8GPUD3D1202D3B18PresentationStatusV4loss7GPUCore8GPUErrorOSgvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "loss"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+        "text" : "GPUError"
+      },
+      {
+        "kind" : "text",
+        "text" : "?"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUD3D12"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "loss"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Windows"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "loss"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUError",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+              "text" : "GPUError"
+            },
+            {
+              "kind" : "text",
+              "text" : "?"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpud3d12\/d3d12presentationstatus\/loss"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUError": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GPUError"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GPUError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GPUError",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpuerror"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUD3D12",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device": {
+  "abstract" : [
+    {
+      "text" : "Direct3D 12 rendering to private targets at feature level 12.0 and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "shader model 6.0. Shaders are signed DXIL containers keyed by entry",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "point. Buffer slot ",
+      "type" : "text"
+    },
+    {
+      "code" : "n",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " reads register ",
+      "type" : "text"
+    },
+    {
+      "code" : "b<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when it is a uniform buffer",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and ",
+      "type" : "text"
+    },
+    {
+      "code" : "u<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when it is a storage buffer; sampled texture slot ",
+      "type" : "text"
+    },
+    {
+      "code" : "n",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " reads",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "t<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "D3D12Device"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "D3D12Device"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "D3D12Device",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12PresentationStatus": {
+  "abstract" : [
+    {
+      "text" : "What became of the frames a ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : " drew to its surface. A frame",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "is submitted once its work reaches the queue, accepted once DXGI took it",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "for the window, and displayed once the display showed it; each count",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "includes the next.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "D3D12PresentationStatus"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12PresentationStatus",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "D3D12PresentationStatus"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "D3D12PresentationStatus",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12presentationstatus"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12PresentationStatus/loss": {
+  "abstract" : [
+    {
+      "text" : "Why presentation stopped, once it did. A lost surface hands out no",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "more images; release it, and the device when it was removed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "loss"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12PresentationStatus\/loss",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "loss",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12presentationstatus\/loss"
+}
+}
+}

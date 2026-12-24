@@ -1,0 +1,7762 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI4ViewC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "View"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "View"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "View"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "View"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    },
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackdropView",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ClipView",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Control",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ExternalImageView",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GlyphView",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageView",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Label",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollIndicator",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Separator",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VisualEffectView"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherited By",
+      "type" : "inheritedBy"
+    },
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Accessible"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/init()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/init(flow:gap:alignment:wrap:sizing:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/init(grid:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/accessibilityID",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/accessibilityValue",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/accessibilityVirtualChildrenProvider",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/alphaValue",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/appearance",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/arrangedSubviews",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/backgroundColor",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/border",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/bounds",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/boundsOrigin",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/clipsToBounds",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/contextMenuProvider",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/cornerRadius",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/drawsFocusRing",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/effectiveAppearance",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/effectivePalette",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/environmentDependencies",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/excludesSubtreeFromTabOrder",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/focusKey",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/focusScopeBehavior",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/frame",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/gestureRecognizers",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/id",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/intrinsicContentSize",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/isFocused",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/isHidden",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/isHitTestingEnabled",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/isHovered",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/isTabStop",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layerPresentation",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layoutDirection",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layoutResult",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layoutStyle",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/needsDisplay",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/needsIntrinsicContentSizeUpdate",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/needsLayout",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/nextResponder",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/palette",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/preparedContentRect",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/properties",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/shadow",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/stableHandle",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/style",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/subviews",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/superview",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/trackingAreas",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/transform",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/uiContext",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/window"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/accessibilityLabel(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/accessibilityRole(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/addArrangedSubview(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/addGestureRecognizer(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/addSubview(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/addTracking(cursor:toolTip:toolTipProvider:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/addTrackingArea(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/animate(_:from:to:timing:id:completion:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/animateTransform(from:to:timing:id:completion:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/appearance(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/arrange(in:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/background(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/basis(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/border(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/cancelLayoutTransitions()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/clearAccessibilityAction(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/configure(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/convert(_:from:)-6mfi4",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/convert(_:from:)-97v1a",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/convert(_:to:)-1sssb",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/convert(_:to:)-8r7i9",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/cornerRadius(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/dispatchEvent(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/displayIfNeeded()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/draw(in:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/drawFocusRing(in:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/environmentDidChange(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/fadeIn(to:timing:completion:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/fadeOut(timing:disposition:completion:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/firstTabStop()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/focusStateDidChange()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/frame(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/gestureRecognizerShouldBegin(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/grow(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/height(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/hidden(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/hitTest(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/hoverStateDidChange()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/insertSubview(_:at:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/invalidateIntrinsicContentSize()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/isArrangedSubviewExiting(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/lastTabStop()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layout()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layoutIfNeeded()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layoutStyle(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/measure(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/opacity(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/padding(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/postAccessibilityAnnouncement(_:priority:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/prepareContent(in:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeAnimation(for:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeArrangedSubview(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeArrangedSubview(_:transition:reflow:didRemove:completion:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeFromSuperview()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeGestureRecognizer(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeSubviews(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeTrackingArea(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeTransformAnimation()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/replaceArrangedSubviews(with:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/requestFrames(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/resolve(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/retainedHierarchyWillDetach()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setAccessibilityAction(_:handler:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setArrangedBody(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setBody(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setDragSource(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setDropDestination(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setNeedsDisplay()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setNeedsDisplay(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setNeedsLayout()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setNeedsUpdateProperties()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setProperties(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setScrollEffects(_:following:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/shadow(color:radius:x:y:cornerRadius:opacity:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/shrink(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/size(width:height:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/style(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/tabOrder()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/tabStop(after:reverse:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/trackingArea(at:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/transform(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/updateProperties()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/updatePropertiesIfNeeded()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/view(withFocusKey:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/viewDidChangeBackingScaleFactor()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/viewDidChangeEffectiveAppearance()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/width(_:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/Accessible-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/view"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Accessible": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Accessible",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Accessible",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/accessible"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/BackdropView": {
+  "abstract" : [
+    {
+      "text" : "A clear filter over the content drawn earlier in the same window.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Add subviews above it for independent outlines, controls or a tint.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BackdropView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/BackdropView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BackdropView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BackdropView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/backdropview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ClipView": {
+  "abstract" : [
+    {
+      "text" : "The clipping container a scroll view scrolls.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ClipView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ClipView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ClipView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ClipView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/clipview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Control": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Control"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Control",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Control"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Control",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/control"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ExternalImageView": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ExternalImageView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ExternalImageView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ExternalImageView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ExternalImageView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/externalimageview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/GlyphView": {
+  "abstract" : [
+    {
+      "text" : "A single icon, drawn as a glyph from an icon font.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GlyphView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/GlyphView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GlyphView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GlyphView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/glyphview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ImageView": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ImageView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ImageView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ImageView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ImageView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/imageview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Label": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Label"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Label",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Label"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Label",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/label"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ProgressIndicator": {
+  "abstract" : [
+    {
+      "text" : "A bar showing progress through a task, or a level.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ProgressIndicator"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ProgressIndicator",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ProgressIndicator"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ProgressIndicator",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/progressindicator"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Responder"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Responder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Responder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollIndicator": {
+  "abstract" : [
+    {
+      "text" : "A retained, interactive scroll indicator.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ScrollIndicator"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollIndicator",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ScrollIndicator"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ScrollIndicator",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollindicator"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView": {
+  "abstract" : [
+    {
+      "text" : "A scrolling container: a clip view, a document view, and retained indicators.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ScrollView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ScrollView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ScrollView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Separator": {
+  "abstract" : [
+    {
+      "text" : "A dividing rule.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Separator"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Separator",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Separator"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Separator",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/separator"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "View",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/Accessible-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/Accessible-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Accessible Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/accessible-implementations"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/accessibilityID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "accessibilityID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AccessibilityIDV",
+      "text" : "AccessibilityID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/accessibilityID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "accessibilityID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/accessibilityid"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/accessibilityLabel(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "accessibilityLabel"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/accessibilityLabel(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "accessibilityLabel(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/accessibilitylabel(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/accessibilityRole(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "accessibilityRole"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17AccessibilityRoleO",
+      "text" : "AccessibilityRole"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/accessibilityRole(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "accessibilityRole(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/accessibilityrole(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/accessibilityValue": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "accessibilityValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/accessibilityValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "accessibilityValue",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/accessibilityvalue"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/accessibilityVirtualChildrenProvider": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "accessibilityVirtualChildrenProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (() -> ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI27AccessibilityVirtualElementV",
+      "text" : "AccessibilityVirtualElement"
+    },
+    {
+      "kind" : "text",
+      "text" : "])?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/accessibilityVirtualChildrenProvider",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "accessibilityVirtualChildrenProvider",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/accessibilityvirtualchildrenprovider"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/addArrangedSubview(_:)": {
+  "abstract" : [
+    {
+      "text" : "Adopts a Swift-managed layout member once.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "addArrangedSubview"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/addArrangedSubview(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "addArrangedSubview(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/addarrangedsubview(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/addGestureRecognizer(_:)": {
+  "abstract" : [
+    {
+      "text" : "Attach ",
+      "type" : "text"
+    },
+    {
+      "code" : "recognizer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", taking it from the view it was attached to.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "addGestureRecognizer"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17GestureRecognizerC",
+      "text" : "GestureRecognizer"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/addGestureRecognizer(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "addGestureRecognizer(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/addgesturerecognizer(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/addSubview(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "addSubview"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/addSubview(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "addSubview(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/addsubview(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/addTracking(cursor:toolTip:toolTipProvider:)": {
+  "abstract" : [
+    {
+      "text" : "Add a whole-bounds tracking area, the common case. Returns it so a caller",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "that wants to adjust or remove it later can hold on.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "addTracking"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "cursor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI6CursorO",
+      "text" : "Cursor"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "toolTip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "toolTipProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI12TrackingAreaC",
+      "text" : "TrackingArea"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/addTracking(cursor:toolTip:toolTipProvider:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "addTracking(cursor:toolTip:toolTipProvider:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/addtracking(cursor:tooltip:tooltipprovider:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/addTrackingArea(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "addTrackingArea"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI12TrackingAreaC",
+      "text" : "TrackingArea"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/addTrackingArea(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "addTrackingArea(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/addtrackingarea(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/alphaValue": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "alphaValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/alphaValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "alphaValue",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/alphavalue"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/animate(_:from:to:timing:id:completion:)": {
+  "abstract" : [
+    {
+      "text" : "Animate a scalar presentation-safe property.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "animate"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18AnimatablePropertyO",
+      "text" : "AnimatableProperty"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "timing"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AnimationTimingV",
+      "text" : "AnimationTiming"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "completion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16AnimationOutcomeO",
+      "text" : "AnimationOutcome"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AnimationHandleC",
+      "text" : "AnimationHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/animate(_:from:to:timing:id:completion:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "animate(_:from:to:timing:id:completion:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/animate(_:from:to:timing:id:completion:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/animateTransform(from:to:timing:id:completion:)": {
+  "abstract" : [
+    {
+      "text" : "Animate the view’s complete 4×4 transform as one typed compositor slot.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "animateTransform"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9Transforma",
+      "text" : "Transform"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9Transforma",
+      "text" : "Transform"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "timing"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AnimationTimingV",
+      "text" : "AnimationTiming"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "completion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16AnimationOutcomeO",
+      "text" : "AnimationOutcome"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AnimationHandleC",
+      "text" : "AnimationHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/animateTransform(from:to:timing:id:completion:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "animateTransform(from:to:timing:id:completion:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/animatetransform(from:to:timing:id:completion:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/appearance": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "appearance"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10AppearanceO",
+      "text" : "Appearance"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/appearance",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "appearance",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/appearance"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/appearance(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "appearance"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10AppearanceO",
+      "text" : "Appearance"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/appearance(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "appearance(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/appearance(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/arrange(in:)": {
+  "abstract" : [
+    {
+      "text" : "Assigns a local frame. The enclosing layout pass settles nested participants.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "arrange"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/arrange(in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "arrange(in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/arrange(in:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/arrangedSubviews": {
+  "abstract" : [
+    {
+      "text" : "Swift-managed layout members in native child order.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "arrangedSubviews"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/arrangedSubviews",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "arrangedSubviews",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/arrangedsubviews"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/background(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "background"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Colora",
+      "text" : "Color"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/background(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "background(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/background(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/backgroundColor": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "backgroundColor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Colora",
+      "text" : "Color"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/backgroundColor",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "backgroundColor",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/backgroundcolor"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/basis(_:)": {
+  "abstract" : [
+    {
+      "text" : "Main-axis starting size, overriding the measured one.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "basis"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/basis(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "basis(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/basis(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/border": {
+  "abstract" : [
+    {
+      "text" : "The border drawn inside this view’s bounds, each side with its own",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "width and color, following ",
+      "type" : "text"
+    },
+    {
+      "code" : "cornerRadius",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "border"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI6BorderV",
+      "text" : "Border"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/border",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "border",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/border"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/border(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "border"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI6BorderV",
+      "text" : "Border"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/border(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "border(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/border(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/bounds": {
+  "abstract" : [
+    {
+      "text" : "This view’s own coordinate system, mirroring ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSView.bounds",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bounds"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/bounds",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "bounds",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/bounds"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/boundsOrigin": {
+  "abstract" : [
+    {
+      "text" : "The bounds origin, stored. Assigning it moves this view’s contents",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "without touching a single child frame or re-recording any drawing: the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "children’s layers are placed relative to it, so a scroll is one property",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "update rather than one per child.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "boundsOrigin"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/boundsOrigin",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "boundsOrigin",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/boundsorigin"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/cancelLayoutTransitions()": {
+  "abstract" : [
+    {
+      "text" : "Cancels pending exits and settles an interrupted reflow at the final layout.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cancelLayoutTransitions"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/cancelLayoutTransitions()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cancelLayoutTransitions()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/cancellayouttransitions()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/clearAccessibilityAction(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "clearAccessibilityAction"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI19AccessibilityActionO",
+      "text" : "AccessibilityAction"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/clearAccessibilityAction(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "clearAccessibilityAction(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/clearaccessibilityaction(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/clipsToBounds": {
+  "abstract" : [
+    {
+      "text" : "Whether this view clips its contents to its bounds.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "clipsToBounds"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/clipsToBounds",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "clipsToBounds",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/clipstobounds"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/configure(_:)": {
+  "abstract" : [
+    {
+      "text" : "Reach any property the modifiers do not cover, without leaving the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "expression. Deliberately present so the modifier list never has to grow",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "to cover a one-off — a rarely-set property is not evidence that a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "modifier is missing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "configure"
+    },
+    {
+      "kind" : "text",
+      "text" : "(("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/configure(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "configure(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/configure(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/contextMenuProvider": {
+  "abstract" : [
+    {
+      "text" : "Lazily produce a retained menu for a secondary click.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contextMenuProvider"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4MenuC",
+      "text" : "Menu"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/contextMenuProvider",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contextMenuProvider",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/contextmenuprovider"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/convert(_:from:)-6mfi4": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "convert"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/convert(_:from:)-6mfi4",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "convert(_:from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/convert(_:from:)-6mfi4"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/convert(_:from:)-97v1a": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "convert"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/convert(_:from:)-97v1a",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "convert(_:from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/convert(_:from:)-97v1a"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/convert(_:to:)-1sssb": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "convert"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/convert(_:to:)-1sssb",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "convert(_:to:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/convert(_:to:)-1sssb"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/convert(_:to:)-8r7i9": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "convert"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/convert(_:to:)-8r7i9",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "convert(_:to:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/convert(_:to:)-8r7i9"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/cornerRadius": {
+  "abstract" : [
+    {
+      "text" : "The radius of each corner of this view’s background, border, and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "clip. Corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "CALayer.cornerRadius",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", extended to CSS’s four",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "independent corners: assigning a number rounds every corner equally.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cornerRadius"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI12CornerRadiusV",
+      "text" : "CornerRadius"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/cornerRadius",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cornerRadius",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/cornerradius"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/cornerRadius(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cornerRadius"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI12CornerRadiusV",
+      "text" : "CornerRadius"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/cornerRadius(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cornerRadius(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/cornerradius(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/dispatchEvent(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "dispatchEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI13EventHandlingO",
+      "text" : "EventHandling"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/dispatchEvent(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "dispatchEvent(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/dispatchevent(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/displayIfNeeded()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "displayIfNeeded"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/displayIfNeeded()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "displayIfNeeded()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/displayifneeded()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/draw(in:)": {
+  "abstract" : [
+    {
+      "text" : "Records content. Changes to observable values read here request display.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "draw"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15GraphicsContextC",
+      "text" : "GraphicsContext"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/draw(in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "draw(in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/draw(in:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/drawFocusRing(in:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "drawFocusRing"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15GraphicsContextC",
+      "text" : "GraphicsContext"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/drawFocusRing(in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "drawFocusRing(in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/drawfocusring(in:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/drawsFocusRing": {
+  "abstract" : [
+    {
+      "text" : "Whether the standard ring is added after this view draws.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "drawsFocusRing"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/drawsFocusRing",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "drawsFocusRing",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/drawsfocusring"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/effectiveAppearance": {
+  "abstract" : [
+    {
+      "text" : "Per-view appearance override. ",
+      "type" : "text"
+    },
+    {
+      "code" : "nil",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " inherits from the nearest ancestor,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "then from the owning ",
+      "type" : "text"
+    },
+    {
+      "code" : "UIContext",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "effectiveAppearance"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10AppearanceO",
+      "text" : "Appearance"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/effectiveAppearance",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "effectiveAppearance",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/effectiveappearance"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/effectivePalette": {
+  "abstract" : [
+    {
+      "text" : "The palette this view paints under.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "effectivePalette"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI7PaletteV",
+      "text" : "Palette"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/effectivePalette",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "effectivePalette",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/effectivepalette"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/environmentDependencies": {
+  "abstract" : [
+    {
+      "text" : "Environment domains this view consumes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "environmentDependencies"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI20UIEnvironmentChangesV",
+      "text" : "UIEnvironmentChanges"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/environmentDependencies",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "environmentDependencies",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/environmentdependencies"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/environmentDidChange(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "environmentDidChange"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI20UIEnvironmentChangesV",
+      "text" : "UIEnvironmentChanges"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/environmentDidChange(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "environmentDidChange(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/environmentdidchange(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/excludesSubtreeFromTabOrder": {
+  "abstract" : [
+    {
+      "text" : "Exclude this view and everything under it from the tab order.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "excludesSubtreeFromTabOrder"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/excludesSubtreeFromTabOrder",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "excludesSubtreeFromTabOrder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/excludessubtreefromtaborder"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/fadeIn(to:timing:completion:)": {
+  "abstract" : [
+    {
+      "text" : "Fade in from transparent to an explicit target. If no target is passed,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the last nonzero opacity remembered by ",
+      "type" : "text"
+    },
+    {
+      "code" : "fadeOut",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is restored.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "fadeIn"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "timing"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AnimationTimingV",
+      "text" : "AnimationTiming"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "completion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16AnimationOutcomeO",
+      "text" : "AnimationOutcome"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AnimationHandleC",
+      "text" : "AnimationHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/fadeIn(to:timing:completion:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "fadeIn(to:timing:completion:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/fadein(to:timing:completion:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/fadeOut(timing:disposition:completion:)": {
+  "abstract" : [
+    {
+      "text" : "Fade to transparent and optionally hide or remove the view only after",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the terminal frame is acknowledged.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "fadeOut"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "timing"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AnimationTimingV",
+      "text" : "AnimationTiming"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "disposition"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18FadeOutDispositionO",
+      "text" : "FadeOutDisposition"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "completion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16AnimationOutcomeO",
+      "text" : "AnimationOutcome"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AnimationHandleC",
+      "text" : "AnimationHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/fadeOut(timing:disposition:completion:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "fadeOut(timing:disposition:completion:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/fadeout(timing:disposition:completion:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/firstTabStop()": {
+  "abstract" : [
+    {
+      "text" : "The first view in this subtree that can take tab focus.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "firstTabStop"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/firstTabStop()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "firstTabStop()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/firsttabstop()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/focusKey": {
+  "abstract" : [
+    {
+      "text" : "A stable identity for focus, surviving a subtree rebuild.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "focusKey"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/focusKey",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "focusKey",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/focuskey"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/focusScopeBehavior": {
+  "abstract" : [
+    {
+      "text" : "Marks a subtree as a focus group or modal focus boundary.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "focusScopeBehavior"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18FocusScopeBehaviorO",
+      "text" : "FocusScopeBehavior"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/focusScopeBehavior",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "focusScopeBehavior",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/focusscopebehavior"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/focusStateDidChange()": {
+  "abstract" : [
+    {
+      "text" : "Called exactly once when this view gains or loses first-responder focus.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "focusStateDidChange"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/focusStateDidChange()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "focusStateDidChange()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/focusstatedidchange()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/frame": {
+  "abstract" : [
+    {
+      "text" : "Live semantic frame, mirroring ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSView.frame",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "frame"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/frame",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "frame",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/frame"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/frame(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "frame"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/frame(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "frame(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/frame(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/gestureRecognizerShouldBegin(_:)": {
+  "abstract" : [
+    {
+      "text" : "Whether ",
+      "type" : "text"
+    },
+    {
+      "code" : "recognizer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", attached to this view or to one it is in, may",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "recognize a gesture that landed on this view or inside it.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "gestureRecognizerShouldBegin"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17GestureRecognizerC",
+      "text" : "GestureRecognizer"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/gestureRecognizerShouldBegin(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "gestureRecognizerShouldBegin(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/gesturerecognizershouldbegin(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/gestureRecognizers": {
+  "abstract" : [
+    {
+      "text" : "The recognizers attached to this view, including those the view",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "attached itself, such as a scroll view’s pan.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "gestureRecognizers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17GestureRecognizerC",
+      "text" : "GestureRecognizer"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/gestureRecognizers",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "gestureRecognizers",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/gesturerecognizers"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/grow(_:)": {
+  "abstract" : [
+    {
+      "text" : "Share of a container’s surplus main-axis space this view absorbs.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "grow"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/grow(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "grow(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/grow(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/height(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/height(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "height(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/height(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/hidden(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hidden"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/hidden(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hidden(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/hidden(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/hitTest(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hitTest"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/hitTest(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hitTest(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/hittest(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/hoverStateDidChange()": {
+  "abstract" : [
+    {
+      "text" : "Called when ",
+      "type" : "text"
+    },
+    {
+      "code" : "isHovered",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " flips. The hook a view overrides to restyle,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "rather than watching enter\/exit events.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hoverStateDidChange"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/hoverStateDidChange()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hoverStateDidChange()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/hoverstatedidchange()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/id": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI6ViewIDV",
+      "text" : "ViewID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/id",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "id",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/id"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/init()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/init()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/init()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/init(flow:gap:alignment:wrap:sizing:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a flex container. Only arranged members participate in automatic layout.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "convenience"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "flow"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10LayoutFlowO",
+      "text" : "LayoutFlow"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "gap"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "alignment"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15LayoutAlignmentO",
+      "text" : "LayoutAlignment"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "wrap"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10LayoutWrapO",
+      "text" : "LayoutWrap"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "sizing"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16LayoutFlexSizingO",
+      "text" : "LayoutFlexSizing"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/init(flow:gap:alignment:wrap:sizing:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(flow:gap:alignment:wrap:sizing:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/init(flow:gap:alignment:wrap:sizing:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/init(grid:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a grid container that stretches automatic items into their grid areas.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "convenience"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "grid"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10LayoutGridV",
+      "text" : "LayoutGrid"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/init(grid:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(grid:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/init(grid:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/insertSubview(_:at:)": {
+  "abstract" : [
+    {
+      "text" : "Inserts or reorders a native child. Invalid indices leave both trees intact.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "insertSubview"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/insertSubview(_:at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "insertSubview(_:at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/insertsubview(_:at:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/intrinsicContentSize": {
+  "abstract" : [
+    {
+      "text" : "This view’s natural unconstrained size. Reading it is side-effect free.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "intrinsicContentSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/intrinsicContentSize",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "intrinsicContentSize",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/intrinsiccontentsize"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/invalidateIntrinsicContentSize()": {
+  "abstract" : [
+    {
+      "text" : "Invalidates measurement and the ancestor path that depends on it.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidateIntrinsicContentSize"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/invalidateIntrinsicContentSize()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "invalidateIntrinsicContentSize()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/invalidateintrinsiccontentsize()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/isArrangedSubviewExiting(_:)": {
+  "abstract" : [
+    {
+      "text" : "Whether a member is currently leaving this layout.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isArrangedSubviewExiting"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/isArrangedSubviewExiting(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isArrangedSubviewExiting(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/isarrangedsubviewexiting(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/isFocused": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isFocused"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/isFocused",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isFocused",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/isfocused"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/isHidden": {
+  "abstract" : [
+    {
+      "text" : "Hides and collapses a layout member. Use ",
+      "type" : "text"
+    },
+    {
+      "code" : "layoutStyle.visibility",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " to reserve space.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isHidden"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/isHidden",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isHidden",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/ishidden"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/isHitTestingEnabled": {
+  "abstract" : [
+    {
+      "text" : "Whether this view and its subtree participate in semantic hit testing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isHitTestingEnabled"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/isHitTestingEnabled",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isHitTestingEnabled",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/ishittestingenabled"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/isHovered": {
+  "abstract" : [
+    {
+      "text" : "Whether the pointer is currently inside one of this view’s tracking",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "areas. Maintained by the scene, which is the only thing that can know the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "pointer left for a sibling.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isHovered"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/isHovered",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isHovered",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/ishovered"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/isTabStop": {
+  "abstract" : [
+    {
+      "text" : "Whether this view takes keyboard focus by tab.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isTabStop"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/isTabStop",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isTabStop",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/istabstop"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/lastTabStop()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "lastTabStop"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/lastTabStop()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "lastTabStop()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/lasttabstop()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/layerPresentation": {
+  "abstract" : [
+    {
+      "text" : "Presentation metadata used when this view is materialized into an",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "output-owned backing layer. Grouping role, action policy, and initial",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "pose into one value keeps publication state snapshot-based instead of",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "spreading lifecycle fields across the view.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layerPresentation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI21ViewLayerPresentationV",
+      "text" : "ViewLayerPresentation"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layerPresentation",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layerPresentation",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/layerpresentation"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/layout()": {
+  "abstract" : [
+    {
+      "text" : "Positions subviews. Changes to observable values read here request layout.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layout"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layout()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layout()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/layout()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/layoutDirection": {
+  "abstract" : [
+    {
+      "text" : "Inline direction for this view when it is a layout root.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layoutDirection"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15LayoutDirectionO",
+      "text" : "LayoutDirection"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layoutDirection",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layoutDirection",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/layoutdirection"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/layoutIfNeeded()": {
+  "abstract" : [
+    {
+      "text" : "Resolves the connected layout once before invoking manual layout hooks.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layoutIfNeeded"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layoutIfNeeded()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layoutIfNeeded()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/layoutifneeded()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/layoutResult": {
+  "abstract" : [
+    {
+      "text" : "Most recent logical geometry, including baselines, insets and overflow.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layoutResult"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI12LayoutResultV",
+      "text" : "LayoutResult"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layoutResult",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layoutResult",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/layoutresult"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/layoutStyle": {
+  "abstract" : [
+    {
+      "text" : "Box and child layout in logical points. Views shrink by default.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layoutStyle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI11LayoutStyleV",
+      "text" : "LayoutStyle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layoutStyle",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layoutStyle",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/layoutstyle"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/layoutStyle(_:)": {
+  "abstract" : [
+    {
+      "text" : "Configures this view’s layout style in one update.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layoutStyle"
+    },
+    {
+      "kind" : "text",
+      "text" : "(("
+    },
+    {
+      "kind" : "keyword",
+      "text" : "inout"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI11LayoutStyleV",
+      "text" : "LayoutStyle"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/layoutStyle(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layoutStyle(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/layoutstyle(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/measure(_:)": {
+  "abstract" : [
+    {
+      "text" : "Measures a styled hierarchy or a manual view without publishing geometry.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "measure"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17LayoutConstraintsV",
+      "text" : "LayoutConstraints"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/measure(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "measure(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/measure(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/needsDisplay": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "needsDisplay"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/needsDisplay",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "needsDisplay",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/needsdisplay"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/needsIntrinsicContentSizeUpdate": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "needsIntrinsicContentSizeUpdate"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/needsIntrinsicContentSizeUpdate",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "needsIntrinsicContentSizeUpdate",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/needsintrinsiccontentsizeupdate"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/needsLayout": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "needsLayout"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/needsLayout",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "needsLayout",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/needslayout"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/nextResponder": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "nextResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ResponderC",
+      "text" : "Responder"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/nextResponder",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "nextResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/nextresponder"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/opacity(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "opacity"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/opacity(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "opacity(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/opacity(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/padding(_:)": {
+  "abstract" : [
+    {
+      "text" : "Applies equal content padding on all four edges.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "padding"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/padding(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "padding(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/padding(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/palette": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "palette"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI7PaletteV",
+      "text" : "Palette"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/palette",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "palette",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/palette"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/postAccessibilityAnnouncement(_:priority:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "postAccessibilityAnnouncement"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "priority"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI23AccessibilityLiveRegionO",
+      "text" : "AccessibilityLiveRegion"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/postAccessibilityAnnouncement(_:priority:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "postAccessibilityAnnouncement(_:priority:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/postaccessibilityannouncement(_:priority:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/prepareContent(in:)": {
+  "abstract" : [
+    {
+      "text" : "Make the content in ",
+      "type" : "text"
+    },
+    {
+      "code" : "rect",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " ready to show, and release what lies",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "outside it.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "prepareContent"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/prepareContent(in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "prepareContent(in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/preparecontent(in:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/preparedContentRect": {
+  "abstract" : [
+    {
+      "text" : "The part of this view, in its own coordinates, whose content is ready",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "to show, or ",
+      "type" : "text"
+    },
+    {
+      "code" : "nil",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when all of it is, as for an ordinary view.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "preparedContentRect"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/preparedContentRect",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "preparedContentRect",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/preparedcontentrect"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/properties": {
+  "abstract" : [
+    {
+      "text" : "View-level snapshot of model properties. Subclasses with extra",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "model state (e.g. ",
+      "type" : "text"
+    },
+    {
+      "code" : "VisualEffectView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " carrying a resolved",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "BackdropMaterial",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ") override to surface their additions.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "properties"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14ViewPropertiesV",
+      "text" : "ViewProperties"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/properties",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "properties",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/properties"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/removeAnimation(for:)": {
+  "abstract" : [
+    {
+      "text" : "Stop the current animation for ",
+      "type" : "text"
+    },
+    {
+      "code" : "property",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". A published animation",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "completes as cancelled only after the renderer presents its removal.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "removeAnimation"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "for"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18AnimatablePropertyO",
+      "text" : "AnimatableProperty"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeAnimation(for:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "removeAnimation(for:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/removeanimation(for:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/removeArrangedSubview(_:)": {
+  "abstract" : [
+    {
+      "text" : "Removes a view only if this attachment owns it.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "removeArrangedSubview"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeArrangedSubview(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "removeArrangedSubview(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/removearrangedsubview(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/removeArrangedSubview(_:transition:reflow:didRemove:completion:)": {
+  "abstract" : [
+    {
+      "text" : "Serializes exit and reflow. A detached or interrupted request completes once.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "removeArrangedSubview"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transition"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI32ArrangedSubviewRemovalTransitionV",
+      "text" : "ArrangedSubviewRemovalTransition"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "reflow"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI31ArrangedSubviewReflowTransitionV",
+      "text" : "ArrangedSubviewReflowTransition"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "didRemove"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "completion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16AnimationOutcomeO",
+      "text" : "AnimationOutcome"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeArrangedSubview(_:transition:reflow:didRemove:completion:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "removeArrangedSubview(_:transition:reflow:didRemove:completion:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/removearrangedsubview(_:transition:reflow:didremove:completion:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/removeFromSuperview()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "removeFromSuperview"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeFromSuperview()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "removeFromSuperview()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/removefromsuperview()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/removeGestureRecognizer(_:)": {
+  "abstract" : [
+    {
+      "text" : "Detach ",
+      "type" : "text"
+    },
+    {
+      "code" : "recognizer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", cancelling a gesture in progress.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "removeGestureRecognizer"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17GestureRecognizerC",
+      "text" : "GestureRecognizer"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeGestureRecognizer(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "removeGestureRecognizer(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/removegesturerecognizer(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/removeSubviews(_:)": {
+  "abstract" : [
+    {
+      "text" : "Remove direct children as one structural mutation. Hosts that receive a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "transaction-sized teardown use this instead of repeatedly shifting and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "reindexing the same sibling array.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "removeSubviews"
+    },
+    {
+      "kind" : "text",
+      "text" : "(["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeSubviews(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "removeSubviews(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/removesubviews(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/removeTrackingArea(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "removeTrackingArea"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI12TrackingAreaC",
+      "text" : "TrackingArea"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeTrackingArea(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "removeTrackingArea(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/removetrackingarea(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/removeTransformAnimation()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "removeTransformAnimation"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/removeTransformAnimation()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "removeTransformAnimation()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/removetransformanimation()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/replaceArrangedSubviews(with:)": {
+  "abstract" : [
+    {
+      "text" : "Replaces the Swift-managed layout members while retaining private siblings.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "replaceArrangedSubviews"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "with"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/replaceArrangedSubviews(with:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "replaceArrangedSubviews(with:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/replacearrangedsubviews(with:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/requestFrames(_:)": {
+  "abstract" : [
+    {
+      "text" : "Call ",
+      "type" : "text"
+    },
+    {
+      "code" : "callback",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " on every frame with the presentation it targets, until",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the returned request is cancelled or this view is destroyed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "requestFrames"
+    },
+    {
+      "kind" : "text",
+      "text" : "(("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9FrameTimeV",
+      "text" : "FrameTime"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI12FrameRequestC",
+      "text" : "FrameRequest"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/requestFrames(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "requestFrames(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/requestframes(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/resolve(_:)": {
+  "abstract" : [
+    {
+      "text" : "Resolve a semantic color against this view’s effective palette.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resolve"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ColorSpecV",
+      "text" : "ColorSpec"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Colora",
+      "text" : "Color"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/resolve(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resolve(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/resolve(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/retainedHierarchyWillDetach()": {
+  "abstract" : [
+    {
+      "text" : "Called before this view leaves a retained hierarchy or its owning scene",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "disconnects. Subclasses cancel work whose result must not outlive that",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "attachment. The callback runs parent-before-child.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "retainedHierarchyWillDetach"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/retainedHierarchyWillDetach()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "retainedHierarchyWillDetach()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/retainedhierarchywilldetach()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/setAccessibilityAction(_:handler:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setAccessibilityAction"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI19AccessibilityActionO",
+      "text" : "AccessibilityAction"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "handler"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI26AccessibilityActionRequestV",
+      "text" : "AccessibilityActionRequest"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setAccessibilityAction(_:handler:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setAccessibilityAction(_:handler:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/setaccessibilityaction(_:handler:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/setArrangedBody(_:)": {
+  "abstract" : [
+    {
+      "text" : "Replace this view’s arranged subviews with the ones the builder produces.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setArrangedBody"
+    },
+    {
+      "kind" : "text",
+      "text" : "(() -> ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setArrangedBody(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setArrangedBody(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/setarrangedbody(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/setBody(_:)": {
+  "abstract" : [
+    {
+      "text" : "Replace only the manually placed children, preserving layout and foreign members.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setBody"
+    },
+    {
+      "kind" : "text",
+      "text" : "(() -> ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setBody(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setBody(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/setbody(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/setDragSource(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setDragSource"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI23DragSourceConfigurationV",
+      "text" : "DragSourceConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setDragSource(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setDragSource(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/setdragsource(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/setDropDestination(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setDropDestination"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI28DropDestinationConfigurationV",
+      "text" : "DropDestinationConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setDropDestination(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setDropDestination(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/setdropdestination(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/setNeedsDisplay()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setNeedsDisplay"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setNeedsDisplay()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setNeedsDisplay()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/setneedsdisplay()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/setNeedsDisplay(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setNeedsDisplay"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setNeedsDisplay(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setNeedsDisplay(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/setneedsdisplay(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/setNeedsLayout()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setNeedsLayout"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setNeedsLayout()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setNeedsLayout()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/setneedslayout()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/setNeedsUpdateProperties()": {
+  "abstract" : [
+    {
+      "text" : "Schedules a content update before the next layout pass. Repeated",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "requests before the pass coalesce into one call to ",
+      "type" : "text"
+    },
+    {
+      "code" : "updateProperties()",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setNeedsUpdateProperties"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setNeedsUpdateProperties()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setNeedsUpdateProperties()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/setneedsupdateproperties()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/setProperties(_:)": {
+  "abstract" : [
+    {
+      "text" : "Apply a batched semantic update. Publication diffs the resulting model",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "state into one visual transaction.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setProperties"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14ViewPropertiesV",
+      "text" : "ViewProperties"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setProperties(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setProperties(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/setproperties(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/setScrollEffects(_:following:)": {
+  "abstract" : [
+    {
+      "text" : "Let properties of this view follow the offset of ",
+      "type" : "text"
+    },
+    {
+      "code" : "scrollView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", replacing",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the effects it had. No effects, or no scroll view, ends them.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setScrollEffects"
+    },
+    {
+      "kind" : "text",
+      "text" : "(["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI12ScrollEffectV",
+      "text" : "ScrollEffect"
+    },
+    {
+      "kind" : "text",
+      "text" : "], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "following"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10ScrollViewC",
+      "text" : "ScrollView"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/setScrollEffects(_:following:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setScrollEffects(_:following:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/setscrolleffects(_:following:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/shadow": {
+  "abstract" : [
+    {
+      "text" : "Drop shadow on this view’s backing layer. Corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSView.shadow",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "(composite NSShadow-style) — sets all four CALayer split shadow",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "properties at once.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "shadow"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI6Shadowa",
+      "text" : "Shadow"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/shadow",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "shadow",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/shadow"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/shadow(color:radius:x:y:cornerRadius:opacity:)": {
+  "abstract" : [
+    {
+      "text" : "Chainable variant for inline configuration. Corresponds to SwiftUI’s",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : ".shadow(color:radius:x:y:)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " modifier; returns ",
+      "type" : "text"
+    },
+    {
+      "code" : "self",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " so the view",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "can be passed to ",
+      "type" : "text"
+    },
+    {
+      "code" : "addSubview",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " or held inline. Discardable result —",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the mutation is the point.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "shadow"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "color"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Colora",
+      "text" : "Color"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "radius"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "cornerRadius"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "opacity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/shadow(color:radius:x:y:cornerRadius:opacity:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "shadow(color:radius:x:y:cornerRadius:opacity:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/shadow(color:radius:x:y:cornerradius:opacity:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/shrink(_:)": {
+  "abstract" : [
+    {
+      "text" : "Share of a container’s main-axis overflow this view gives back.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "shrink"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/shrink(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "shrink(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/shrink(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/size(width:height:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "size"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/size(width:height:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "size(width:height:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/size(width:height:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/stableHandle": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "stableHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI6HandleV",
+      "text" : "Handle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/stableHandle",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "stableHandle",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/stablehandle"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/style": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "style"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ViewStyleV",
+      "text" : "ViewStyle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/style",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "style",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/style"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/style(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "style"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ViewStyleV",
+      "text" : "ViewStyle"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/style(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "style(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/style(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/subviews": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "subviews"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/subviews",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "subviews",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/subviews"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/superview": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "superview"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/superview",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "superview",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/superview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/tabOrder()": {
+  "abstract" : [
+    {
+      "text" : "Views under this one that can take tab focus, in tree order.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tabOrder"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/tabOrder()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "tabOrder()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/taborder()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/tabStop(after:reverse:)": {
+  "abstract" : [
+    {
+      "text" : "The next view after ",
+      "type" : "text"
+    },
+    {
+      "code" : "current",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " in tab order, wrapping at the end.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tabStop"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "after"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "reverse"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/tabStop(after:reverse:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "tabStop(after:reverse:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/tabstop(after:reverse:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/trackingArea(at:)": {
+  "abstract" : [
+    {
+      "text" : "The frontmost tracking area containing ",
+      "type" : "text"
+    },
+    {
+      "code" : "point",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", in this view’s bounds",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "coordinates. Later areas win, matching subview order: the most recently",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "added is the most specific.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "trackingArea"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI12TrackingAreaC",
+      "text" : "TrackingArea"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/trackingArea(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "trackingArea(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/trackingarea(at:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/trackingAreas": {
+  "abstract" : [
+    {
+      "text" : "This view’s tracking areas, in the order added.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "trackingAreas"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI12TrackingAreaC",
+      "text" : "TrackingArea"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/trackingAreas",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "trackingAreas",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/trackingareas"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/transform": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transform"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9Transforma",
+      "text" : "Transform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/transform",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transform",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/transform"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/transform(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transform"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9Transforma",
+      "text" : "Transform"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/transform(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transform(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/transform(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/uiContext": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "uiContext"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9UIContextC",
+      "text" : "UIContext"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/uiContext",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "uiContext",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/uicontext"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/updateProperties()": {
+  "abstract" : [
+    {
+      "text" : "Updates content before layout. Reads of observable properties schedule",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "another update after a change. Override this method instead of calling",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "it directly. Use ",
+      "type" : "text"
+    },
+    {
+      "code" : "setNeedsUpdateProperties()",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " for other inputs.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "updateProperties"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/updateProperties()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "updateProperties()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/updateproperties()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/updatePropertiesIfNeeded()": {
+  "abstract" : [
+    {
+      "text" : "Applies pending property changes to this view immediately, including",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "observed writes awaiting delivery. Leaves descendant updates scheduled.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "updatePropertiesIfNeeded"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/updatePropertiesIfNeeded()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "updatePropertiesIfNeeded()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/updatepropertiesifneeded()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/view(withFocusKey:)": {
+  "abstract" : [
+    {
+      "text" : "Find a view by focus key, for restoring focus after a rebuild.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "view"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "withFocusKey"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/view(withFocusKey:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "view(withFocusKey:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/view(withfocuskey:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/viewDidChangeBackingScaleFactor()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "viewDidChangeBackingScaleFactor"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/viewDidChangeBackingScaleFactor()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "viewDidChangeBackingScaleFactor()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/viewdidchangebackingscalefactor()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/viewDidChangeEffectiveAppearance()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "viewDidChangeEffectiveAppearance"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/viewDidChangeEffectiveAppearance()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "viewDidChangeEffectiveAppearance()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/viewdidchangeeffectiveappearance()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/width(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/width(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "width(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/width(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View/window": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "window"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI6WindowC",
+      "text" : "Window"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View\/window",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "window",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view\/window"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VisualEffectView": {
+  "abstract" : [
+    {
+      "text" : "AppKit-shaped semantic backdrop view. Apps name the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "material role (",
+      "type" : "text"
+    },
+    {
+      "code" : ".popover",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", ",
+      "type" : "text"
+    },
+    {
+      "code" : ".sidebar",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", ",
+      "type" : "text"
+    },
+    {
+      "code" : ".titlebar",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", …); the framework’s",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "catalog turns that role plus ",
+      "type" : "text"
+    },
+    {
+      "code" : "state",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "\/",
+      "type" : "text"
+    },
+    {
+      "code" : "appearance",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "\/",
+      "type" : "text"
+    },
+    {
+      "code" : "isEmphasized",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " into",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "concrete blur+tint+noise parameters. Producers never see passes,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "saturation, or noise strength.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "VisualEffectView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VisualEffectView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "VisualEffectView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "VisualEffectView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/visualeffectview"
+}
+}
+}

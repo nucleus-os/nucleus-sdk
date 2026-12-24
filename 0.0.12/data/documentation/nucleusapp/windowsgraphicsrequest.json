@@ -1,0 +1,287 @@
+{
+  "abstract" : [
+    {
+      "text" : "A required path never falls back. Preferences reorder only the paths",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "shipped by the product.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsRequest"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:10NucleusApp22WindowsGraphicsRequestO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "WindowsGraphicsRequest"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusApp"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "WindowsGraphicsRequest"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "WindowsGraphicsRequest"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Windows"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "WindowsGraphicsRequest"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusApp\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsRequest\/automatic(preferences:)",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsRequest\/required(_:)"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusapp\/windowsgraphicsrequest"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusApp",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/WindowsGraphicsRequest": {
+  "abstract" : [
+    {
+      "text" : "A required path never falls back. Preferences reorder only the paths",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "shipped by the product.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "WindowsGraphicsRequest"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsRequest",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "WindowsGraphicsRequest"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "WindowsGraphicsRequest",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/windowsgraphicsrequest"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/WindowsGraphicsRequest/automatic(preferences:)": {
+  "abstract" : [
+    {
+      "text" : "Try preferences in order, followed by the remaining packaged paths.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "automatic"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "preferences"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp19WindowsGraphicsPathO",
+      "text" : "WindowsGraphicsPath"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsRequest\/automatic(preferences:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "WindowsGraphicsRequest.automatic(preferences:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/windowsgraphicsrequest\/automatic(preferences:)"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/WindowsGraphicsRequest/required(_:)": {
+  "abstract" : [
+    {
+      "text" : "Fail launch if this path cannot present every initial window.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "required"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp19WindowsGraphicsPathO",
+      "text" : "WindowsGraphicsPath"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsRequest\/required(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "WindowsGraphicsRequest.required(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/windowsgraphicsrequest\/required(_:)"
+},
+"doc://org.nucleus-os.NucleusApp/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusApp/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

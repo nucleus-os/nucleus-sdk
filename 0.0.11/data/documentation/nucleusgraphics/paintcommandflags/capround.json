@@ -1,0 +1,278 @@
+{
+  "abstract" : [
+    {
+      "text" : "Stroke cap and join. Absent bits mean the defaults — butt and miter —",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "which is why neither needs a bit of its own.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommandFlags"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommandFlags\/capRound"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15NucleusGraphics17PaintCommandFlagsV8capRoundACvpZ",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "static"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "capRound"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15NucleusGraphics17PaintCommandFlagsV",
+        "text" : "PaintCommandFlags"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusGraphics"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Type Property",
+    "symbolKind" : "property",
+    "title" : "capRound"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "static"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "capRound"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommandFlags",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15NucleusGraphics17PaintCommandFlagsV",
+              "text" : "PaintCommandFlags"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusgraphics\/paintcommandflags\/capround"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusGraphics",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommandFlags": {
+  "abstract" : [
+    {
+      "text" : "Style\/behavior bits on a paint command. ",
+      "type" : "text"
+    },
+    {
+      "code" : "stroke",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " selects",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "SkPaint::kStroke_Style",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " — without it a ",
+      "type" : "text"
+    },
+    {
+      "code" : "strokeWidth",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " renders as a fill,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "which is why borders paint solid today.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PaintCommandFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommandFlags",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PaintCommandFlags"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintCommandFlags",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommandflags"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintCommandFlags/capRound": {
+  "abstract" : [
+    {
+      "text" : "Stroke cap and join. Absent bits mean the defaults — butt and miter —",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "which is why neither needs a bit of its own.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "capRound"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics17PaintCommandFlagsV",
+      "text" : "PaintCommandFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintCommandFlags\/capRound",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "capRound",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintcommandflags\/capround"
+}
+}
+}

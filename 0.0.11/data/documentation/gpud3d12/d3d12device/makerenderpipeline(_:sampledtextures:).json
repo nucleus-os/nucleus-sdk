@@ -1,0 +1,575 @@
+{
+  "abstract" : [
+    {
+      "text" : "Compile a pipeline whose fragment stage reads sampled textures.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Bind every declared texture slot with a stored sampled attachment",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "from an earlier pass. Use integer texel loads without a sampler.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/makeRenderPipeline(_:sampledTextures:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8GPUD3D1202D3B6DeviceV18makeRenderPipeline_15sampledTextures7GPUCore11GPUResourceVyAF0fG8ResourceOGAF0fG10DescriptorV_ShySiGtAF8GPUErrorOYKF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "makeRenderPipeline"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUCore24RenderPipelineDescriptorV",
+        "text" : "RenderPipelineDescriptor"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "sampledTextures"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sh",
+        "text" : "Set"
+      },
+      {
+        "kind" : "text",
+        "text" : "<"
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ">) "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "throws"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+        "text" : "GPUError"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:7GPUCore14RenderPipelinea",
+        "text" : "RenderPipeline"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUD3D12"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "makeRenderPipeline(_:sampledTextures:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Windows"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "mutating"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "makeRenderPipeline"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "_"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "d"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderPipelineDescriptor",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUCore24RenderPipelineDescriptorV",
+              "text" : "RenderPipelineDescriptor"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "sampledTextures"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sh",
+              "text" : "Set"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : ">) "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "throws"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUError",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+              "text" : "GPUError"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderPipeline",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUCore14RenderPipelinea",
+              "text" : "RenderPipeline"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpud3d12\/d3d12device\/makerenderpipeline(_:sampledtextures:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUError": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GPUError"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GPUError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GPUError",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpuerror"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderPipeline": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RenderPipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderPipeline",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RenderPipeline"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "RenderPipeline",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderpipeline"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderPipelineDescriptor": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RenderPipelineDescriptor"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderPipelineDescriptor",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RenderPipelineDescriptor"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "RenderPipelineDescriptor",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderpipelinedescriptor"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUD3D12",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device": {
+  "abstract" : [
+    {
+      "text" : "Direct3D 12 rendering to private targets at feature level 12.0 and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "shader model 6.0. Shaders are signed DXIL containers keyed by entry",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "point. Buffer slot ",
+      "type" : "text"
+    },
+    {
+      "code" : "n",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " reads register ",
+      "type" : "text"
+    },
+    {
+      "code" : "b<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when it is a uniform buffer",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and ",
+      "type" : "text"
+    },
+    {
+      "code" : "u<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when it is a storage buffer; sampled texture slot ",
+      "type" : "text"
+    },
+    {
+      "code" : "n",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " reads",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "t<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "D3D12Device"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "D3D12Device"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "D3D12Device",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/makeRenderPipeline(_:sampledTextures:)": {
+  "abstract" : [
+    {
+      "text" : "Compile a pipeline whose fragment stage reads sampled textures.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Bind every declared texture slot with a stored sampled attachment",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "from an earlier pass. Use integer texel loads without a sampler.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeRenderPipeline"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore24RenderPipelineDescriptorV",
+      "text" : "RenderPipelineDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "sampledTextures"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore14RenderPipelinea",
+      "text" : "RenderPipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/makeRenderPipeline(_:sampledTextures:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeRenderPipeline(_:sampledTextures:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/makerenderpipeline(_:sampledtextures:)"
+}
+}
+}

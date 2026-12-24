@@ -1,0 +1,2421 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI6WindowC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Window"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Window"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "Window"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Window"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/init(title:frame:role:level:styleMask:participatesInHitTesting:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/accessibilityID",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/contentView",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/contentViewController",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/firstResponder",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/focusedKey",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/frame",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/id",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/isFullScreen",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/isKeyWindow",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/isVisible",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/level",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/nextResponder",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/onFullScreenChange",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/participatesInHitTesting",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/role",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/root",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/stableHandle",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/styleMask",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/surfaceAssociation",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/textInputContext",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/title",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/titlebar",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/titlebarAppearsTransparent",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/titlebarSeparatorStyle",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/windowScene"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/advanceFocus(reverse:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/beginFocusScope(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/dispatchEvent(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/endFocusScope(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/handleFocusTraversal(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/installTextInputAdapter(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/makeFirstResponder(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/makeKey()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/orderFront(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/orderOut(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/restoreFocus(toKey:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/scenePoint(fromWindow:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/sceneRect(fromWindow:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/setContentView(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/setContentViewController(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/setFrame(_:display:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/setSurfaceAssociation(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/setTitle(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/toggleFullScreen()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/windowPoint(fromScene:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/windowRect(fromScene:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/window"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Responder": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Responder"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Responder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Responder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Responder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/responder"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Window"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Window"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Window",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/accessibilityID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "accessibilityID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15AccessibilityIDV",
+      "text" : "AccessibilityID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/accessibilityID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "accessibilityID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/accessibilityid"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/advanceFocus(reverse:)": {
+  "abstract" : [
+    {
+      "text" : "Move focus to the next tab stop, wrapping. Returns whether focus moved.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "advanceFocus"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "reverse"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/advanceFocus(reverse:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "advanceFocus(reverse:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/advancefocus(reverse:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/beginFocusScope(_:)": {
+  "abstract" : [
+    {
+      "text" : "Enter a modal focus scope, preserving the prior responder for restoration.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "beginFocusScope"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/beginFocusScope(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "beginFocusScope(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/beginfocusscope(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/contentView": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contentView"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/contentView",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contentView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/contentview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/contentViewController": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contentViewController"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14ViewControllerC",
+      "text" : "ViewController"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/contentViewController",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contentViewController",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/contentviewcontroller"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/dispatchEvent(_:)": {
+  "abstract" : [
+    {
+      "text" : "Route an event within this window: keyboard-like events to the first",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "responder, pointer events by hit test.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "dispatchEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI13EventHandlingO",
+      "text" : "EventHandling"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/dispatchEvent(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "dispatchEvent(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/dispatchevent(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/endFocusScope(_:)": {
+  "abstract" : [
+    {
+      "text" : "Leave this scope and any nested scopes, restoring stable focus.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "endFocusScope"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/endFocusScope(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "endFocusScope(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/endfocusscope(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/firstResponder": {
+  "abstract" : [
+    {
+      "text" : "The responder keyboard events route to. Set through",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "makeFirstResponder(_:)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " so both sides get their lifecycle callbacks.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "firstResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ResponderC",
+      "text" : "Responder"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/firstResponder",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "firstResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/firstresponder"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/focusedKey": {
+  "abstract" : [
+    {
+      "text" : "The focus key of whatever currently holds focus, to restore it later.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "focusedKey"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/focusedKey",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "focusedKey",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/focusedkey"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/frame": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "frame"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/frame",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "frame",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/frame"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/handleFocusTraversal(_:)": {
+  "abstract" : [
+    {
+      "text" : "Handle Tab and Shift-Tab. Call from key handling before the responder",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "chain, since a focused text field would otherwise insert a tab character.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "handleFocusTraversal"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI13EventHandlingO",
+      "text" : "EventHandling"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/handleFocusTraversal(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "handleFocusTraversal(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/handlefocustraversal(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/id": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI8WindowIDV",
+      "text" : "WindowID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/id",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "id",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/id"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/init(title:frame:role:level:styleMask:participatesInHitTesting:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "title"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "frame"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "role"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10WindowRoleO",
+      "text" : "WindowRole"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "level"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI11WindowLevelO",
+      "text" : "WindowLevel"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "styleMask"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15WindowStyleMaskV",
+      "text" : "WindowStyleMask"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "participatesInHitTesting"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/init(title:frame:role:level:styleMask:participatesInHitTesting:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(title:frame:role:level:styleMask:participatesInHitTesting:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/init(title:frame:role:level:stylemask:participatesinhittesting:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/installTextInputAdapter(_:)": {
+  "abstract" : [
+    {
+      "text" : "Install the platform text-input adapter for this hosted window.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "installTextInputAdapter"
+    },
+    {
+      "kind" : "text",
+      "text" : "((any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16TextInputAdapterP",
+      "text" : "TextInputAdapter"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/installTextInputAdapter(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "installTextInputAdapter(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/installtextinputadapter(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/isFullScreen": {
+  "abstract" : [
+    {
+      "text" : "Whether the host has confirmed fullscreen presentation for this window.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isFullScreen"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/isFullScreen",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isFullScreen",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/isfullscreen"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/isKeyWindow": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isKeyWindow"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/isKeyWindow",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isKeyWindow",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/iskeywindow"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/isVisible": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isVisible"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/isVisible",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isVisible",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/isvisible"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/level": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "level"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI11WindowLevelO",
+      "text" : "WindowLevel"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/level",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "level",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/level"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/makeFirstResponder(_:)": {
+  "abstract" : [
+    {
+      "text" : "Move keyboard focus to ",
+      "type" : "text"
+    },
+    {
+      "code" : "responder",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", honouring both sides’ refusals.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeFirstResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ResponderC",
+      "text" : "Responder"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/makeFirstResponder(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeFirstResponder(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/makefirstresponder(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/makeKey()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeKey"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/makeKey()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeKey()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/makekey()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/nextResponder": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "nextResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ResponderC",
+      "text" : "Responder"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/nextResponder",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "nextResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/nextresponder"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/onFullScreenChange": {
+  "abstract" : [
+    {
+      "text" : "Receives confirmed fullscreen changes, including user-initiated exits.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onFullScreenChange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/onFullScreenChange",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onFullScreenChange",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/onfullscreenchange"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/orderFront(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "orderFront"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "keyword",
+      "text" : "Any"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/orderFront(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "orderFront(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/orderfront(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/orderOut(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "orderOut"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "keyword",
+      "text" : "Any"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/orderOut(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "orderOut(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/orderout(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/participatesInHitTesting": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "participatesInHitTesting"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/participatesInHitTesting",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "participatesInHitTesting",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/participatesinhittesting"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/restoreFocus(toKey:)": {
+  "abstract" : [
+    {
+      "text" : "Restore focus to the view now carrying ",
+      "type" : "text"
+    },
+    {
+      "code" : "key",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "restoreFocus"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "toKey"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/restoreFocus(toKey:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "restoreFocus(toKey:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/restorefocus(tokey:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/role": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "role"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10WindowRoleO",
+      "text" : "WindowRole"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/role",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "role",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/role"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/root": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "root"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/root",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "root",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/root"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/scenePoint(fromWindow:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scenePoint"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromWindow"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/scenePoint(fromWindow:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scenePoint(fromWindow:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/scenepoint(fromwindow:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/sceneRect(fromWindow:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "sceneRect"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromWindow"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/sceneRect(fromWindow:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "sceneRect(fromWindow:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/scenerect(fromwindow:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/setContentView(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setContentView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/setContentView(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setContentView(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/setcontentview(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/setContentViewController(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setContentViewController"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14ViewControllerC",
+      "text" : "ViewController"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/setContentViewController(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setContentViewController(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/setcontentviewcontroller(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/setFrame(_:display:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setFrame"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "display"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/setFrame(_:display:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setFrame(_:display:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/setframe(_:display:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/setSurfaceAssociation(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setSurfaceAssociation"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI24WindowSurfaceAssociationV",
+      "text" : "WindowSurfaceAssociation"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/setSurfaceAssociation(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setSurfaceAssociation(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/setsurfaceassociation(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/setTitle(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setTitle"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/setTitle(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setTitle(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/settitle(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/stableHandle": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "stableHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI6HandleV",
+      "text" : "Handle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/stableHandle",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "stableHandle",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/stablehandle"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/styleMask": {
+  "abstract" : [
+    {
+      "code" : "NSWindow.styleMask",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Toggling ",
+      "type" : "text"
+    },
+    {
+      "code" : ".titled",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " allocates \/ clears the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "implicit ",
+      "type" : "text"
+    },
+    {
+      "code" : "titlebar",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "VisualEffectView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Parenting the titlebar",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "view into a visible layer tree (for Wayland-managed windows",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "with server-side decorations) is a separate compositor-side",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "concern.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "styleMask"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15WindowStyleMaskV",
+      "text" : "WindowStyleMask"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/styleMask",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "styleMask",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/stylemask"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/surfaceAssociation": {
+  "abstract" : [
+    {
+      "text" : "Platform surface currently presenting this window. Hosts update this on",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "surface enter\/configure\/leave; portable UI code reads it only through",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "named coordinate conversions such as text candidate geometry.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "surfaceAssociation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI24WindowSurfaceAssociationV",
+      "text" : "WindowSurfaceAssociation"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/surfaceAssociation",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "surfaceAssociation",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/surfaceassociation"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/textInputContext": {
+  "abstract" : [
+    {
+      "text" : "Routes composed text between this window’s focused text client and the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "platform’s input method. Per-window because focus is per-window; an",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "embedder installs one adapter on each window it hosts.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textInputContext"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16TextInputContextC",
+      "text" : "TextInputContext"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/textInputContext",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "textInputContext",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/textinputcontext"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/title": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "title"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/title",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "title",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/title"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/titlebar": {
+  "abstract" : [
+    {
+      "text" : "Implicit ",
+      "type" : "text"
+    },
+    {
+      "code" : "VisualEffectView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " with ",
+      "type" : "text"
+    },
+    {
+      "code" : "material == .titlebar",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", present when",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "styleMask.contains(.titled)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and ",
+      "type" : "text"
+    },
+    {
+      "code" : "nil",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " otherwise.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "titlebar"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16VisualEffectViewC",
+      "text" : "VisualEffectView"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/titlebar",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "titlebar",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/titlebar"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/titlebarAppearsTransparent": {
+  "abstract" : [
+    {
+      "code" : "NSWindow.titlebarAppearsTransparent",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "titlebarAppearsTransparent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/titlebarAppearsTransparent",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "titlebarAppearsTransparent",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/titlebarappearstransparent"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/titlebarSeparatorStyle": {
+  "abstract" : [
+    {
+      "code" : "NSWindow.titlebarSeparatorStyle",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "titlebarSeparatorStyle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI22TitlebarSeparatorStyleO",
+      "text" : "TitlebarSeparatorStyle"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/titlebarSeparatorStyle",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "titlebarSeparatorStyle",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/titlebarseparatorstyle"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/toggleFullScreen()": {
+  "abstract" : [
+    {
+      "text" : "Ask the host to enter or exit fullscreen. Hosts may decline. In a browser",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "invoke this directly from a user gesture.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "toggleFullScreen"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/toggleFullScreen()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "toggleFullScreen()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/togglefullscreen()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/windowPoint(fromScene:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "windowPoint"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromScene"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/windowPoint(fromScene:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "windowPoint(fromScene:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/windowpoint(fromscene:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/windowRect(fromScene:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "windowRect"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fromScene"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/windowRect(fromScene:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "windowRect(fromScene:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/windowrect(fromscene:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Window/windowScene": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "windowScene"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI11WindowSceneC",
+      "text" : "WindowScene"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Window\/windowScene",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "windowScene",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/window\/windowscene"
+}
+}
+}

@@ -1,0 +1,359 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPayload",
+        "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPayload\/Regions"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPayload\/Regions\/verbs"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15NucleusGraphics12PaintPayloadO7RegionsV5verbsSayAA0C8PathVerbOGvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "verbs"
+      },
+      {
+        "kind" : "text",
+        "text" : ": ["
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15NucleusGraphics13PaintPathVerbO",
+        "text" : "PaintPathVerb"
+      },
+      {
+        "kind" : "text",
+        "text" : "]"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusGraphics"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "verbs"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "verbs"
+            },
+            {
+              "kind" : "text",
+              "text" : ": ["
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPathVerb",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15NucleusGraphics13PaintPathVerbO",
+              "text" : "PaintPathVerb"
+            },
+            {
+              "kind" : "text",
+              "text" : "]"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusgraphics\/paintpayload\/regions\/verbs"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusGraphics",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintPathVerb": {
+  "abstract" : [
+    {
+      "text" : "A path verb. Each consumes a fixed number of floats from the point region:",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "move",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "\/",
+      "type" : "text"
+    },
+    {
+      "code" : "line",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " two, ",
+      "type" : "text"
+    },
+    {
+      "code" : "quad",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " four, ",
+      "type" : "text"
+    },
+    {
+      "code" : "cubic",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " six, ",
+      "type" : "text"
+    },
+    {
+      "code" : "arc",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " six (oval origin, oval",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "size, start\/sweep angles in degrees), ",
+      "type" : "text"
+    },
+    {
+      "code" : "close",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " none. Mirrors",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "nucleus::skia::PathVerb",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Raw values are the byte discriminators encoded in ",
+      "type" : "text"
+    },
+    {
+      "code" : "PaintPayload",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PaintPathVerb"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPathVerb",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PaintPathVerb"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintPathVerb",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintpathverb"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintPayload": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PaintPayload"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPayload",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PaintPayload"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintPayload",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintpayload"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintPayload/Regions": {
+  "abstract" : [
+    {
+      "text" : "One command’s decoded variable-length data.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Regions"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPayload\/Regions",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Regions"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintPayload.Regions",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintpayload\/regions"
+},
+"doc://org.nucleus-os.NucleusGraphics/documentation/NucleusGraphics/PaintPayload/Regions/verbs": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "verbs"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGraphics13PaintPathVerbO",
+      "text" : "PaintPathVerb"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGraphics\/documentation\/NucleusGraphics\/PaintPayload\/Regions\/verbs",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "verbs",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgraphics\/paintpayload\/regions\/verbs"
+}
+}
+}

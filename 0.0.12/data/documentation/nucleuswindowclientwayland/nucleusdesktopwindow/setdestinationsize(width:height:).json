@@ -1,0 +1,510 @@
+{
+  "abstract" : [
+    {
+      "text" : "Display the surface’s buffer at this logical size, whatever its pixel",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "size. A window rendering at a fractional preferred scale attaches a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "buffer of the logical size times that scale and sets the logical size",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "here. Takes effect with the next commit, which presenting a buffer",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "makes.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/setDestinationSize(width:height:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:26NucleusWindowClientWayland0a7DesktopB0C18setDestinationSize5width6heightys5Int32V_AHt0abC9Contracts0aeB5ErrorOYKF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "setDestinationSize"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "width"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s5Int32V",
+        "text" : "Int32"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "height"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s5Int32V",
+        "text" : "Int32"
+      },
+      {
+        "kind" : "text",
+        "text" : ") "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "throws"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+        "text" : "NucleusDesktopWindowError"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusWindowClientWayland"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "setDestinationSize(width:height:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "setDestinationSize"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "width"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s5Int32V",
+              "text" : "Int32"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "height"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s5Int32V",
+              "text" : "Int32"
+            },
+            {
+              "kind" : "text",
+              "text" : ") "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "throws"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientContracts\/documentation\/NucleusWindowClientContracts\/NucleusDesktopWindowError",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+              "text" : "NucleusDesktopWindowError"
+            },
+            {
+              "kind" : "text",
+              "text" : ")"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "discussion",
+          "level" : 2,
+          "text" : "Discussion",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Throws ",
+              "type" : "text"
+            },
+            {
+              "code" : "capabilityUnavailable",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " when the compositor lacks",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "code" : "wp_viewporter",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " or ",
+              "type" : "text"
+            },
+            {
+              "code" : "wp_fractional_scale_manager_v1",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : ".",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow\/setdestinationsize(width:height:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusWindowClientContracts/documentation/NucleusWindowClientContracts/NucleusDesktopWindowError": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindowError"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientContracts\/documentation\/NucleusWindowClientContracts\/NucleusDesktopWindowError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindowError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "NucleusDesktopWindowError",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientcontracts\/nucleusdesktopwindowerror"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusWindowClientWayland",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopWindow": {
+  "abstract" : [
+    {
+      "text" : "A top-level application window: an ",
+      "type" : "text"
+    },
+    {
+      "code" : "xdg_toplevel",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " surface on the desktop compositor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindow"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindow"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "NucleusDesktopWindow",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopWindow/setDestinationSize(width:height:)": {
+  "abstract" : [
+    {
+      "text" : "Display the surface’s buffer at this logical size, whatever its pixel",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "size. A window rendering at a fractional preferred scale attaches a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "buffer of the logical size times that scale and sets the logical size",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "here. Takes effect with the next commit, which presenting a buffer",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "makes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setDestinationSize"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "NucleusDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/setDestinationSize(width:height:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setDestinationSize(width:height:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow\/setdestinationsize(width:height:)"
+}
+}
+}

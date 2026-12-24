@@ -1,0 +1,2428 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8GPUMetal11MetalDeviceV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "MetalDevice"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUMetal"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "MetalDevice"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "MetalDevice"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "MetalDevice"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/init(device:shaders:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/init(shaders:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/adapterName",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/device",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/lastFrameStats",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/liveBufferCount",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/liveTextureCount",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/passTimings",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/pendingReleaseCount",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/resolvedTimestampFrame",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/resolvedTimestamps",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/surfaceFormat",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/timestampFrequency"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/acquireSurface()",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/beginFrame()",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/endFrame()",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/gpuClockNow()",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeBuffer(_:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeComputePipeline(_:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeRenderPipeline(_:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeRenderPipeline(_:sampledTextures:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeSampler(_:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeSurfaceLayer(width:height:scale:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeTexture(_:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeTextureTable(_:capacity:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeView(of:slice:mip:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/presentationTexture(_:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/read(_:offset:into:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/resizeSurface(width:height:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/setEntry(_:of:to:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/signalPresentationReady(_:value:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/waitIdle()",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/write(_:to:offset:)",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/write(_:to:slice:mip:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Aliases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/ComputePass",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/RenderPass"
+      ],
+      "title" : "Type Aliases"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/ShaderSource"
+      ],
+      "title" : "Enumerations"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/GPUDevice-Implementations",
+        "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/RenderDevice-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpumetal\/metaldevice"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/GPUDevice": {
+  "abstract" : [
+    {
+      "text" : "A full graphics and compute device with profiling and indirect execution.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GPUDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/GPUDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GPUDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GPUDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpudevice"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice": {
+  "abstract" : [
+    {
+      "text" : "The common resource and direct drawing operations of graphics backends.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Render through scoped frame and pass encoders. Check pipeline creation",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "for unsupported formats and shader features.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RenderDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RenderDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "RenderDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUMetal",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MetalDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MetalDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MetalDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/ComputePass": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ComputePass"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/ComputePass",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ComputePass"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MetalDevice.ComputePass",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/computepass"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/GPUDevice-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/GPUDevice-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "GPUDevice Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/gpudevice-implementations"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/RenderDevice-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/RenderDevice-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "RenderDevice Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/renderdevice-implementations"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/RenderPass": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RenderPass"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/RenderPass",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RenderPass"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MetalDevice.RenderPass",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/renderpass"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/ShaderSource": {
+  "abstract" : [
+    {
+      "text" : "Where pipelines’ functions come from.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ShaderSource"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/ShaderSource",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ShaderSource"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MetalDevice.ShaderSource",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/shadersource"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/acquireSurface()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "acquireSurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/acquireSurface()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "acquireSurface()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/acquiresurface()"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/adapterName": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "adapterName"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/adapterName",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "adapterName",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/adaptername"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/beginFrame()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "beginFrame"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/beginFrame()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "beginFrame()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/beginframe()"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/device": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "device"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(pl)MTLDevice",
+      "text" : "MTLDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/device",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "device",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/device"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/endFrame()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "endFrame"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/endFrame()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "endFrame()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/endframe()"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/gpuClockNow()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "gpuClockNow"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/gpuClockNow()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "gpuClockNow()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/gpuclocknow()"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/init(device:shaders:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a Metal 4 queue with caller-supplied shaders on an existing device.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Use the UI renderer’s device when sharing presentation textures.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "device"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(pl)MTLDevice",
+      "text" : "MTLDevice"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "shaders"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8GPUMetal11MetalDeviceV",
+      "text" : "MetalDevice"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8GPUMetal11MetalDeviceV12ShaderSourceO",
+      "text" : "ShaderSource"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/init(device:shaders:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(device:shaders:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/init(device:shaders:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/init(shaders:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a Metal 4 device with the caller’s shader library or source.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "shaders"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8GPUMetal11MetalDeviceV",
+      "text" : "MetalDevice"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8GPUMetal11MetalDeviceV12ShaderSourceO",
+      "text" : "ShaderSource"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/init(shaders:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(shaders:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/init(shaders:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/lastFrameStats": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "lastFrameStats"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10FrameStatsV",
+      "text" : "FrameStats"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/lastFrameStats",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "lastFrameStats",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/lastframestats"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/liveBufferCount": {
+  "abstract" : [
+    {
+      "text" : "Live buffers and textures in the registries (for leak tests).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "liveBufferCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/liveBufferCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "liveBufferCount",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/livebuffercount"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/liveTextureCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "liveTextureCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/liveTextureCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "liveTextureCount",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/livetexturecount"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/makeBuffer(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeBuffer"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore16BufferDescriptorV",
+      "text" : "BufferDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUBuffera",
+      "text" : "GPUBuffer"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeBuffer(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeBuffer(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/makebuffer(_:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/makeComputePipeline(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeComputePipeline"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore15ComputePipelinea",
+      "text" : "ComputePipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeComputePipeline(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeComputePipeline(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/makecomputepipeline(_:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/makeRenderPipeline(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeRenderPipeline"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore24RenderPipelineDescriptorV",
+      "text" : "RenderPipelineDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore14RenderPipelinea",
+      "text" : "RenderPipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeRenderPipeline(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeRenderPipeline(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/makerenderpipeline(_:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/makeRenderPipeline(_:sampledTextures:)": {
+  "abstract" : [
+    {
+      "text" : "Compile a render pipeline. Metal needs no texture slots declared, so",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "sampledTextures",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " changes nothing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeRenderPipeline"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore24RenderPipelineDescriptorV",
+      "text" : "RenderPipelineDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "sampledTextures"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore14RenderPipelinea",
+      "text" : "RenderPipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeRenderPipeline(_:sampledTextures:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeRenderPipeline(_:sampledTextures:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/makerenderpipeline(_:sampledtextures:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/makeSampler(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeSampler"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore17SamplerDescriptorV",
+      "text" : "SamplerDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUSamplera",
+      "text" : "GPUSampler"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeSampler(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeSampler(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/makesampler(_:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/makeSurfaceLayer(width:height:scale:)": {
+  "abstract" : [
+    {
+      "text" : "The layer frames are presented to, for the platform shell to host in its view. One per",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "device; ",
+      "type" : "text"
+    },
+    {
+      "code" : "width",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " × ",
+      "type" : "text"
+    },
+    {
+      "code" : "height",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " are drawable pixels, ",
+      "type" : "text"
+    },
+    {
+      "code" : "scale",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " the backing scale factor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeSurfaceLayer"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scale"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(cs)CAMetalLayer",
+      "text" : "CAMetalLayer"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeSurfaceLayer(width:height:scale:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeSurfaceLayer(width:height:scale:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/makesurfacelayer(width:height:scale:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/makeTexture(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore17TextureDescriptorV",
+      "text" : "TextureDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeTexture(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeTexture(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/maketexture(_:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/makeTextureTable(_:capacity:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeTextureTable"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "capacity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore15GPUTextureTablea",
+      "text" : "GPUTextureTable"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeTextureTable(_:capacity:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeTextureTable(_:capacity:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/maketexturetable(_:capacity:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/makeView(of:slice:mip:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "of"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "mip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/makeView(of:slice:mip:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeView(of:slice:mip:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/makeview(of:slice:mip:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/passTimings": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "passTimings"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4SpanV",
+      "text" : "Span"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10PassTimingV",
+      "text" : "PassTiming"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/passTimings",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "passTimings",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/passtimings"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/pendingReleaseCount": {
+  "abstract" : [
+    {
+      "text" : "Resources whose owners were dropped but whose last frame has not completed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "pendingReleaseCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/pendingReleaseCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "pendingReleaseCount",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/pendingreleasecount"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/presentationTexture(_:)": {
+  "abstract" : [
+    {
+      "text" : "Exposes the native texture to a window host. Retain the GPU resource",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "until the host has finished sampling the texture.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "presentationTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(pl)MTLTexture",
+      "text" : "MTLTexture"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/presentationTexture(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "presentationTexture(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/presentationtexture(_:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/read(_:offset:into:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "read"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUBuffera",
+      "text" : "GPUBuffer"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "into"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "inout"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s11MutableSpanV",
+      "text" : "MutableSpan"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/read(_:offset:into:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "read(_:offset:into:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/read(_:offset:into:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/resizeSurface(width:height:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resizeSurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/resizeSurface(width:height:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resizeSurface(width:height:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/resizesurface(width:height:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/resolvedTimestampFrame": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resolvedTimestampFrame"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/resolvedTimestampFrame",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resolvedTimestampFrame",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/resolvedtimestampframe"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/resolvedTimestamps": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resolvedTimestamps"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4SpanV",
+      "text" : "Span"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore7GPUTickV",
+      "text" : "GPUTick"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/resolvedTimestamps",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resolvedTimestamps",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/resolvedtimestamps"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/setEntry(_:of:to:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setEntry"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "of"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore15GPUTextureTablea",
+      "text" : "GPUTextureTable"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/setEntry(_:of:to:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setEntry(_:of:to:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/setentry(_:of:to:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/signalPresentationReady(_:value:)": {
+  "abstract" : [
+    {
+      "text" : "Signals presentation readiness after the submitted producer work.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "signalPresentationReady"
+    },
+    {
+      "kind" : "text",
+      "text" : "(any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(pl)MTLSharedEvent",
+      "text" : "MTLSharedEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "value"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/signalPresentationReady(_:value:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "signalPresentationReady(_:value:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/signalpresentationready(_:value:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/surfaceFormat": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "surfaceFormat"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureFormatO",
+      "text" : "TextureFormat"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/surfaceFormat",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "surfaceFormat",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/surfaceformat"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/timestampFrequency": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "timestampFrequency"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/timestampFrequency",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "timestampFrequency",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/timestampfrequency"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/waitIdle()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "waitIdle"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/waitIdle()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "waitIdle()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/waitidle()"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/write(_:to:offset:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "write"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4SpanV",
+      "text" : "Span"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUBuffera",
+      "text" : "GPUBuffer"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/write(_:to:offset:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "write(_:to:offset:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/write(_:to:offset:)"
+},
+"doc://org.nucleus-os.GPUMetal/documentation/GPUMetal/MetalDevice/write(_:to:slice:mip:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "write"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7RawSpanV",
+      "text" : "RawSpan"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "slice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "mip"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMetal\/documentation\/GPUMetal\/MetalDevice\/write(_:to:slice:mip:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "write(_:to:slice:mip:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumetal\/metaldevice\/write(_:to:slice:mip:)"
+}
+}
+}

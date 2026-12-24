@@ -1,0 +1,234 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "NucleusAnimation",
+    "modules" : [
+      {
+        "name" : "NucleusAnimation"
+      }
+    ],
+    "role" : "collection",
+    "roleHeading" : "Framework",
+    "symbolKind" : "module",
+    "title" : "NucleusAnimation"
+  },
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Structures",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve",
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/SpringCurve"
+      ],
+      "title" : "Structures"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/AnimationCurve"
+      ],
+      "title" : "Enumerations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusanimation"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusAnimation",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/AnimationCurve": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AnimationCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/AnimationCurve",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AnimationCurve"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AnimationCurve",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/animationcurve"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/BezierCurve": {
+  "abstract" : [
+    {
+      "text" : "Cubic-bezier timing function. Apple ",
+      "type" : "text"
+    },
+    {
+      "code" : "CAMediaTimingFunction",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " layout:",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "two control points in [0, 1] × [0, 1] define the easing curve between",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "(0, 0) and (1, 1). The consumer evaluator solves for ",
+      "type" : "text"
+    },
+    {
+      "code" : "y(t)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " per frame.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BezierCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/BezierCurve",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BezierCurve"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BezierCurve",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/beziercurve"
+},
+"doc://org.nucleus-os.NucleusAnimation/documentation/NucleusAnimation/SpringCurve": {
+  "abstract" : [
+    {
+      "text" : "Spring physics descriptor (Apple ",
+      "type" : "text"
+    },
+    {
+      "code" : "CASpringAnimation",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " semantics). The",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "consumer evaluator integrates a damped harmonic oscillator each frame",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and seeds re-targets with the current sampled velocity.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SpringCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusAnimation\/documentation\/NucleusAnimation\/SpringCurve",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SpringCurve"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SpringCurve",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusanimation\/springcurve"
+}
+}
+}

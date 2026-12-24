@@ -1,0 +1,591 @@
+{
+  "abstract" : [
+    {
+      "text" : "The kinds of resource a device registers.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUCore12ResourceKindO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ResourceKind"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUCore"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ResourceKind"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "ResourceKind"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@frozen"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ResourceKind"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/s15BitwiseCopyableP",
+        "doc:\/\/org.nucleus-os.GPUCore\/s8CopyableP",
+        "doc:\/\/org.nucleus-os.GPUCore\/SQ",
+        "doc:\/\/org.nucleus-os.GPUCore\/s9EscapableP",
+        "doc:\/\/org.nucleus-os.GPUCore\/SH",
+        "doc:\/\/org.nucleus-os.GPUCore\/SY",
+        "doc:\/\/org.nucleus-os.GPUCore\/s8SendableP",
+        "doc:\/\/org.nucleus-os.GPUCore\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/buffer",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/computePipeline",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/interpolator",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/renderPipeline",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/sampler",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/texture",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/textureTable",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/upscaler"
+      ],
+      "title" : "Enumeration Cases"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/rawValue-swift.property"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Type-Aliases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/RawValue-swift.typealias"
+      ],
+      "title" : "Type Aliases"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/Equatable-Implementations",
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/RawRepresentable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpucore\/resourcekind"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/SH": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/SY": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUCore",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind": {
+  "abstract" : [
+    {
+      "text" : "The kinds of resource a device registers.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ResourceKind"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ResourceKind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ResourceKind",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/equatable-implementations"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/RawRepresentable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/RawRepresentable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "RawRepresentable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/rawrepresentable-implementations"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/RawValue-swift.typealias": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RawValue"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/RawValue-swift.typealias",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RawValue"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ResourceKind.RawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/rawvalue-swift.typealias"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/buffer": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "buffer"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/buffer",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ResourceKind.buffer",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/buffer"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/computePipeline": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "computePipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/computePipeline",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ResourceKind.computePipeline",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/computepipeline"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/init(rawvalue:)"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/interpolator": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "interpolator"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/interpolator",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ResourceKind.interpolator",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/interpolator"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/rawValue-swift.property": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/rawValue-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/rawvalue-swift.property"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/renderPipeline": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "renderPipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/renderPipeline",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ResourceKind.renderPipeline",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/renderpipeline"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/sampler": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "sampler"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/sampler",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ResourceKind.sampler",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/sampler"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/texture": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "texture"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/texture",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ResourceKind.texture",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/texture"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/textureTable": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textureTable"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/textureTable",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ResourceKind.textureTable",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/texturetable"
+},
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/ResourceKind/upscaler": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "upscaler"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/ResourceKind\/upscaler",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ResourceKind.upscaler",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/resourcekind\/upscaler"
+},
+"doc://org.nucleus-os.GPUCore/s15BitwiseCopyableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s15BitwiseCopyableP",
+  "title" : "Swift.BitwiseCopyable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/s8CopyableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s8CopyableP",
+  "title" : "Swift.Copyable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUCore/s9EscapableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/s9EscapableP",
+  "title" : "Swift.Escapable",
+  "type" : "unresolvable"
+}
+}
+}

@@ -1,0 +1,402 @@
+{
+  "abstract" : [
+    {
+      "text" : "Connect and await the initial Wayland globals before creating the renderer.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Call from the desktop main loop. Returns nil outside that loop, on",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "cancellation, connection failure, startup timeout or device failure.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "An inherited display descriptor transfers to the host on entry.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/init(configuration:asyncRenderWakeSink:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:23NucleusWindowClientHost0a7DesktopD0C13configuration19asyncRenderWakeSinkACSgAA0aeD13ConfigurationV_0A9Rendering05AsynchiJ0_ptYacfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "?("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "configuration"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:23NucleusWindowClientHost0a7DesktopD13ConfigurationV",
+        "text" : "NucleusDesktopHostConfiguration"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "asyncRenderWakeSink"
+      },
+      {
+        "kind" : "text",
+        "text" : ": any "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:16NucleusRendering19AsyncRenderWakeSinkP",
+        "text" : "AsyncRenderWakeSink"
+      },
+      {
+        "kind" : "text",
+        "text" : ") "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "async"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusWindowClientHost"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(configuration:asyncRenderWakeSink:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "?("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "configuration"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHostConfiguration",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:23NucleusWindowClientHost0a7DesktopD13ConfigurationV",
+              "text" : "NucleusDesktopHostConfiguration"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .init(), "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "asyncRenderWakeSink"
+            },
+            {
+              "kind" : "text",
+              "text" : ": any "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusRendering\/documentation\/NucleusRendering\/AsyncRenderWakeSink",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:16NucleusRendering19AsyncRenderWakeSinkP",
+              "text" : "AsyncRenderWakeSink"
+            },
+            {
+              "kind" : "text",
+              "text" : ") "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "async"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/init(configuration:asyncrenderwakesink:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusRendering/documentation/NucleusRendering/AsyncRenderWakeSink": {
+  "abstract" : [
+    {
+      "text" : "Receives frame demand produced by asynchronous renderer work.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AsyncRenderWakeSink"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusRendering\/documentation\/NucleusRendering\/AsyncRenderWakeSink",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AsyncRenderWakeSink"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AsyncRenderWakeSink",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusrendering\/asyncrenderwakesink"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusWindowClientHost",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost": {
+  "abstract" : [
+    {
+      "text" : "The public Linux desktop host boundary.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopHost"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopHost"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "NucleusDesktopHost",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost/init(configuration:asyncRenderWakeSink:)": {
+  "abstract" : [
+    {
+      "text" : "Connect and await the initial Wayland globals before creating the renderer.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Call from the desktop main loop. Returns nil outside that loop, on",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "cancellation, connection failure, startup timeout or device failure.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "An inherited display descriptor transfers to the host on entry.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:23NucleusWindowClientHost0a7DesktopD13ConfigurationV",
+      "text" : "NucleusDesktopHostConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "asyncRenderWakeSink"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:16NucleusRendering19AsyncRenderWakeSinkP",
+      "text" : "AsyncRenderWakeSink"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/init(configuration:asyncRenderWakeSink:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(configuration:asyncRenderWakeSink:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/init(configuration:asyncrenderwakesink:)"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHostConfiguration": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopHostConfiguration"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHostConfiguration",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopHostConfiguration"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "NucleusDesktopHostConfiguration",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophostconfiguration"
+}
+}
+}

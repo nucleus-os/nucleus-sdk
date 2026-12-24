@@ -1,0 +1,336 @@
+{
+  "abstract" : [
+    {
+      "text" : "Delete text around the caret at an input method’s request, in UTF-8",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "bytes before and after — ",
+      "type" : "text"
+    },
+    {
+      "code" : "zwp_text_input_v3.delete_surrounding_text",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteSurroundingText(beforeBytes:afterBytes:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:18NucleusTextEditing0B11EditorModelV017deleteSurroundingB011beforeBytes05afterI0ySi_SitF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "deleteSurroundingText"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "beforeBytes"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "afterBytes"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusTextEditing"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "deleteSurroundingText(beforeBytes:afterBytes:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "mutating"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "deleteSurroundingText"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "beforeBytes"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "afterBytes"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : ")"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleustextediting\/texteditormodel\/deletesurroundingtext(beforebytes:afterbytes:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusTextEditing",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel": {
+  "abstract" : [
+    {
+      "text" : "The editing model behind ",
+      "type" : "text"
+    },
+    {
+      "code" : "TextField",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ": text, selection, composition, and undo.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextEditorModel"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextEditorModel"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextEditorModel",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/deleteSurroundingText(beforeBytes:afterBytes:)": {
+  "abstract" : [
+    {
+      "text" : "Delete text around the caret at an input method’s request, in UTF-8",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "bytes before and after — ",
+      "type" : "text"
+    },
+    {
+      "code" : "zwp_text_input_v3.delete_surrounding_text",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteSurroundingText"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "beforeBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "afterBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/deleteSurroundingText(beforeBytes:afterBytes:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteSurroundingText(beforeBytes:afterBytes:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/deletesurroundingtext(beforebytes:afterbytes:)"
+}
+}
+}

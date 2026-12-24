@@ -1,0 +1,346 @@
+{
+  "abstract" : [
+    {
+      "text" : "A CPU zone: begins when created and ends when consumed (",
+      "type" : "text"
+    },
+    {
+      "code" : "end()",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ") or destroyed, so a zone",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "left by a throw or an early return still closes.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile",
+        "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/Profile"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/Profile\/Zone"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:10GPUProfile7ProfileO4ZoneV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Zone"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUProfile"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Zone"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "Profile.Zone"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Zone"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/Profile\/Zone\/init(_:function:file:line:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/Profile\/Zone\/end()"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpuprofile\/profile\/zone"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUProfile/documentation/GPUProfile": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUProfile",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuprofile"
+},
+"doc://org.nucleus-os.GPUProfile/documentation/GPUProfile/Profile": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Profile"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/Profile",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Profile"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Profile",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuprofile\/profile"
+},
+"doc://org.nucleus-os.GPUProfile/documentation/GPUProfile/Profile/Zone": {
+  "abstract" : [
+    {
+      "text" : "A CPU zone: begins when created and ends when consumed (",
+      "type" : "text"
+    },
+    {
+      "code" : "end()",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ") or destroyed, so a zone",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "left by a throw or an early return still closes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Zone"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/Profile\/Zone",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Zone"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Profile.Zone",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuprofile\/profile\/zone"
+},
+"doc://org.nucleus-os.GPUProfile/documentation/GPUProfile/Profile/Zone/end()": {
+  "abstract" : [
+    {
+      "text" : "Ends the zone now.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "end"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/Profile\/Zone\/end()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "end()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuprofile\/profile\/zone\/end()"
+},
+"doc://org.nucleus-os.GPUProfile/documentation/GPUProfile/Profile/Zone/init(_:function:file:line:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s12StaticStringV",
+      "text" : "StaticString"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "function"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s12StaticStringV",
+      "text" : "StaticString"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "file"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s12StaticStringV",
+      "text" : "StaticString"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "line"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUProfile\/documentation\/GPUProfile\/Profile\/Zone\/init(_:function:file:line:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(_:function:file:line:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuprofile\/profile\/zone\/init(_:function:file:line:)"
+}
+}
+}

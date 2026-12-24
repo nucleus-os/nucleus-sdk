@@ -1,0 +1,872 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUMath10QuaternionV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Quaternion"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUMath"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Quaternion"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "Quaternion"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@frozen"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Quaternion"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "kind" : "genericParameter",
+              "text" : "Scalar"
+            },
+            {
+              "kind" : "text",
+              "text" : "> "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "where"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Scalar"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/MathScalar",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:7GPUMath10MathScalarP",
+              "text" : "MathScalar"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMath\/s15BitwiseCopyableP",
+        "doc:\/\/org.nucleus-os.GPUMath\/SQ",
+        "doc:\/\/org.nucleus-os.GPUMath\/SH",
+        "doc:\/\/org.nucleus-os.GPUMath\/s8SendableP",
+        "doc:\/\/org.nucleus-os.GPUMath\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Operators",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/==(_:_:)"
+      ],
+      "title" : "Operators"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/init(rotationY:)",
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/init(vector:)",
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/init(x:y:z:w:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/hashValue",
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/length",
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/normalized",
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/vector"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/hash(into:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/identity"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpumath\/quaternion"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUMath/SH": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUMath",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/MathScalar": {
+  "abstract" : [
+    {
+      "text" : "A floating-point scalar with the transcendental functions the math needs (the platform’s",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "libm, which is what glam calls through Rust’s std as well).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MathScalar"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/MathScalar",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MathScalar"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MathScalar",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/mathscalar"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Quaternion": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Quaternion"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Quaternion"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Quaternion",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/quaternion"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Quaternion/==(_:_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "=="
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath10QuaternionV",
+      "text" : "Quaternion"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath10QuaternionV",
+      "text" : "Quaternion"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/==(_:_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "==(_:_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/quaternion\/==(_:_:)"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Quaternion/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/quaternion\/equatable-implementations"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Quaternion/hash(into:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hash"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "into"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "inout"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6HasherV",
+      "text" : "Hasher"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/hash(into:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hash(into:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/quaternion\/hash(into:)"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Quaternion/hashValue": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hashValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/hashValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hashValue",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/quaternion\/hashvalue"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Quaternion/identity": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "identity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath10QuaternionV",
+      "text" : "Quaternion"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/identity",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "identity",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/quaternion\/identity"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Quaternion/init(rotationY:)": {
+  "abstract" : [
+    {
+      "text" : "A rotation of ",
+      "type" : "text"
+    },
+    {
+      "code" : "angle",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " radians about +Y.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rotationY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/init(rotationY:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rotationY:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/quaternion\/init(rotationy:)"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Quaternion/init(vector:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "vector"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD4V",
+      "text" : "SIMD4"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/init(vector:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(vector:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/quaternion\/init(vector:)"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Quaternion/init(x:y:z:w:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "z"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "w"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/init(x:y:z:w:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(x:y:z:w:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/quaternion\/init(x:y:z:w:)"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Quaternion/length": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "length"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/length",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "length",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/quaternion\/length"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Quaternion/normalized": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "normalized"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUMath10QuaternionV",
+      "text" : "Quaternion"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/normalized",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "normalized",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/quaternion\/normalized"
+},
+"doc://org.nucleus-os.GPUMath/documentation/GPUMath/Quaternion/vector": {
+  "abstract" : [
+    {
+      "code" : "x, y, z",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " the vector part, ",
+      "type" : "text"
+    },
+    {
+      "code" : "w",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " the scalar part.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "vector"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5SIMD4V",
+      "text" : "SIMD4"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Scalar"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/documentation\/GPUMath\/Quaternion\/vector",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "vector",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/quaternion\/vector"
+},
+"doc://org.nucleus-os.GPUMath/s15BitwiseCopyableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/s15BitwiseCopyableP",
+  "title" : "Swift.BitwiseCopyable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.GPUMath/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.GPUMath\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

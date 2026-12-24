@@ -1,0 +1,731 @@
+{
+  "abstract" : [
+    {
+      "text" : "A caret or range within text, in UTF-16 offsets.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:18NucleusTextEditing0B9SelectionV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "TextSelection"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusTextEditing"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "TextSelection"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "TextSelection"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "TextSelection"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "UTF-16 is the canonical index space because that is what the text substrate",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "speaks: ",
+              "type" : "text"
+            },
+            {
+              "code" : "TextLayoutLine.sourceUTF16Range",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : ", ",
+              "type" : "text"
+            },
+            {
+              "code" : "glyphPosition(at:)",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : ", and",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "code" : "selectionRects(forUTF16Range:)",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " all use it. Input methods speak UTF-8",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "instead, so the model converts at that boundary rather than carrying two",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "index spaces internally.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        },
+        {
+          "inlineContent" : [
+            {
+              "code" : "anchor",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " is where the selection was started and ",
+              "type" : "text"
+            },
+            {
+              "code" : "head",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " is where it is being",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "dragged to, so ",
+              "type" : "text"
+            },
+            {
+              "code" : "head",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " is the end that moves and the end the caret is drawn",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "at. A collapsed selection is a caret.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Operators",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/==(_:_:)"
+      ],
+      "title" : "Operators"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/init(anchor:head:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/init(caretAt:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/anchor",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/head",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/isCollapsed",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/lowerBound",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/range",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/upperBound"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleustextediting\/textselection"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusTextEditing/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusTextEditing",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextSelection": {
+  "abstract" : [
+    {
+      "text" : "A caret or range within text, in UTF-16 offsets.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextSelection"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextSelection"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextSelection",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/textselection"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextSelection/==(_:_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "=="
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextEditing0B9SelectionV",
+      "text" : "TextSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18NucleusTextEditing0B9SelectionV",
+      "text" : "TextSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/==(_:_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "==(_:_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/textselection\/==(_:_:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextSelection/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/textselection\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextSelection/anchor": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "anchor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/anchor",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "anchor",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/textselection\/anchor"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextSelection/head": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "head"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/head",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "head",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/textselection\/head"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextSelection/init(anchor:head:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "anchor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "head"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/init(anchor:head:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(anchor:head:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/textselection\/init(anchor:head:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextSelection/init(caretAt:)": {
+  "abstract" : [
+    {
+      "text" : "A collapsed selection at ",
+      "type" : "text"
+    },
+    {
+      "code" : "offset",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "caretAt"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/init(caretAt:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(caretAt:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/textselection\/init(caretat:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextSelection/isCollapsed": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isCollapsed"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/isCollapsed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isCollapsed",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/textselection\/iscollapsed"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextSelection/lowerBound": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "lowerBound"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/lowerBound",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "lowerBound",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/textselection\/lowerbound"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextSelection/range": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "range"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/range",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "range",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/textselection\/range"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextSelection/upperBound": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "upperBound"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextSelection\/upperBound",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "upperBound",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/textselection\/upperbound"
+},
+"doc://org.nucleus-os.NucleusTextEditing/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusTextEditing/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

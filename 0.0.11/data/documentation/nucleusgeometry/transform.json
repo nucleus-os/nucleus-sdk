@@ -1,0 +1,1657 @@
+{
+  "abstract" : [
+    {
+      "text" : "A column-major 4×4 transform acting on column vectors.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15NucleusGeometry9TransformV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Transform"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusGeometry"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Transform"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "Transform"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Transform"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Structures",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/AffineProjection-swift.struct"
+      ],
+      "title" : "Structures"
+    },
+    {
+      "anchor" : "Operators",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/==(_:_:)"
+      ],
+      "title" : "Operators"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/init(m00:m01:m02:m03:m10:m11:m12:m13:m20:m21:m22:m23:m30:m31:m32:m33:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/affineProjection-swift.property",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/isFinite",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m00",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m01",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m02",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m03",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m10",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m11",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m12",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m13",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m20",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m21",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m22",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m23",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m30",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m31",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m32",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m33"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/concatenating(_:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/identity"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Type-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/rotation(radians:)",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/scale(x:y:z:)",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/translation(x:y:z:)"
+      ],
+      "title" : "Type Methods"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusgeometry\/transform"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusGeometry/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusGeometry",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform": {
+  "abstract" : [
+    {
+      "text" : "A column-major 4×4 transform acting on column vectors.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Transform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Transform"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Transform",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/==(_:_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "=="
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry9TransformV",
+      "text" : "Transform"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry9TransformV",
+      "text" : "Transform"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/==(_:_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "==(_:_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/==(_:_:)"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/AffineProjection-swift.struct": {
+  "abstract" : [
+    {
+      "text" : "The two-dimensional linear coefficients and translation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AffineProjection"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/AffineProjection-swift.struct",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AffineProjection"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Transform.AffineProjection",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/affineprojection-swift.struct"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/affineProjection-swift.property": {
+  "abstract" : [
+    {
+      "text" : "The flattened 2D affine block ",
+      "type" : "text"
+    },
+    {
+      "code" : "(a, b, c, d, tx, ty)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "affineProjection"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry9TransformV",
+      "text" : "Transform"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry9TransformV16AffineProjectionV",
+      "text" : "AffineProjection"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/affineProjection-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "affineProjection",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/affineprojection-swift.property"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/concatenating(_:)": {
+  "abstract" : [
+    {
+      "text" : "Returns ",
+      "type" : "text"
+    },
+    {
+      "code" : "self × other",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ": ",
+      "type" : "text"
+    },
+    {
+      "code" : "other",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is applied first, then ",
+      "type" : "text"
+    },
+    {
+      "code" : "self",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "concatenating"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry9TransformV",
+      "text" : "Transform"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry9TransformV",
+      "text" : "Transform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/concatenating(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "concatenating(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/concatenating(_:)"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/identity": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "identity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry9TransformV",
+      "text" : "Transform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/identity",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "identity",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/identity"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/init(m00:m01:m02:m03:m10:m11:m12:m13:m20:m21:m22:m23:m30:m31:m32:m33:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m00"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m01"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m02"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m03"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m10"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m11"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m12"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m13"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m20"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m21"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m22"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m23"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m30"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m31"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m32"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "m33"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/init(m00:m01:m02:m03:m10:m11:m12:m13:m20:m21:m22:m23:m30:m31:m32:m33:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(m00:m01:m02:m03:m10:m11:m12:m13:m20:m21:m22:m23:m30:m31:m32:m33:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/init(m00:m01:m02:m03:m10:m11:m12:m13:m20:m21:m22:m23:m30:m31:m32:m33:)"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/isFinite": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isFinite"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/isFinite",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isFinite",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/isfinite"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m00": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m00"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m00",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m00",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m00"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m01": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m01"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m01",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m01",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m01"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m02": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m02"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m02",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m02",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m02"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m03": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m03"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m03",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m03",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m03"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m10": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m10"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m10",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m10",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m10"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m11": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m11"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m11",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m11",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m11"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m12": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m12"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m12",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m12",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m12"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m13": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m13"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m13",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m13",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m13"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m20": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m20"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m20",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m20",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m20"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m21": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m21"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m21",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m21",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m21"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m22": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m22"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m22",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m22",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m22"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m23": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m23"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m23",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m23",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m23"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m30": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m30"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m30",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m30",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m30"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m31": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m31"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m31",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m31",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m31"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m32": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m32"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m32",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m32",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m32"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/m33": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "m33"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/m33",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "m33",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/m33"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/rotation(radians:)": {
+  "abstract" : [
+    {
+      "text" : "Rotates about the Z axis by the given angle in radians.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rotation"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "radians"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry9TransformV",
+      "text" : "Transform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/rotation(radians:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rotation(radians:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/rotation(radians:)"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/scale(x:y:z:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scale"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "z"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry9TransformV",
+      "text" : "Transform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/scale(x:y:z:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scale(x:y:z:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/scale(x:y:z:)"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/translation(x:y:z:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "translation"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "z"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry9TransformV",
+      "text" : "Transform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/translation(x:y:z:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "translation(x:y:z:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/translation(x:y:z:)"
+},
+"doc://org.nucleus-os.NucleusGeometry/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusGeometry/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

@@ -1,0 +1,719 @@
+{
+  "abstract" : [
+    {
+      "text" : "A uniquely owned heap buffer that is zeroed before its allocation is released.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:18NucleusTextEditing11SecureBytesV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "SecureBytes"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusTextEditing"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "SecureBytes"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "SecureBytes"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "SecureBytes"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Swift ",
+              "type" : "text"
+            },
+            {
+              "code" : "String",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " storage cannot be scrubbed: it is copy-on-write, small values can",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "live inline, and the compiler may create copies. A credential therefore leaves",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "text storage through this type and has one statically enforced owner thereafter.",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "Moving ",
+              "type" : "text"
+            },
+            {
+              "code" : "SecureBytes",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " transfers that allocation; copying it is not permitted.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "The unsafe implementation has four invariants:",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        },
+        {
+          "items" : [
+            {
+              "content" : [
+                {
+                  "inlineContent" : [
+                    {
+                      "code" : "storage.count",
+                      "type" : "codeVoice"
+                    },
+                    {
+                      "text" : " is the requested nonnegative capacity for the owner’s lifetime.",
+                      "type" : "text"
+                    }
+                  ],
+                  "type" : "paragraph"
+                }
+              ]
+            },
+            {
+              "content" : [
+                {
+                  "inlineContent" : [
+                    {
+                      "text" : "A nonempty ",
+                      "type" : "text"
+                    },
+                    {
+                      "code" : "storage",
+                      "type" : "codeVoice"
+                    },
+                    {
+                      "text" : " has an allocation of exactly ",
+                      "type" : "text"
+                    },
+                    {
+                      "code" : "storage.count",
+                      "type" : "codeVoice"
+                    },
+                    {
+                      "text" : " initialized bytes.",
+                      "type" : "text"
+                    }
+                  ],
+                  "type" : "paragraph"
+                }
+              ]
+            },
+            {
+              "content" : [
+                {
+                  "inlineContent" : [
+                    {
+                      "text" : "No pointer to ",
+                      "type" : "text"
+                    },
+                    {
+                      "code" : "storage",
+                      "type" : "codeVoice"
+                    },
+                    {
+                      "text" : " escapes a ",
+                      "type" : "text"
+                    },
+                    {
+                      "code" : "withUnsafe*Bytes",
+                      "type" : "codeVoice"
+                    },
+                    {
+                      "text" : " call.",
+                      "type" : "text"
+                    }
+                  ],
+                  "type" : "paragraph"
+                }
+              ]
+            },
+            {
+              "content" : [
+                {
+                  "inlineContent" : [
+                    {
+                      "code" : "deinit",
+                      "type" : "codeVoice"
+                    },
+                    {
+                      "text" : " performs a non-elidable zeroization before releasing the allocation.",
+                      "type" : "text"
+                    }
+                  ],
+                  "type" : "paragraph"
+                }
+              ]
+            }
+          ],
+          "type" : "unorderedList"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/init(_:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/init(count:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/init(utf8:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/count",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/isEmpty"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/scrub()",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/withUnsafeBytes(_:)",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/withUnsafeMutableBytes(_:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleustextediting\/securebytes"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusTextEditing",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/SecureBytes": {
+  "abstract" : [
+    {
+      "text" : "A uniquely owned heap buffer that is zeroed before its allocation is released.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SecureBytes"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SecureBytes"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SecureBytes",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/securebytes"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/SecureBytes/count": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "count"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/count",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "count",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/securebytes\/count"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/SecureBytes/init(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "(["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/init(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/securebytes\/init(_:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/SecureBytes/init(count:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "count"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/init(count:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(count:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/securebytes\/init(count:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/SecureBytes/init(utf8:)": {
+  "abstract" : [
+    {
+      "text" : "Copy ",
+      "type" : "text"
+    },
+    {
+      "code" : "string",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "’s UTF-8 into scrubable storage.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "utf8"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/init(utf8:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(utf8:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/securebytes\/init(utf8:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/SecureBytes/isEmpty": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isEmpty"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/isEmpty",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isEmpty",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/securebytes\/isempty"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/SecureBytes/scrub()": {
+  "abstract" : [
+    {
+      "text" : "Zero the contents now while retaining the initialized allocation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrub"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/scrub()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrub()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/securebytes\/scrub()"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/SecureBytes/withUnsafeBytes(_:)": {
+  "abstract" : [
+    {
+      "text" : "Borrow the allocation for an operation that genuinely requires a pointer.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "withUnsafeBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">(("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SW",
+      "text" : "UnsafeRawBufferPointer"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "rethrows"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/withUnsafeBytes(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "withUnsafeBytes(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/securebytes\/withunsafebytes(_:)"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/SecureBytes/withUnsafeMutableBytes(_:)": {
+  "abstract" : [
+    {
+      "text" : "Mutably borrow the allocation for a genuine pointer boundary.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "withUnsafeMutableBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">(("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sw",
+      "text" : "UnsafeMutableRawBufferPointer"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "rethrows"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/SecureBytes\/withUnsafeMutableBytes(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "withUnsafeMutableBytes(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/securebytes\/withunsafemutablebytes(_:)"
+}
+}
+}

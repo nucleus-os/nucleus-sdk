@@ -1,0 +1,720 @@
+{
+  "abstract" : [
+    {
+      "text" : "A top-level application window: an ",
+      "type" : "text"
+    },
+    {
+      "code" : "xdg_toplevel",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " surface on the desktop compositor.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:26NucleusWindowClientWayland0a7DesktopB0C",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "NucleusDesktopWindow"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusWindowClientWayland"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "NucleusDesktopWindow"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "NucleusDesktopWindow"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "NucleusDesktopWindow"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Creating the window sets its title and application ID and commits the empty surface;",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "the compositor answers with a configure delivered through ",
+              "type" : "text"
+            },
+            {
+              "code" : "onEvent",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : ".",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/onEvent"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/close()",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/commit()",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/setContentGeometry(width:height:)",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/setDestinationSize(width:height:)",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/setOpacity(_:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusWindowClientWayland",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopWindow": {
+  "abstract" : [
+    {
+      "text" : "A top-level application window: an ",
+      "type" : "text"
+    },
+    {
+      "code" : "xdg_toplevel",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " surface on the desktop compositor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindow"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindow"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "NucleusDesktopWindow",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopWindow/close()": {
+  "abstract" : [
+    {
+      "text" : "Destroy the window’s toplevel role; the surface itself is destroyed",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "when its last owner, such as the swapchain presenting to it, releases",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "it. Further calls do nothing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "close"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/close()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "close()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow\/close()"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopWindow/commit()": {
+  "abstract" : [
+    {
+      "text" : "Apply this root’s pending state and every cached synchronized child",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "transaction as one standard Wayland subtree commit.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "commit"
+    },
+    {
+      "kind" : "text",
+      "text" : "() "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "NucleusDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/commit()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "commit()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow\/commit()"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopWindow/onEvent": {
+  "abstract" : [
+    {
+      "text" : "Receives configures, close requests, and preferred-scale changes from the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "compositor. The next commit acknowledges the latest configure.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5EventO",
+      "text" : "NucleusDesktopWindowEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/onEvent",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onEvent",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow\/onevent"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopWindow/setContentGeometry(width:height:)": {
+  "abstract" : [
+    {
+      "text" : "Declare the window’s visible content as the rectangle from the surface origin to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "width",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " by ",
+      "type" : "text"
+    },
+    {
+      "code" : "height",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " logical pixels, and commit. Both must be positive.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setContentGeometry"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "NucleusDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/setContentGeometry(width:height:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setContentGeometry(width:height:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow\/setcontentgeometry(width:height:)"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopWindow/setDestinationSize(width:height:)": {
+  "abstract" : [
+    {
+      "text" : "Display the surface’s buffer at this logical size, whatever its pixel",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "size. A window rendering at a fractional preferred scale attaches a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "buffer of the logical size times that scale and sets the logical size",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "here. Takes effect with the next commit, which presenting a buffer",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "makes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setDestinationSize"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "NucleusDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/setDestinationSize(width:height:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setDestinationSize(width:height:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow\/setdestinationsize(width:height:)"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopWindow/setOpacity(_:)": {
+  "abstract" : [
+    {
+      "text" : "Queue a standard compositor-side alpha multiplier. Call ",
+      "type" : "text"
+    },
+    {
+      "code" : "commit()",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "latch it with the root surface and every synchronized descendant.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setOpacity"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "NucleusDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/setOpacity(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setOpacity(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow\/setopacity(_:)"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

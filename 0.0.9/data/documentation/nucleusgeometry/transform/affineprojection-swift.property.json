@@ -1,0 +1,292 @@
+{
+  "abstract" : [
+    {
+      "text" : "The flattened 2D affine block ",
+      "type" : "text"
+    },
+    {
+      "code" : "(a, b, c, d, tx, ty)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry",
+        "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/affineProjection-swift.property"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15NucleusGeometry9TransformV16affineProjectionAC06AffineE0Vvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "affineProjection"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15NucleusGeometry9TransformV",
+        "text" : "Transform"
+      },
+      {
+        "kind" : "text",
+        "text" : "."
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15NucleusGeometry9TransformV16AffineProjectionV",
+        "text" : "AffineProjection"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusGeometry"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "affineProjection"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "affineProjection"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15NucleusGeometry9TransformV",
+              "text" : "Transform"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/AffineProjection-swift.struct",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15NucleusGeometry9TransformV16AffineProjectionV",
+              "text" : "AffineProjection"
+            },
+            {
+              "kind" : "text",
+              "text" : " { "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "get"
+            },
+            {
+              "kind" : "text",
+              "text" : " }"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusgeometry\/transform\/affineprojection-swift.property"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusGeometry",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform": {
+  "abstract" : [
+    {
+      "text" : "A column-major 4×4 transform acting on column vectors.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Transform"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Transform"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Transform",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/AffineProjection-swift.struct": {
+  "abstract" : [
+    {
+      "text" : "The two-dimensional linear coefficients and translation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AffineProjection"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/AffineProjection-swift.struct",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AffineProjection"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Transform.AffineProjection",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/affineprojection-swift.struct"
+},
+"doc://org.nucleus-os.NucleusGeometry/documentation/NucleusGeometry/Transform/affineProjection-swift.property": {
+  "abstract" : [
+    {
+      "text" : "The flattened 2D affine block ",
+      "type" : "text"
+    },
+    {
+      "code" : "(a, b, c, d, tx, ty)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "affineProjection"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry9TransformV",
+      "text" : "Transform"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry9TransformV16AffineProjectionV",
+      "text" : "AffineProjection"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusGeometry\/documentation\/NucleusGeometry\/Transform\/affineProjection-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "affineProjection",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusgeometry\/transform\/affineprojection-swift.property"
+}
+}
+}

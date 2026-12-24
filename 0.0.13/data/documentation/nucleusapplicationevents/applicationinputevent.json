@@ -1,0 +1,1559 @@
+{
+  "abstract" : [
+    {
+      "text" : "A process- and platform-neutral input record. Platform adapters resolve",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "native codes before constructing this value; UI adapters decide how to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "deliver it into their responder model.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:24NucleusApplicationEvents0B10InputEventV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ApplicationInputEvent"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusApplicationEvents"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ApplicationInputEvent"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "ApplicationInputEvent"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ApplicationInputEvent"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Operators",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/==(_:_:)"
+      ],
+      "title" : "Operators"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/init(kind:surfaceID:seatID:deviceID:sequenceID:location:timestampNanoseconds:modifiers:button:activeButtons:pointerTool:pressure:scrollX:scrollY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:key:text:isRepeat:magnification:rotation:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/activeButtons",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/button",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/deviceID",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/isRepeat",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/key",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/kind",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/location",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/magnification",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/modifiers",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/pointerTool",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/pressure",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/rotation",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/scrollDetentsX",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/scrollDetentsY",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/scrollPhase",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/scrollSource",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/scrollX",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/scrollY",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/seatID",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/sequenceID",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/surfaceID",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/text",
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/timestampNanoseconds"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusapplicationevents\/applicationinputevent"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusApplicationEvents/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusApplicationEvents",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent": {
+  "abstract" : [
+    {
+      "text" : "A process- and platform-neutral input record. Platform adapters resolve",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "native codes before constructing this value; UI adapters decide how to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "deliver it into their responder model.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ApplicationInputEvent"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ApplicationInputEvent"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ApplicationInputEvent",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/==(_:_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "=="
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents0B10InputEventV",
+      "text" : "ApplicationInputEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents0B10InputEventV",
+      "text" : "ApplicationInputEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/==(_:_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "==(_:_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/==(_:_:)"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/activeButtons": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "activeButtons"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents16PointerButtonSetV",
+      "text" : "PointerButtonSet"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/activeButtons",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "activeButtons",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/activebuttons"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/button": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "button"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents17PointerButtonCodeV",
+      "text" : "PointerButtonCode"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/button",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "button",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/button"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/deviceID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deviceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents8DeviceIDV",
+      "text" : "DeviceID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/deviceID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deviceID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/deviceid"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/init(kind:surfaceID:seatID:deviceID:sequenceID:location:timestampNanoseconds:modifiers:button:activeButtons:pointerTool:pressure:scrollX:scrollY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:key:text:isRepeat:magnification:rotation:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "kind"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents14InputEventKindO",
+      "text" : "InputEventKind"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "surfaceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:16NucleusWindowing9SurfaceIDV",
+      "text" : "SurfaceID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "seatID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents6SeatIDV",
+      "text" : "SeatID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "deviceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents8DeviceIDV",
+      "text" : "DeviceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "sequenceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents15InputSequenceIDV",
+      "text" : "InputSequenceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "location"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry5PointV",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "timestampNanoseconds"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "modifiers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents18InputModifierFlagsV",
+      "text" : "InputModifierFlags"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "button"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents17PointerButtonCodeV",
+      "text" : "PointerButtonCode"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "activeButtons"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents16PointerButtonSetV",
+      "text" : "PointerButtonSet"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pointerTool"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents15PointerToolKindO",
+      "text" : "PointerToolKind"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pressure"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollX"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollSource"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents17InputScrollSourceO",
+      "text" : "InputScrollSource"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollDetentsX"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollDetentsY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollPhase"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents16InputScrollPhaseO",
+      "text" : "InputScrollPhase"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "key"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:12NucleusInput11PhysicalKeyV",
+      "text" : "PhysicalKey"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "isRepeat"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "magnification"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rotation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/init(kind:surfaceID:seatID:deviceID:sequenceID:location:timestampNanoseconds:modifiers:button:activeButtons:pointerTool:pressure:scrollX:scrollY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:key:text:isRepeat:magnification:rotation:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(kind:surfaceID:seatID:deviceID:sequenceID:location:timestampNanoseconds:modifiers:button:activeButtons:pointerTool:pressure:scrollX:scrollY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:key:text:isRepeat:magnification:rotation:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/init(kind:surfaceid:seatid:deviceid:sequenceid:location:timestampnanoseconds:modifiers:button:activebuttons:pointertool:pressure:scrollx:scrolly:scrollsource:scrolldetentsx:scrolldetentsy:scrollphase:key:text:isrepeat:magnification:rotation-2qla0"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/isRepeat": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isRepeat"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/isRepeat",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isRepeat",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/isrepeat"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/key": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "key"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:12NucleusInput11PhysicalKeyV",
+      "text" : "PhysicalKey"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/key",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "key",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/key"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/kind": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "kind"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents14InputEventKindO",
+      "text" : "InputEventKind"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/kind",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "kind",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/kind"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/location": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "location"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15NucleusGeometry5PointV",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/location",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "location",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/location"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/magnification": {
+  "abstract" : [
+    {
+      "text" : "A pinch’s change in scale: the content’s scale multiplies by",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "1 + magnification",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "magnification"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/magnification",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "magnification",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/magnification"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/modifiers": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "modifiers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents18InputModifierFlagsV",
+      "text" : "InputModifierFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/modifiers",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "modifiers",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/modifiers"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/pointerTool": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "pointerTool"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents15PointerToolKindO",
+      "text" : "PointerToolKind"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/pointerTool",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "pointerTool",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/pointertool"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/pressure": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "pressure"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/pressure",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "pressure",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/pressure"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/rotation": {
+  "abstract" : [
+    {
+      "text" : "A pinch’s change in angle, in degrees, counterclockwise positive.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rotation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/rotation",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rotation",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/rotation"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/scrollDetentsX": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollDetentsX"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/scrollDetentsX",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollDetentsX",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/scrolldetentsx"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/scrollDetentsY": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollDetentsY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/scrollDetentsY",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollDetentsY",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/scrolldetentsy"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/scrollPhase": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollPhase"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents16InputScrollPhaseO",
+      "text" : "InputScrollPhase"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/scrollPhase",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollPhase",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/scrollphase"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/scrollSource": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollSource"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents17InputScrollSourceO",
+      "text" : "InputScrollSource"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/scrollSource",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollSource",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/scrollsource"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/scrollX": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollX"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/scrollX",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollX",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/scrollx"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/scrollY": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/scrollY",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollY",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/scrolly"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/seatID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "seatID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents6SeatIDV",
+      "text" : "SeatID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/seatID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "seatID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/seatid"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/sequenceID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "sequenceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:24NucleusApplicationEvents15InputSequenceIDV",
+      "text" : "InputSequenceID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/sequenceID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "sequenceID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/sequenceid"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/surfaceID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "surfaceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:16NucleusWindowing9SurfaceIDV",
+      "text" : "SurfaceID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/surfaceID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "surfaceID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/surfaceid"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/text": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/text",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "text",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/text"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/documentation/NucleusApplicationEvents/ApplicationInputEvent/timestampNanoseconds": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "timestampNanoseconds"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/documentation\/NucleusApplicationEvents\/ApplicationInputEvent\/timestampNanoseconds",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "timestampNanoseconds",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapplicationevents\/applicationinputevent\/timestampnanoseconds"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusApplicationEvents/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApplicationEvents\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

@@ -1,0 +1,2029 @@
+{
+  "abstract" : [
+    {
+      "text" : "Direct3D 12 rendering to private targets at feature level 12.0 and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "shader model 6.0. Shaders are signed DXIL containers keyed by entry",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "point. Buffer slot ",
+      "type" : "text"
+    },
+    {
+      "code" : "n",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " reads register ",
+      "type" : "text"
+    },
+    {
+      "code" : "b<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when it is a uniform buffer",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and ",
+      "type" : "text"
+    },
+    {
+      "code" : "u<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when it is a storage buffer; sampled texture slot ",
+      "type" : "text"
+    },
+    {
+      "code" : "n",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " reads",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "t<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:8GPUD3D1202D3B6DeviceV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "D3D12Device"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUD3D12"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "D3D12Device"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "D3D12Device"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Windows"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "D3D12Device"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/init(shaders:uniformBuffers:storageBuffers:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/adapterName",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/presentation",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/removal",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/surfaceFormat",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/surfaceGeometry"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/acquireSurface(generation:)",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/beginFrame()",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/endFrame()",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/makeBuffer(_:)",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/makeRenderPipeline(_:)",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/makeRenderPipeline(_:sampledTextures:)",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/makeSurface(window:width:height:scale:generation:)",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/makeTexture(_:)",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/read(_:offset:into:)",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/readPixels(_:)",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/releaseSurface()",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/resizeSurface(width:height:scale:)",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/waitIdle()",
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/write(_:to:offset:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/RenderDevice-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpud3d12\/d3d12device"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice": {
+  "abstract" : [
+    {
+      "text" : "The common resource and direct drawing operations of graphics backends.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Render through scoped frame and pass encoders. Check pipeline creation",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "for unsupported formats and shader features.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RenderDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RenderDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "RenderDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUD3D12",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device": {
+  "abstract" : [
+    {
+      "text" : "Direct3D 12 rendering to private targets at feature level 12.0 and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "shader model 6.0. Shaders are signed DXIL containers keyed by entry",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "point. Buffer slot ",
+      "type" : "text"
+    },
+    {
+      "code" : "n",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " reads register ",
+      "type" : "text"
+    },
+    {
+      "code" : "b<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when it is a uniform buffer",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and ",
+      "type" : "text"
+    },
+    {
+      "code" : "u<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when it is a storage buffer; sampled texture slot ",
+      "type" : "text"
+    },
+    {
+      "code" : "n",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " reads",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "t<n>",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "D3D12Device"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "D3D12Device"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "D3D12Device",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/RenderDevice-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/RenderDevice-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "RenderDevice Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/renderdevice-implementations"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/acquireSurface(generation:)": {
+  "abstract" : [
+    {
+      "text" : "The image for the next frame to draw to, or nil when there is none",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "to draw: the surface belongs to another ",
+      "type" : "text"
+    },
+    {
+      "code" : "generation",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " of the window,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the window has no pixels or none show, or the surface was lost. It",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "first waits until DXGI can take another frame. Call it between",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "frames; the next frame presents the image when it ends.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "acquireSurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "generation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureHandlea",
+      "text" : "TextureHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/acquireSurface(generation:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "acquireSurface(generation:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/acquiresurface(generation:)"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/adapterName": {
+  "abstract" : [
+    {
+      "text" : "Driver-reported adapter name.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "adapterName"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/adapterName",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "adapterName",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/adaptername"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/beginFrame()": {
+  "abstract" : [
+    {
+      "text" : "Open a frame and retire completed resources.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "beginFrame"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/beginFrame()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "beginFrame()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/beginframe()"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/endFrame()": {
+  "abstract" : [
+    {
+      "text" : "Submit the recorded work.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "endFrame"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/endFrame()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "endFrame()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/endframe()"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/init(shaders:uniformBuffers:storageBuffers:)": {
+  "abstract" : [
+    {
+      "text" : "Open the highest-performance hardware adapter; a software rasterizer",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "is never one. Each uniform binding supplies its byte count. Storage",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "buffers extend from the bound offset to the buffer end. Uniform",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "offsets are multiples of 256 bytes and storage offsets of 16.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "shaders"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : " : ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    },
+    {
+      "kind" : "text",
+      "text" : "]], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "uniformBuffers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : " : "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "storageBuffers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/init(shaders:uniformBuffers:storageBuffers:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(shaders:uniformBuffers:storageBuffers:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/init(shaders:uniformbuffers:storagebuffers:)"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/makeBuffer(_:)": {
+  "abstract" : [
+    {
+      "text" : "Allocate a persistently mapped buffer the CPU and GPU share.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeBuffer"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore16BufferDescriptorV",
+      "text" : "BufferDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUBuffera",
+      "text" : "GPUBuffer"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/makeBuffer(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeBuffer(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/makebuffer(_:)"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/makeRenderPipeline(_:)": {
+  "abstract" : [
+    {
+      "text" : "Compile a vertex and fragment pipeline without texture inputs.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeRenderPipeline"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore24RenderPipelineDescriptorV",
+      "text" : "RenderPipelineDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore14RenderPipelinea",
+      "text" : "RenderPipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/makeRenderPipeline(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeRenderPipeline(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/makerenderpipeline(_:)"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/makeRenderPipeline(_:sampledTextures:)": {
+  "abstract" : [
+    {
+      "text" : "Compile a pipeline whose fragment stage reads sampled textures.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Bind every declared texture slot with a stored sampled attachment",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "from an earlier pass. Use integer texel loads without a sampler.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeRenderPipeline"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore24RenderPipelineDescriptorV",
+      "text" : "RenderPipelineDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "sampledTextures"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore14RenderPipelinea",
+      "text" : "RenderPipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/makeRenderPipeline(_:sampledTextures:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeRenderPipeline(_:sampledTextures:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/makerenderpipeline(_:sampledtextures:)"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/makeSurface(window:width:height:scale:generation:)": {
+  "abstract" : [
+    {
+      "text" : "Presents frames to ",
+      "type" : "text"
+    },
+    {
+      "code" : "window",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", an ",
+      "type" : "text"
+    },
+    {
+      "code" : "HWND",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", which is ",
+      "type" : "text"
+    },
+    {
+      "code" : "width",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " × ",
+      "type" : "text"
+    },
+    {
+      "code" : "height",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "pixels at ",
+      "type" : "text"
+    },
+    {
+      "code" : "scale",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " pixels per point. The surface belongs to the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "host’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "generation",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " of the window and replaces any earlier surface,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "once the work that used it has completed. Release it before the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "window goes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeSurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "window"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sv",
+      "text" : "UnsafeMutableRawPointer"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scale"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "generation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/makeSurface(window:width:height:scale:generation:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeSurface(window:width:height:scale:generation:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/makesurface(window:width:height:scale:generation:)"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/makeTexture(_:)": {
+  "abstract" : [
+    {
+      "text" : "Allocate a BGRA8 sRGB or RGBA16F color target or a D32 depth target.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Include ",
+      "type" : "text"
+    },
+    {
+      "code" : ".sampled",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " on targets a later fragment shader reads.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore17TextureDescriptorV",
+      "text" : "TextureDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/makeTexture(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeTexture(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/maketexture(_:)"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/presentation": {
+  "abstract" : [
+    {
+      "text" : "What became of the frames drawn to the surface, or nil without one.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "presentation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:8GPUD3D1202D3B18PresentationStatusV",
+      "text" : "D3D12PresentationStatus"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/presentation",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "presentation",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/presentation"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/read(_:offset:into:)": {
+  "abstract" : [
+    {
+      "text" : "Read storage after its writing frame has completed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "read"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUBuffera",
+      "text" : "GPUBuffer"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "into"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "inout"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s11MutableSpanV",
+      "text" : "MutableSpan"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/read(_:offset:into:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "read(_:offset:into:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/read(_:offset:into:)"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/readPixels(_:)": {
+  "abstract" : [
+    {
+      "text" : "Copies a color target’s pixels out once the work drawn to it has",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "completed: rows top first, each ",
+      "type" : "text"
+    },
+    {
+      "code" : "width",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " pixels of the target’s",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "format, tightly packed. Call it between frames.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "readPixels"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/readPixels(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "readPixels(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/readpixels(_:)"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/releaseSurface()": {
+  "abstract" : [
+    {
+      "text" : "Releases the surface once the work that used it has completed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "releaseSurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/releaseSurface()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "releaseSurface()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/releasesurface()"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/removal": {
+  "abstract" : [
+    {
+      "text" : "Why Direct3D 12 removed the device, once it did: a driver update, a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "GPU reset or a hang removes it. A removed device runs no more work,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and frames on it complete at once and draw nothing. Direct3D 12 gives",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "every device a process opens on one adapter the same underlying",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "device, so a removal reaches them all. Once all of them are released,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "open a new device to draw again.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "removal"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/removal",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "removal",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/removal"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/resizeSurface(width:height:scale:)": {
+  "abstract" : [
+    {
+      "text" : "Resizes the surface to ",
+      "type" : "text"
+    },
+    {
+      "code" : "width",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " × ",
+      "type" : "text"
+    },
+    {
+      "code" : "height",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " pixels at ",
+      "type" : "text"
+    },
+    {
+      "code" : "scale",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " pixels",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "per point, once the work that used its images has completed. A",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "window with no pixels keeps its surface and draws nothing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resizeSurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scale"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/resizeSurface(width:height:scale:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resizeSurface(width:height:scale:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/resizesurface(width:height:scale:)"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/surfaceFormat": {
+  "abstract" : [
+    {
+      "text" : "The format the surface’s images are drawn in.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "surfaceFormat"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureFormatO",
+      "text" : "TextureFormat"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/surfaceFormat",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "surfaceFormat",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/surfaceformat"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/surfaceGeometry": {
+  "abstract" : [
+    {
+      "text" : "The surface’s size in pixels, its pixels per point, and the host",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "generation it belongs to, or nil without one.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "surfaceGeometry"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", scale"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", generation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/surfaceGeometry",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "surfaceGeometry",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/surfacegeometry"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/waitIdle()": {
+  "abstract" : [
+    {
+      "text" : "Wait for outstanding submissions and reclaim retired resources.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "waitIdle"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/waitIdle()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "waitIdle()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/waitidle()"
+},
+"doc://org.nucleus-os.GPUD3D12/documentation/GPUD3D12/D3D12Device/write(_:to:offset:)": {
+  "abstract" : [
+    {
+      "text" : "Write a range whose previous GPU uses have completed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "write"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4SpanV",
+      "text" : "Span"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUBuffera",
+      "text" : "GPUBuffer"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUD3D12\/documentation\/GPUD3D12\/D3D12Device\/write(_:to:offset:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "write(_:to:offset:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpud3d12\/d3d12device\/write(_:to:offset:)"
+}
+}
+}

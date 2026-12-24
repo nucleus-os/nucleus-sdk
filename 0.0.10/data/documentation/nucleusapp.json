@@ -1,0 +1,631 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "NucleusApp",
+    "modules" : [
+      {
+        "name" : "NucleusApp"
+      }
+    ],
+    "role" : "collection",
+    "roleHeading" : "Framework",
+    "symbolKind" : "module",
+    "title" : "NucleusApp"
+  },
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Protocols",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/App",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/Scene"
+      ],
+      "title" : "Protocols"
+    },
+    {
+      "anchor" : "Structures",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/EmptyScene",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneID",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowGroup"
+      ],
+      "title" : "Structures"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneActivationPolicy",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsPath",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsRequest"
+      ],
+      "title" : "Enumerations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusapp"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusApp",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/App": {
+  "abstract" : [
+    {
+      "text" : "The entry point for a Nucleus app. Conform a ",
+      "type" : "text"
+    },
+    {
+      "code" : "struct",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", describe your windows in ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ",",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and mark it ",
+      "type" : "text"
+    },
+    {
+      "code" : "@main",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ":",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "App"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/App",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "App"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "App",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/app"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/EmptyScene": {
+  "abstract" : [
+    {
+      "text" : "An empty scene — the result of an empty ",
+      "type" : "text"
+    },
+    {
+      "code" : "@SceneBuilder",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " block. Materializes nothing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "EmptyScene"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/EmptyScene",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "EmptyScene"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "EmptyScene",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/emptyscene"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/Scene": {
+  "abstract" : [
+    {
+      "text" : "A part of an app’s window content. Conform a ",
+      "type" : "text"
+    },
+    {
+      "code" : "struct",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and describe your windows in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; compose scenes by returning them from another scene’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Scene"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/Scene",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Scene"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Scene",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scene"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/SceneActivationPolicy": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SceneActivationPolicy"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneActivationPolicy",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SceneActivationPolicy"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SceneActivationPolicy",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/sceneactivationpolicy"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/SceneBuilder": {
+  "abstract" : [
+    {
+      "text" : "Result builder for scene bodies (",
+      "type" : "text"
+    },
+    {
+      "code" : "@SceneBuilder var body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "). Normalizes each scene to an",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "existential and collects a block into a ",
+      "type" : "text"
+    },
+    {
+      "code" : "_SceneList",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", with the usual optional \/ either \/",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "array forms so ",
+      "type" : "text"
+    },
+    {
+      "code" : "if",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", ",
+      "type" : "text"
+    },
+    {
+      "code" : "if\/else",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", and ",
+      "type" : "text"
+    },
+    {
+      "code" : "for",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " work in a body. ",
+      "type" : "text"
+    },
+    {
+      "code" : "@MainActor",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " because the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "scenes it constructs are main-actor-isolated (",
+      "type" : "text"
+    },
+    {
+      "code" : "Scene",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is ",
+      "type" : "text"
+    },
+    {
+      "code" : "@MainActor",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ").",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SceneBuilder"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneBuilder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SceneBuilder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SceneBuilder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenebuilder"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/SceneID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SceneID"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/SceneID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SceneID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SceneID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/sceneid"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/ScenePresentationRequest": {
+  "abstract" : [
+    {
+      "text" : "Typed portable request made before a scene is built. A Wayland host maps the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "role to its surface protocol while retaining anchors, exclusive zones,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "keyboard interactivity, and configure\/ack state entirely in its adapter.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ScenePresentationRequest"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/ScenePresentationRequest",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ScenePresentationRequest"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ScenePresentationRequest",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/scenepresentationrequest"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/WindowGroup": {
+  "abstract" : [
+    {
+      "text" : "A scene presenting a window whose content is ",
+      "type" : "text"
+    },
+    {
+      "code" : "Content",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". The trailing closure builds the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "root view; an optional title names the window.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "WindowGroup"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowGroup",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "WindowGroup"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "WindowGroup",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/windowgroup"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/WindowsGraphicsPath": {
+  "abstract" : [
+    {
+      "text" : "The graphics API an application’s windows draw and present through,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "chosen once for the life of its process.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "WindowsGraphicsPath"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsPath",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "WindowsGraphicsPath"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "WindowsGraphicsPath",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/windowsgraphicspath"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/WindowsGraphicsRequest": {
+  "abstract" : [
+    {
+      "text" : "A required path never falls back. Preferences reorder only the paths",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "shipped by the product.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "WindowsGraphicsRequest"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsRequest",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "WindowsGraphicsRequest"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "WindowsGraphicsRequest",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/windowsgraphicsrequest"
+}
+}
+}

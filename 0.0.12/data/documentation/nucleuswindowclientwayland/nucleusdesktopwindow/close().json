@@ -1,0 +1,245 @@
+{
+  "abstract" : [
+    {
+      "text" : "Destroy the window’s toplevel role; the surface itself is destroyed",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "when its last owner, such as the swapchain presenting to it, releases",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "it. Further calls do nothing.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/close()"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:26NucleusWindowClientWayland0a7DesktopB0C5closeyyF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "close"
+      },
+      {
+        "kind" : "text",
+        "text" : "()"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusWindowClientWayland"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "close()"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "close"
+            },
+            {
+              "kind" : "text",
+              "text" : "()"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow\/close()"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusWindowClientWayland",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopWindow": {
+  "abstract" : [
+    {
+      "text" : "A top-level application window: an ",
+      "type" : "text"
+    },
+    {
+      "code" : "xdg_toplevel",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " surface on the desktop compositor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindow"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopWindow"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "NucleusDesktopWindow",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopWindow/close()": {
+  "abstract" : [
+    {
+      "text" : "Destroy the window’s toplevel role; the surface itself is destroyed",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "when its last owner, such as the swapchain presenting to it, releases",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "it. Further calls do nothing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "close"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopWindow\/close()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "close()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktopwindow\/close()"
+}
+}
+}

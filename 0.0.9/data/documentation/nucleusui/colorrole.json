@@ -1,0 +1,1038 @@
+{
+  "abstract" : [
+    {
+      "text" : "A named colour slot in a theme.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI9ColorRoleO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ColorRole"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ColorRole"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "ColorRole"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ColorRole"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "The Material-3 role set the reference shell themes against, so a palette",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "authored for one is expressible in the other. Sixteen roles, paired as",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "container\/on-container: whatever sits on ",
+              "type" : "text"
+            },
+            {
+              "code" : "surface",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " is drawn in ",
+              "type" : "text"
+            },
+            {
+              "code" : "onSurface",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : ",",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "and a theme that gets that pairing right stays legible however it is",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "recoloured.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/s12CaseIterableP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s8CopyableP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s9EscapableP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/SH",
+        "doc:\/\/org.nucleus-os.NucleusUI\/SY",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusUI\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/error",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/hover",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onError",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onHover",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onPrimary",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onSecondary",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onSurface",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onSurfaceVariant",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onTertiary",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/outline",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/primary",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/secondary",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/shadow",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/surface",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/surfaceVariant",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/tertiary"
+      ],
+      "title" : "Enumeration Cases"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/init(rawValue:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/init(token:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/rawValue-swift.property",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/token"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Type-Aliases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/AllCases-swift.typealias",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/RawValue-swift.typealias"
+      ],
+      "title" : "Type Aliases"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/allCases-swift.type.property"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/Equatable-Implementations",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/RawRepresentable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/colorrole"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/SH": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/SY": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole": {
+  "abstract" : [
+    {
+      "text" : "A named colour slot in a theme.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ColorRole"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ColorRole"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ColorRole",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/AllCases-swift.typealias": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AllCases"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/AllCases-swift.typealias",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AllCases"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ColorRole.AllCases",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/allcases-swift.typealias"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/RawRepresentable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/RawRepresentable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "RawRepresentable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/rawrepresentable-implementations"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/RawValue-swift.typealias": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RawValue"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/RawValue-swift.typealias",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RawValue"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ColorRole.RawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/rawvalue-swift.typealias"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/allCases-swift.type.property": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "allCases"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI9ColorRoleO",
+      "text" : "ColorRole"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/allCases-swift.type.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "allCases",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/allcases-swift.type.property"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/error": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "error"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/error",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.error",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/error"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/hover": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hover"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/hover",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.hover",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/hover"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/init(rawvalue:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/init(token:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "token"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/init(token:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(token:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/init(token:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/onError": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onError"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onError",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.onError",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/onerror"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/onHover": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onHover"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onHover",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.onHover",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/onhover"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/onPrimary": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onPrimary"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onPrimary",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.onPrimary",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/onprimary"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/onSecondary": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onSecondary"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onSecondary",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.onSecondary",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/onsecondary"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/onSurface": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onSurface"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onSurface",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.onSurface",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/onsurface"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/onSurfaceVariant": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onSurfaceVariant"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onSurfaceVariant",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.onSurfaceVariant",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/onsurfacevariant"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/onTertiary": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onTertiary"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/onTertiary",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.onTertiary",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/ontertiary"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/outline": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "outline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/outline",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.outline",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/outline"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/primary": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "primary"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/primary",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.primary",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/primary"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/rawValue-swift.property": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/rawValue-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/rawvalue-swift.property"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/secondary": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "secondary"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/secondary",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.secondary",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/secondary"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/shadow": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "shadow"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/shadow",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.shadow",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/shadow"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/surface": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "surface"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/surface",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.surface",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/surface"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/surfaceVariant": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "surfaceVariant"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/surfaceVariant",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.surfaceVariant",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/surfacevariant"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/tertiary": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tertiary"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/tertiary",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ColorRole.tertiary",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/tertiary"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ColorRole/token": {
+  "abstract" : [
+    {
+      "text" : "The snake_case token a serialized theme uses. Themes travel as tokens",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "rather than as ordinal positions, so adding a role later cannot silently",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "reinterpret an existing file.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "token"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ColorRole\/token",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "token",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/colorrole\/token"
+},
+"doc://org.nucleus-os.NucleusUI/s12CaseIterableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s12CaseIterableP",
+  "title" : "Swift.CaseIterable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s8CopyableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s8CopyableP",
+  "title" : "Swift.Copyable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusUI/s9EscapableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/s9EscapableP",
+  "title" : "Swift.Escapable",
+  "type" : "unresolvable"
+}
+}
+}

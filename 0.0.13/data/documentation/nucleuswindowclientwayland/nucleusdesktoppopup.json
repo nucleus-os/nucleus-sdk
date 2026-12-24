@@ -1,0 +1,307 @@
+{
+  "abstract" : [
+    {
+      "text" : "A popup surface, such as a menu, anchored to a rectangle within a parent window.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopPopup"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:26NucleusWindowClientWayland0A12DesktopPopupC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "NucleusDesktopPopup"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusWindowClientWayland"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "NucleusDesktopPopup"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "NucleusDesktopPopup"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "NucleusDesktopPopup"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopPopup\/onEvent"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopPopup\/close()"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleuswindowclientwayland\/nucleusdesktoppopup"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusWindowClientWayland",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopPopup": {
+  "abstract" : [
+    {
+      "text" : "A popup surface, such as a menu, anchored to a rectangle within a parent window.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopPopup"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopPopup",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopPopup"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "NucleusDesktopPopup",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktoppopup"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopPopup/close()": {
+  "abstract" : [
+    {
+      "text" : "Destroy the popup’s role; the surface itself is destroyed when its",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "last owner releases it. Further calls do nothing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "close"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopPopup\/close()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "close()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktoppopup\/close()"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/documentation/NucleusWindowClientWayland/NucleusDesktopPopup/onEvent": {
+  "abstract" : [
+    {
+      "text" : "Receives the compositor’s placement configures and the popup’s dismissal. A",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "configure is acknowledged by the next commit.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0A17DesktopPopupEventO",
+      "text" : "NucleusDesktopPopupEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/documentation\/NucleusWindowClientWayland\/NucleusDesktopPopup\/onEvent",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onEvent",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclientwayland\/nucleusdesktoppopup\/onevent"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusWindowClientWayland/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientWayland\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

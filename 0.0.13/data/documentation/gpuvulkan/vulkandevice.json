@@ -1,0 +1,1352 @@
+{
+  "abstract" : [
+    {
+      "text" : "Direct rendering to images a window shows: DMA-BUFs with Vulkan 1.4 on Linux,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and hardware buffers with Vulkan 1.3 on Android. On Linux use the DRM device",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and ARGB8888 modifiers advertised by the destination. SPIR-V modules use",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the entry point main, set zero and a shared buffer namespace across stages.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9GPUVulkan12VulkanDeviceV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "VulkanDevice"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUVulkan"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "VulkanDevice"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "VulkanDevice"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "VulkanDevice"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/init(renderDevice:modifiers:shaders:uniformBuffers:storageBuffers:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/adapterName"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/beginFrame()",
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/endFrame()",
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/makeBuffer(_:)",
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/makeRenderPipeline(_:)",
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/makeRenderPipeline(_:sampledTextures:)",
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/makeTexture(_:)",
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/read(_:offset:into:)",
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/waitIdle()",
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/withPresentationImage(_:_:)",
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/write(_:to:offset:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/argb8888"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/RenderDevice-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpuvulkan\/vulkandevice"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.GPUCore/documentation/GPUCore/RenderDevice": {
+  "abstract" : [
+    {
+      "text" : "The common resource and direct drawing operations of graphics backends.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Render through scoped frame and pass encoders. Check pipeline creation",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "for unsupported formats and shader features.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RenderDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUCore\/documentation\/GPUCore\/RenderDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RenderDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "RenderDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/renderdevice"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUVulkan",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice": {
+  "abstract" : [
+    {
+      "text" : "Direct rendering to images a window shows: DMA-BUFs with Vulkan 1.4 on Linux,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and hardware buffers with Vulkan 1.3 on Android. On Linux use the DRM device",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and ARGB8888 modifiers advertised by the destination. SPIR-V modules use",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the entry point main, set zero and a shared buffer namespace across stages.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "VulkanDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "VulkanDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "VulkanDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/RenderDevice-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/RenderDevice-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "RenderDevice Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/renderdevice-implementations"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/adapterName": {
+  "abstract" : [
+    {
+      "text" : "Driver-reported adapter name.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "adapterName"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/adapterName",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "adapterName",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/adaptername"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/argb8888": {
+  "abstract" : [
+    {
+      "text" : "DRM_FORMAT_ARGB8888 with B, G, R, A bytes on little-endian hosts.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "argb8888"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/argb8888",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "argb8888",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/argb8888"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/beginFrame()": {
+  "abstract" : [
+    {
+      "text" : "Open a frame and retire completed resources.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "beginFrame"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/beginFrame()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "beginFrame()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/beginframe()"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/endFrame()": {
+  "abstract" : [
+    {
+      "text" : "Submit the recorded work and export its completion fence.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "endFrame"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/endFrame()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "endFrame()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/endframe()"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/init(renderDevice:modifiers:shaders:uniformBuffers:storageBuffers:)": {
+  "abstract" : [
+    {
+      "text" : "Open only the specified device. Each uniform binding supplies its byte",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "count. Storage buffers extend from the bound offset to the buffer end.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Use offsets aligned to the adapter’s uniform and storage requirements.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "A 256-byte stride satisfies both alignments on Vulkan 1.4.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "renderDevice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "modifiers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : "]?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "shaders"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : " : ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : "]], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "uniformBuffers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : " : "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "storageBuffers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/init(renderDevice:modifiers:shaders:uniformBuffers:storageBuffers:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(renderDevice:modifiers:shaders:uniformBuffers:storageBuffers:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/init(renderdevice:modifiers:shaders:uniformbuffers:storagebuffers:)"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/makeBuffer(_:)": {
+  "abstract" : [
+    {
+      "text" : "Allocate a persistently mapped coherent buffer.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeBuffer"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore16BufferDescriptorV",
+      "text" : "BufferDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUBuffera",
+      "text" : "GPUBuffer"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/makeBuffer(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeBuffer(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/makebuffer(_:)"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/makeRenderPipeline(_:)": {
+  "abstract" : [
+    {
+      "text" : "Compile a vertex and fragment pipeline without texture inputs.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeRenderPipeline"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore24RenderPipelineDescriptorV",
+      "text" : "RenderPipelineDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore14RenderPipelinea",
+      "text" : "RenderPipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/makeRenderPipeline(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeRenderPipeline(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/makerenderpipeline(_:)"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/makeRenderPipeline(_:sampledTextures:)": {
+  "abstract" : [
+    {
+      "text" : "Compile a pipeline with fragment-stage sampled images in set zero.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Bind every declared texture slot with a stored private attachment from",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "an earlier pass. Use integer texel loads without a sampler. Image slots",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and the device’s buffer slots must be disjoint.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeRenderPipeline"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore24RenderPipelineDescriptorV",
+      "text" : "RenderPipelineDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "sampledTextures"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore14RenderPipelinea",
+      "text" : "RenderPipeline"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/makeRenderPipeline(_:sampledTextures:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeRenderPipeline(_:sampledTextures:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/makerenderpipeline(_:sampledtextures:)"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/makeTexture(_:)": {
+  "abstract" : [
+    {
+      "text" : "Allocate an exportable sRGB color target, BGRA8 or Android’s RGBA8, or private RGBA16F and D32 targets.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Include ",
+      "type" : "text"
+    },
+    {
+      "code" : ".sampled",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " on private targets read by a later fragment shader.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore17TextureDescriptorV",
+      "text" : "TextureDescriptor"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore8GPUErrorO",
+      "text" : "GPUError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/makeTexture(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeTexture(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/maketexture(_:)"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/read(_:offset:into:)": {
+  "abstract" : [
+    {
+      "text" : "Read coherent storage after its writing frame has completed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "read"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUBuffera",
+      "text" : "GPUBuffer"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "into"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "inout"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s11MutableSpanV",
+      "text" : "MutableSpan"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/read(_:offset:into:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "read(_:offset:into:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/read(_:offset:into:)"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/waitIdle()": {
+  "abstract" : [
+    {
+      "text" : "Wait for outstanding submissions and reclaim retired resources.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "waitIdle"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/waitIdle()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "waitIdle()",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/waitidle()"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/withPresentationImage(_:_:)": {
+  "abstract" : [
+    {
+      "text" : "Borrow the most recent frame’s DMA-BUF, plane layouts and sync_file.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "The consumer must duplicate descriptors before returning and notify",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the producer before this texture can be overwritten.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "withPresentationImage"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "R"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore10GPUTexturea",
+      "text" : "GPUTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : ", ("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", [(offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ", rowPitch"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ")], "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : "?) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "R"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "R"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/withPresentationImage(_:_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "withPresentationImage(_:_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/withpresentationimage(_:_:)"
+},
+"doc://org.nucleus-os.GPUVulkan/documentation/GPUVulkan/VulkanDevice/write(_:to:offset:)": {
+  "abstract" : [
+    {
+      "text" : "Write a range whose previous GPU uses have completed.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "write"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4SpanV",
+      "text" : "Span"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "borrowing"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore9GPUBuffera",
+      "text" : "GPUBuffer"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/write(_:to:offset:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "write(_:to:offset:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/write(_:to:offset:)"
+}
+}
+}

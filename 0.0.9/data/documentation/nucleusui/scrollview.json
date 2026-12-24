@@ -1,0 +1,2305 @@
+{
+  "abstract" : [
+    {
+      "text" : "A scrolling container: a clip view, a document view, and retained indicators.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI10ScrollViewC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ScrollView"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ScrollView"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "ScrollView"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ScrollView"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Virtualization belongs to containers that understand their item geometry,",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "such as ",
+              "type" : "text"
+            },
+            {
+              "code" : "ListView",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " and ",
+              "type" : "text"
+            },
+            {
+              "code" : "VirtualGridView",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : ", rather than this arbitrary document",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "viewport.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    },
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherited By",
+      "type" : "inheritedBy"
+    },
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Accessible"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/init()"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/clipView",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/contentInsets",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/contentOffset",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/contentSize",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/decelerationRate",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/documentView",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/horizontalScrollElasticity",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/horizontalScrollIndicator",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/indicatorVisibilityPolicy",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/indicators",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/interactionPhase",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/isScrollEnabled",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/lineScrollDistance",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/maximumOffset",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/minimumOffset",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/onInteractionPhaseChange",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/onScroll",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/overscroll",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/panGestureRecognizer",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/restingOffset",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/restingTarget",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/scrollVelocity",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/scrollableAxes",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/verticalScrollElasticity",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/verticalScrollIndicator"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/addFloatingSubview(_:for:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/clampScrollPosition()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/flashScrollIndicators()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/handleEvent(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/horizontalIndicatorRect()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/layout()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/retainedHierarchyWillDetach()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/scrollToVisible(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/setContentOffset(_:animated:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/verticalIndicatorRect()"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/isCompatibleWithResponsiveScrolling"
+      ],
+      "title" : "Type Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/scrollview"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Accessible": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Accessible",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Accessible",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/accessible"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView": {
+  "abstract" : [
+    {
+      "text" : "A vertically scrolling, stable-identity virtualized collection.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ListView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ListView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ListView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView": {
+  "abstract" : [
+    {
+      "text" : "A scrolling container: a clip view, a document view, and retained indicators.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ScrollView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ScrollView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ScrollView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/addFloatingSubview(_:for:)": {
+  "abstract" : [
+    {
+      "text" : "Adds a view above the document that does not scroll on ",
+      "type" : "text"
+    },
+    {
+      "code" : "axis",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", as",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSScrollView.addFloatingSubview(_:for:)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " does.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "addFloatingSubview"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "for"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10ScrollAxisO",
+      "text" : "ScrollAxis"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/addFloatingSubview(_:for:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "addFloatingSubview(_:for:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/addfloatingsubview(_:for:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/clampScrollPosition()": {
+  "abstract" : [
+    {
+      "text" : "Takes the scrollable range from the current geometry. Content at rest",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "moves inside it, and content in motion goes on from where it is.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "clampScrollPosition"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/clampScrollPosition()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "clampScrollPosition()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/clampscrollposition()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/clipView": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "clipView"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI8ClipViewC",
+      "text" : "ClipView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/clipView",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "clipView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/clipview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/contentInsets": {
+  "abstract" : [
+    {
+      "text" : "Scrollable space around the document, as ",
+      "type" : "text"
+    },
+    {
+      "code" : "UIScrollView.contentInset",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ":",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the offset ranges from ",
+      "type" : "text"
+    },
+    {
+      "code" : "-left",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and ",
+      "type" : "text"
+    },
+    {
+      "code" : "-top",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " to the document’s far edges",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "plus ",
+      "type" : "text"
+    },
+    {
+      "code" : "right",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and ",
+      "type" : "text"
+    },
+    {
+      "code" : "bottom",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contentInsets"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI10EdgeInsetsV",
+      "text" : "EdgeInsets"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/contentInsets",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contentInsets",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/contentinsets"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/contentOffset": {
+  "abstract" : [
+    {
+      "text" : "The scroll position is the clip view’s bounds origin. It lies outside",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "minimumOffset",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and ",
+      "type" : "text"
+    },
+    {
+      "code" : "maximumOffset",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " only while fingers hold content past",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "an edge or it springs back. Setting it clamps to them and ends a motion",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "in progress.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contentOffset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/contentOffset",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contentOffset",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/contentoffset"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/contentSize": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contentSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/contentSize",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contentSize",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/contentsize"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/decelerationRate": {
+  "abstract" : [
+    {
+      "text" : "How quickly content slows after a finger on it flicks it. A trackpad’s",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "glide has one rate.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "decelerationRate"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI22ScrollDecelerationRateO",
+      "text" : "ScrollDecelerationRate"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/decelerationRate",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "decelerationRate",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/decelerationrate"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/documentView": {
+  "abstract" : [
+    {
+      "text" : "The scrolled content. Assigning replaces whatever was there.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "documentView"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/documentView",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "documentView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/documentview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/flashScrollIndicators()": {
+  "abstract" : [
+    {
+      "text" : "Shows the indicators of every scrollable axis briefly, as",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "UIScrollView.flashScrollIndicators()",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " does.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "flashScrollIndicators"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/flashScrollIndicators()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "flashScrollIndicators()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/flashscrollindicators()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/handleEvent(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "handleEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI13EventHandlingO",
+      "text" : "EventHandling"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/handleEvent(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "handleEvent(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/handleevent(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/horizontalIndicatorRect()": {
+  "abstract" : [
+    {
+      "text" : "The horizontal thumb in this scroll view’s coordinates.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "horizontalIndicatorRect"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/horizontalIndicatorRect()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "horizontalIndicatorRect()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/horizontalindicatorrect()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/horizontalScrollElasticity": {
+  "abstract" : [
+    {
+      "text" : "Whether fingers may pull content past its left and right edges.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "horizontalScrollElasticity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16ScrollElasticityO",
+      "text" : "ScrollElasticity"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/horizontalScrollElasticity",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "horizontalScrollElasticity",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/horizontalscrollelasticity"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/horizontalScrollIndicator": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "horizontalScrollIndicator"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15ScrollIndicatorC",
+      "text" : "ScrollIndicator"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/horizontalScrollIndicator",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "horizontalScrollIndicator",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/horizontalscrollindicator"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/indicatorVisibilityPolicy": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "indicatorVisibilityPolicy"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI31ScrollIndicatorVisibilityPolicyO",
+      "text" : "ScrollIndicatorVisibilityPolicy"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/indicatorVisibilityPolicy",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "indicatorVisibilityPolicy",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/indicatorvisibilitypolicy"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/indicators": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "indicators"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16ScrollIndicatorsV",
+      "text" : "ScrollIndicators"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/indicators",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "indicators",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/indicators"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/init()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/init()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/init()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/interactionPhase": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "interactionPhase"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI22ScrollInteractionPhaseO",
+      "text" : "ScrollInteractionPhase"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/interactionPhase",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "interactionPhase",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/interactionphase"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/isCompatibleWithResponsiveScrolling": {
+  "abstract" : [
+    {
+      "text" : "Whether content may follow the fingers while the main actor is busy.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isCompatibleWithResponsiveScrolling"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/isCompatibleWithResponsiveScrolling",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isCompatibleWithResponsiveScrolling",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/iscompatiblewithresponsivescrolling"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/isScrollEnabled": {
+  "abstract" : [
+    {
+      "text" : "Whether the user can scroll the content by pointer, touch, touchpad,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "wheel, or the indicators. Programmatic scrolling is unaffected, as with",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "UIScrollView.isScrollEnabled",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isScrollEnabled"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/isScrollEnabled",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isScrollEnabled",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/isscrollenabled"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/layout()": {
+  "abstract" : [
+    {
+      "text" : "Positions subviews. Changes to observable values read here request layout.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layout"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/layout()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layout()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/layout()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/lineScrollDistance": {
+  "abstract" : [
+    {
+      "text" : "How far one wheel notch scrolls. Continuous devices report their own",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "deltas and bypass this.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "lineScrollDistance"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/lineScrollDistance",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "lineScrollDistance",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/linescrolldistance"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/maximumOffset": {
+  "abstract" : [
+    {
+      "text" : "The largest offset: where the document’s far edges, plus the trailing",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and bottom content insets, meet the visible area’s.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "maximumOffset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/maximumOffset",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "maximumOffset",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/maximumoffset"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/minimumOffset": {
+  "abstract" : [
+    {
+      "text" : "The smallest offset: the negated leading and top content insets.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "minimumOffset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/minimumOffset",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "minimumOffset",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/minimumoffset"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/onInteractionPhaseChange": {
+  "abstract" : [
+    {
+      "text" : "Called after ",
+      "type" : "text"
+    },
+    {
+      "code" : "interactionPhase",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " changes, with the phase it left.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onInteractionPhaseChange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI22ScrollInteractionPhaseO",
+      "text" : "ScrollInteractionPhase"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/onInteractionPhaseChange",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onInteractionPhaseChange",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/oninteractionphasechange"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/onScroll": {
+  "abstract" : [
+    {
+      "text" : "Called after the scroll position changes, whatever moved it: once per",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "frame while content moves, and with the offset it rests at.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onScroll"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/onScroll",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onScroll",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/onscroll"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/overscroll": {
+  "abstract" : [
+    {
+      "text" : "How far the content lies past its edges: negative past the top or left,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "positive past the bottom or right, and zero inside them. ",
+      "type" : "text"
+    },
+    {
+      "code" : "onScroll",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "reports each change, so pull to refresh reads it there.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "overscroll"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/overscroll",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "overscroll",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/overscroll"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/panGestureRecognizer": {
+  "abstract" : [
+    {
+      "text" : "The recognizer that scrolls as a finger or a pointer drags the content.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Another recognizer can require it to fail, or wait for it. Corresponds",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "to ",
+      "type" : "text"
+    },
+    {
+      "code" : "UIScrollView.panGestureRecognizer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "panGestureRecognizer"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI20PanGestureRecognizerC",
+      "text" : "PanGestureRecognizer"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/panGestureRecognizer",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "panGestureRecognizer",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/pangesturerecognizer"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/restingOffset": {
+  "abstract" : [
+    {
+      "text" : "Chooses where the content comes to rest after a drag or a wheel step,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "as ",
+      "type" : "text"
+    },
+    {
+      "code" : "UIScrollViewDelegate",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "scrollViewWillEndDragging",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " does: given the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "offset the content would naturally stop at and the release velocity in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "points per second, return the offset to settle at instead. Paging and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "snap points are built on it. The result is clamped to the scrollable",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "range. When ",
+      "type" : "text"
+    },
+    {
+      "code" : "nil",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", or when it returns the proposal, content moves as it",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "naturally would.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "restingOffset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/restingOffset",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "restingOffset",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/restingoffset"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/restingTarget": {
+  "abstract" : [
+    {
+      "text" : "Where the content is coming to rest while ",
+      "type" : "text"
+    },
+    {
+      "code" : "interactionPhase",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : ".decelerating",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " or ",
+      "type" : "text"
+    },
+    {
+      "code" : ".animating",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; ",
+      "type" : "text"
+    },
+    {
+      "code" : "nil",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " otherwise. It is set before the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "phase changes, so ",
+      "type" : "text"
+    },
+    {
+      "code" : "onInteractionPhaseChange",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " can read it.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "restingTarget"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/restingTarget",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "restingTarget",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/restingtarget"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/retainedHierarchyWillDetach()": {
+  "abstract" : [
+    {
+      "text" : "End direct and animated interaction before the same view can be reused.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "retainedHierarchyWillDetach"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/retainedHierarchyWillDetach()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "retainedHierarchyWillDetach()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/retainedhierarchywilldetach()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/scrollToVisible(_:)": {
+  "abstract" : [
+    {
+      "text" : "Scroll the minimum distance needed to reveal a document-space rectangle.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollToVisible"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/scrollToVisible(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollToVisible(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/scrolltovisible(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/scrollVelocity": {
+  "abstract" : [
+    {
+      "text" : "How fast the content moves, in points per second of offset.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollVelocity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/scrollVelocity",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollVelocity",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/scrollvelocity"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/scrollableAxes": {
+  "abstract" : [
+    {
+      "text" : "Axes on which content may move. Indicators are presentation policy;",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "this value is the independent interaction and programmatic-scrolling",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "policy.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollableAxes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16ScrollIndicatorsV",
+      "text" : "ScrollIndicators"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/scrollableAxes",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollableAxes",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/scrollableaxes"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/setContentOffset(_:animated:)": {
+  "abstract" : [
+    {
+      "text" : "Moves the content to ",
+      "type" : "text"
+    },
+    {
+      "code" : "offset",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", clamped to the scrollable range. An",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "animated move eases to it in the ",
+      "type" : "text"
+    },
+    {
+      "code" : ".animating",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " phase and carries on from",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "one in progress; a drag or a wheel stops it.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setContentOffset"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "animated"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/setContentOffset(_:animated:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setContentOffset(_:animated:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/setcontentoffset(_:animated:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/verticalIndicatorRect()": {
+  "abstract" : [
+    {
+      "text" : "The vertical thumb in this scroll view’s coordinates.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "verticalIndicatorRect"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/verticalIndicatorRect()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "verticalIndicatorRect()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/verticalindicatorrect()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/verticalScrollElasticity": {
+  "abstract" : [
+    {
+      "text" : "Whether fingers may pull content past its top and bottom edges. A wheel",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "with detents always stops there.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "verticalScrollElasticity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16ScrollElasticityO",
+      "text" : "ScrollElasticity"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/verticalScrollElasticity",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "verticalScrollElasticity",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/verticalscrollelasticity"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView/verticalScrollIndicator": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "verticalScrollIndicator"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI15ScrollIndicatorC",
+      "text" : "ScrollIndicator"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView\/verticalScrollIndicator",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "verticalScrollIndicator",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview\/verticalscrollindicator"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/View": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/View",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "View",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/view"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView": {
+  "abstract" : [
+    {
+      "text" : "A row-major virtualized grid sharing list snapshot, revision, selection,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "focus, measurement, and retained recycling contracts.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "VirtualGridView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "VirtualGridView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "VirtualGridView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview"
+}
+}
+}

@@ -1,0 +1,286 @@
+{
+  "abstract" : [
+    {
+      "text" : "Try preferences in order, followed by the remaining packaged paths.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp",
+        "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsRequest"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsRequest\/automatic(preferences:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:10NucleusApp22WindowsGraphicsRequestO9automaticyACSayAA0cD4PathOG_tcACmF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "case"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "automatic"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "preferences"
+      },
+      {
+        "kind" : "text",
+        "text" : ": ["
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:10NucleusApp19WindowsGraphicsPathO",
+        "text" : "WindowsGraphicsPath"
+      },
+      {
+        "kind" : "text",
+        "text" : "])"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusApp"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Case",
+    "symbolKind" : "case",
+    "title" : "WindowsGraphicsRequest.automatic(preferences:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Windows"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "case"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "automatic"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "preferences"
+            },
+            {
+              "kind" : "text",
+              "text" : ": ["
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsPath",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:10NucleusApp19WindowsGraphicsPathO",
+              "text" : "WindowsGraphicsPath"
+            },
+            {
+              "kind" : "text",
+              "text" : "] = [])"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusapp\/windowsgraphicsrequest\/automatic(preferences:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusApp",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/WindowsGraphicsPath": {
+  "abstract" : [
+    {
+      "text" : "The graphics API an application’s windows draw and present through,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "chosen once for the life of its process.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "WindowsGraphicsPath"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsPath",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "WindowsGraphicsPath"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "WindowsGraphicsPath",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/windowsgraphicspath"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/WindowsGraphicsRequest": {
+  "abstract" : [
+    {
+      "text" : "A required path never falls back. Preferences reorder only the paths",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "shipped by the product.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "WindowsGraphicsRequest"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsRequest",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "WindowsGraphicsRequest"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "WindowsGraphicsRequest",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/windowsgraphicsrequest"
+},
+"doc://org.nucleus-os.NucleusApp/documentation/NucleusApp/WindowsGraphicsRequest/automatic(preferences:)": {
+  "abstract" : [
+    {
+      "text" : "Try preferences in order, followed by the remaining packaged paths.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "automatic"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "preferences"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10NucleusApp19WindowsGraphicsPathO",
+      "text" : "WindowsGraphicsPath"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusApp\/documentation\/NucleusApp\/WindowsGraphicsRequest\/automatic(preferences:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "WindowsGraphicsRequest.automatic(preferences:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusapp\/windowsgraphicsrequest\/automatic(preferences:)"
+}
+}
+}

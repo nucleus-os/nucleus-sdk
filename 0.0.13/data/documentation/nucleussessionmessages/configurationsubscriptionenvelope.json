@@ -1,0 +1,611 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:22NucleusSessionMessages33ConfigurationSubscriptionEnvelopeV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ConfigurationSubscriptionEnvelope"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusSessionMessages"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ConfigurationSubscriptionEnvelope"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "ConfigurationSubscriptionEnvelope"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ConfigurationSubscriptionEnvelope"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "kind" : "genericParameter",
+              "text" : "Payload"
+            },
+            {
+              "kind" : "text",
+              "text" : "> "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "where"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Payload"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Se",
+              "text" : "Decodable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Payload"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SE",
+              "text" : "Encodable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Payload"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SQ",
+              "text" : "Equatable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Payload"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s8SendableP",
+              "text" : "Sendable"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/Se",
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/SE",
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/SQ",
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Operators",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/==(_:_:)"
+      ],
+      "title" : "Operators"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/init(from:)",
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/init(protocolVersion:payload:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/payload",
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/protocolVersion"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/encode(to:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleussessionmessages\/configurationsubscriptionenvelope"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusSessionMessages/SE": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/SE",
+  "title" : "Swift.Encodable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/SQ": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/Se": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusSessionMessages",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages/ConfigurationSubscriptionEnvelope": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ConfigurationSubscriptionEnvelope"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ConfigurationSubscriptionEnvelope"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ConfigurationSubscriptionEnvelope",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages\/configurationsubscriptionenvelope"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages/ConfigurationSubscriptionEnvelope/==(_:_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "=="
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:22NucleusSessionMessages33ConfigurationSubscriptionEnvelopeV",
+      "text" : "ConfigurationSubscriptionEnvelope"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Payload"
+    },
+    {
+      "kind" : "text",
+      "text" : ">, "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:22NucleusSessionMessages33ConfigurationSubscriptionEnvelopeV",
+      "text" : "ConfigurationSubscriptionEnvelope"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Payload"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/==(_:_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "==(_:_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages\/configurationsubscriptionenvelope\/==(_:_:)"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages/ConfigurationSubscriptionEnvelope/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages\/configurationsubscriptionenvelope\/equatable-implementations"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages/ConfigurationSubscriptionEnvelope/encode(to:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "encode"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7EncoderP",
+      "text" : "Encoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/encode(to:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "encode(to:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages\/configurationsubscriptionenvelope\/encode(to:)"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages/ConfigurationSubscriptionEnvelope/init(from:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s7DecoderP",
+      "text" : "Decoder"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/init(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages\/configurationsubscriptionenvelope\/init(from:)"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages/ConfigurationSubscriptionEnvelope/init(protocolVersion:payload:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "protocolVersion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt16V",
+      "text" : "UInt16"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "payload"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Payload"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/init(protocolVersion:payload:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(protocolVersion:payload:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages\/configurationsubscriptionenvelope\/init(protocolversion:payload:)"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages/ConfigurationSubscriptionEnvelope/payload": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "payload"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Payload"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/payload",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "payload",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages\/configurationsubscriptionenvelope\/payload"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages/ConfigurationSubscriptionEnvelope/protocolVersion": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "protocolVersion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt16V",
+      "text" : "UInt16"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/ConfigurationSubscriptionEnvelope\/protocolVersion",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "protocolVersion",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages\/configurationsubscriptionenvelope\/protocolversion"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

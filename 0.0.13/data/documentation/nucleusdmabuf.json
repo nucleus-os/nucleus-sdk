@@ -1,0 +1,217 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "NucleusDmaBuf",
+    "modules" : [
+      {
+        "name" : "NucleusDmaBuf"
+      }
+    ],
+    "role" : "collection",
+    "roleHeading" : "Framework",
+    "symbolKind" : "module",
+    "title" : "NucleusDmaBuf"
+  },
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Structures",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufFormat",
+        "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufImageFrame",
+        "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufImagePlane",
+        "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufTarget"
+      ],
+      "title" : "Structures"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusdmabuf"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusDmaBuf/documentation/NucleusDmaBuf": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusDmaBuf",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusdmabuf"
+},
+"doc://org.nucleus-os.NucleusDmaBuf/documentation/NucleusDmaBuf/DmaBufFormat": {
+  "abstract" : [
+    {
+      "text" : "A DRM format and the layout modifier a buffer is allocated with.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufFormat"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufFormat",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufFormat"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufFormat",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusdmabuf\/dmabufformat"
+},
+"doc://org.nucleus-os.NucleusDmaBuf/documentation/NucleusDmaBuf/DmaBufImageFrame": {
+  "abstract" : [
+    {
+      "text" : "One frame a producer hands to an ",
+      "type" : "text"
+    },
+    {
+      "code" : "ExternalImageView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufImageFrame"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufImageFrame",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufImageFrame"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufImageFrame",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusdmabuf\/dmabufimageframe"
+},
+"doc://org.nucleus-os.NucleusDmaBuf/documentation/NucleusDmaBuf/DmaBufImagePlane": {
+  "abstract" : [
+    {
+      "text" : "One memory plane of a DMA-BUF frame.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufImagePlane"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufImagePlane",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufImagePlane"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufImagePlane",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusdmabuf\/dmabufimageplane"
+},
+"doc://org.nucleus-os.NucleusDmaBuf/documentation/NucleusDmaBuf/DmaBufTarget": {
+  "abstract" : [
+    {
+      "text" : "Where a producer allocates frames the renderer can import.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufTarget"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufTarget",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufTarget"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufTarget",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusdmabuf\/dmabuftarget"
+}
+}
+}

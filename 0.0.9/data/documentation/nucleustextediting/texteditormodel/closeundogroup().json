@@ -1,0 +1,218 @@
+{
+  "abstract" : [
+    {
+      "text" : "End the current coalescing run, so the next edit starts a fresh undo",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "step. Called on caret moves and by a field losing focus.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing",
+        "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/closeUndoGroup()"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:18NucleusTextEditing0B11EditorModelV14closeUndoGroupyyF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "closeUndoGroup"
+      },
+      {
+        "kind" : "text",
+        "text" : "()"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusTextEditing"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "closeUndoGroup()"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "mutating"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "closeUndoGroup"
+            },
+            {
+              "kind" : "text",
+              "text" : "()"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleustextediting\/texteditormodel\/closeundogroup()"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusTextEditing",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel": {
+  "abstract" : [
+    {
+      "text" : "The editing model behind ",
+      "type" : "text"
+    },
+    {
+      "code" : "TextField",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ": text, selection, composition, and undo.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextEditorModel"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextEditorModel"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextEditorModel",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel"
+},
+"doc://org.nucleus-os.NucleusTextEditing/documentation/NucleusTextEditing/TextEditorModel/closeUndoGroup()": {
+  "abstract" : [
+    {
+      "text" : "End the current coalescing run, so the next edit starts a fresh undo",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "step. Called on caret moves and by a field losing focus.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "closeUndoGroup"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusTextEditing\/documentation\/NucleusTextEditing\/TextEditorModel\/closeUndoGroup()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "closeUndoGroup()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleustextediting\/texteditormodel\/closeundogroup()"
+}
+}
+}

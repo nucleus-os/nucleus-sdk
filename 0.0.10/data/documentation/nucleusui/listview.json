@@ -1,0 +1,2612 @@
+{
+  "abstract" : [
+    {
+      "text" : "A vertically scrolling, stable-identity virtualized collection.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI8ListViewC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ListView"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ListView"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "ListView"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ListView"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Only rows in the prepared part of the document are materialized.",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "Snapshot identity, not index, owns a retained row while it remains visible",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "across insertions, removals, and moves.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    },
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Accessible"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/init()"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/acceptsFirstResponder",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/accessibilityItemProperties",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/configureRow",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/configureSectionHeader",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/contentHeight",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/environmentDependencies",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/floatsSectionHeaders",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/focusedItemID",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/itemSearchText",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/makeRow",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/makeSectionHeader",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/materializedRowCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/measureRow",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/measurementCacheEntryCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/onActivateItem",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/onSelectionChange",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/reordering",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/reusePoolCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rowCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rowHeight",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/sectionHeaderHeight",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/selectedItemIDs",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/selectionMode",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/snapshot",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/snapshotGeneration",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/updateRowState"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/applySnapshot(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/environmentDidChange(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/handleEvent(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/headerView(forSection:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/height(forRow:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/hitTest(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/invalidateRowHeights()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/layout()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/offset(forRow:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rect(forHeaderOfSection:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/reloadVisibleRows()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rowIndex(at:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rowView(at:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rowView(forItemID:)-44md7",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rowView(forItemID:)-6aa5b",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/scrollRowToVisible(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/scrollSelectionToVisible()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/selectItem(id:extendingSelection:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/setSelectedItemIDs(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/viewDidChangeBackingScaleFactor()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/visibleRowRange()"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/listview"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Accessible": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Accessible",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Accessible",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/accessible"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView": {
+  "abstract" : [
+    {
+      "text" : "A vertically scrolling, stable-identity virtualized collection.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ListView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ListView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ListView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/acceptsFirstResponder": {
+  "abstract" : [
+    {
+      "text" : "Whether this responder will accept keyboard focus. Corresponds to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSResponder.acceptsFirstResponder",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; ",
+      "type" : "text"
+    },
+    {
+      "code" : "false",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " by default, so a plain view",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "is not focusable until it opts in.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "acceptsFirstResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/acceptsFirstResponder",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "acceptsFirstResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/acceptsfirstresponder"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/accessibilityItemProperties": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "accessibilityItemProperties"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI23AccessibilityPropertiesV",
+      "text" : "AccessibilityProperties"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/accessibilityItemProperties",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "accessibilityItemProperties",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/accessibilityitemproperties"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/applySnapshot(_:)": {
+  "abstract" : [
+    {
+      "text" : "Apply one validated state. Duplicate identity is rejected when the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "snapshot is constructed, before it can corrupt view or selection maps.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "applySnapshot"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18CollectionSnapshotV",
+      "text" : "CollectionSnapshot"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/applySnapshot(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "applySnapshot(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/applysnapshot(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/configureRow": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "configureRow"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/configureRow",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "configureRow",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/configurerow"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/configureSectionHeader": {
+  "abstract" : [
+    {
+      "text" : "Fills in a header, with the section and its position.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "configureSectionHeader"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI17CollectionSectionV",
+      "text" : "CollectionSection"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/configureSectionHeader",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "configureSectionHeader",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/configuresectionheader"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/contentHeight": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contentHeight"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/contentHeight",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contentHeight",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/contentheight"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/environmentDependencies": {
+  "abstract" : [
+    {
+      "text" : "Environment domains this view consumes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "environmentDependencies"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI20UIEnvironmentChangesV",
+      "text" : "UIEnvironmentChanges"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/environmentDependencies",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "environmentDependencies",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/environmentdependencies"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/environmentDidChange(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "environmentDidChange"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI20UIEnvironmentChangesV",
+      "text" : "UIEnvironmentChanges"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/environmentDidChange(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "environmentDidChange(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/environmentdidchange(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/floatsSectionHeaders": {
+  "abstract" : [
+    {
+      "text" : "Whether the header of the section at the top stays there until the next",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "one pushes it away, as in a plain ",
+      "type" : "text"
+    },
+    {
+      "code" : "UITableView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". The renderer holds it",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "in place, so it never lags behind the rows.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "floatsSectionHeaders"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/floatsSectionHeaders",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "floatsSectionHeaders",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/floatssectionheaders"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/focusedItemID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "focusedItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/focusedItemID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "focusedItemID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/focuseditemid"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/handleEvent(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "handleEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI13EventHandlingO",
+      "text" : "EventHandling"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/handleEvent(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "handleEvent(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/handleevent(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/headerView(forSection:)": {
+  "abstract" : [
+    {
+      "text" : "The header view of a section, while it exists.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "headerView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forSection"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/headerView(forSection:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "headerView(forSection:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/headerview(forsection:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/height(forRow:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forRow"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/height(forRow:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "height(forRow:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/height(forrow:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/hitTest(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hitTest"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/hitTest(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hitTest(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/hittest(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/init()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/init()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/init()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/invalidateRowHeights()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidateRowHeights"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/invalidateRowHeights()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "invalidateRowHeights()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/invalidaterowheights()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/itemSearchText": {
+  "abstract" : [
+    {
+      "text" : "Text used only for keyboard type-ahead. Content configuration remains",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "independent from navigation metadata.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "itemSearchText"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/itemSearchText",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "itemSearchText",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/itemsearchtext"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/layout()": {
+  "abstract" : [
+    {
+      "text" : "Positions subviews. Changes to observable values read here request layout.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layout"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/layout()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layout()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/layout()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/makeRow": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeRow"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/makeRow",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeRow",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/makerow"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/makeSectionHeader": {
+  "abstract" : [
+    {
+      "text" : "Makes the view of a section’s header. Give it ",
+      "type" : "text"
+    },
+    {
+      "code" : ".heading",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " as its",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "accessibility role. Headers are reused like rows, and like them leave",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the pointer to the list, except over a ",
+      "type" : "text"
+    },
+    {
+      "code" : "Control",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeSectionHeader"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/makeSectionHeader",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeSectionHeader",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/makesectionheader"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/materializedRowCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "materializedRowCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/materializedRowCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "materializedRowCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/materializedrowcount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/measureRow": {
+  "abstract" : [
+    {
+      "text" : "Measures an item under the row’s current width constraint. ",
+      "type" : "text"
+    },
+    {
+      "code" : "nil",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "selects the allocation-free uniform-height path.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "measureRow"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/measureRow",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "measureRow",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/measurerow"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/measurementCacheEntryCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "measurementCacheEntryCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/measurementCacheEntryCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "measurementCacheEntryCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/measurementcacheentrycount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/offset(forRow:)": {
+  "abstract" : [
+    {
+      "text" : "Where a row begins in the document, below the headers of its section",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and those before.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "offset"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forRow"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/offset(forRow:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "offset(forRow:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/offset(forrow:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/onActivateItem": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onActivateItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/onActivateItem",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onActivateItem",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/onactivateitem"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/onSelectionChange": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onSelectionChange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/onSelectionChange",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onSelectionChange",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/onselectionchange"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/rect(forHeaderOfSection:)": {
+  "abstract" : [
+    {
+      "text" : "The part of the document a section’s header is in, or nil when it has",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "no such section.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rect"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forHeaderOfSection"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rect(forHeaderOfSection:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rect(forHeaderOfSection:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/rect(forheaderofsection:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/reloadVisibleRows()": {
+  "abstract" : [
+    {
+      "text" : "Explicitly reconfigure materialized rows and headers without changing",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "revisions.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reloadVisibleRows"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/reloadVisibleRows()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reloadVisibleRows()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/reloadvisiblerows()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/reordering": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reordering"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI33CollectionReorderingConfigurationV",
+      "text" : "CollectionReorderingConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/reordering",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reordering",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/reordering"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/reusePoolCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reusePoolCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/reusePoolCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reusePoolCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/reusepoolcount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/rowCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rowCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rowCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rowCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/rowcount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/rowHeight": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rowHeight"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rowHeight",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rowHeight",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/rowheight"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/rowIndex(at:)": {
+  "abstract" : [
+    {
+      "text" : "The row shown at a point of the list, or nil over a section’s header.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rowIndex"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rowIndex(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rowIndex(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/rowindex(at:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/rowView(at:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rowView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rowView(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rowView(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/rowview(at:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/rowView(forItemID:)-44md7": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rowView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "some"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SH",
+      "text" : "Hashable"
+    },
+    {
+      "kind" : "text",
+      "text" : " & "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s8SendableP",
+      "text" : "Sendable"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rowView(forItemID:)-44md7",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rowView(forItemID:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/rowview(foritemid:)-44md7"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/rowView(forItemID:)-6aa5b": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rowView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/rowView(forItemID:)-6aa5b",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rowView(forItemID:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/rowview(foritemid:)-6aa5b"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/scrollRowToVisible(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollRowToVisible"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/scrollRowToVisible(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollRowToVisible(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/scrollrowtovisible(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/scrollSelectionToVisible()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollSelectionToVisible"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/scrollSelectionToVisible()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollSelectionToVisible()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/scrollselectiontovisible()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/sectionHeaderHeight": {
+  "abstract" : [
+    {
+      "text" : "The height of every section’s header.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "sectionHeaderHeight"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/sectionHeaderHeight",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "sectionHeaderHeight",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/sectionheaderheight"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/selectItem(id:extendingSelection:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectItem"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "extendingSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/selectItem(id:extendingSelection:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectItem(id:extendingSelection:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/selectitem(id:extendingselection:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/selectedItemIDs": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectedItemIDs"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/selectedItemIDs",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectedItemIDs",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/selecteditemids"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/selectionMode": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectionMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI23CollectionSelectionModeO",
+      "text" : "CollectionSelectionMode"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/selectionMode",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectionMode",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/selectionmode"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/setSelectedItemIDs(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setSelectedItemIDs"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/setSelectedItemIDs(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setSelectedItemIDs(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/setselecteditemids(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/snapshot": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "snapshot"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18CollectionSnapshotV",
+      "text" : "CollectionSnapshot"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/snapshot",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "snapshot",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/snapshot"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/snapshotGeneration": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "snapshotGeneration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/snapshotGeneration",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "snapshotGeneration",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/snapshotgeneration"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/updateRowState": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "updateRowState"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI19CollectionItemStateV",
+      "text" : "CollectionItemState"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/updateRowState",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "updateRowState",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/updaterowstate"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/viewDidChangeBackingScaleFactor()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "viewDidChangeBackingScaleFactor"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/viewDidChangeBackingScaleFactor()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "viewDidChangeBackingScaleFactor()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/viewdidchangebackingscalefactor()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ListView/visibleRowRange()": {
+  "abstract" : [
+    {
+      "text" : "The rows at least partly on screen.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "visibleRowRange"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ListView\/visibleRowRange()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "visibleRowRange()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/listview\/visiblerowrange()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView": {
+  "abstract" : [
+    {
+      "text" : "A scrolling container: a clip view, a document view, and retained indicators.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ScrollView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ScrollView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ScrollView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview"
+}
+}
+}

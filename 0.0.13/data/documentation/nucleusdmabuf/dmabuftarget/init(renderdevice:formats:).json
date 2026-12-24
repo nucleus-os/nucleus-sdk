@@ -1,0 +1,288 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf",
+        "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufTarget"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufTarget\/init(renderDevice:formats:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:13NucleusDmaBuf0bC6TargetV12renderDevice7formatsACs6UInt64V_SayAA0bC6FormatVGtcfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "renderDevice"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s6UInt64V",
+        "text" : "UInt64"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "formats"
+      },
+      {
+        "kind" : "text",
+        "text" : ": ["
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:13NucleusDmaBuf0bC6FormatV",
+        "text" : "DmaBufFormat"
+      },
+      {
+        "kind" : "text",
+        "text" : "])"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusDmaBuf"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(renderDevice:formats:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "renderDevice"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s6UInt64V",
+              "text" : "UInt64"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "formats"
+            },
+            {
+              "kind" : "text",
+              "text" : ": ["
+            },
+            {
+              "identifier" : "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufFormat",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:13NucleusDmaBuf0bC6FormatV",
+              "text" : "DmaBufFormat"
+            },
+            {
+              "kind" : "text",
+              "text" : "])"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusdmabuf\/dmabuftarget\/init(renderdevice:formats:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusDmaBuf/documentation/NucleusDmaBuf": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusDmaBuf",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusdmabuf"
+},
+"doc://org.nucleus-os.NucleusDmaBuf/documentation/NucleusDmaBuf/DmaBufFormat": {
+  "abstract" : [
+    {
+      "text" : "A DRM format and the layout modifier a buffer is allocated with.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufFormat"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufFormat",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufFormat"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufFormat",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusdmabuf\/dmabufformat"
+},
+"doc://org.nucleus-os.NucleusDmaBuf/documentation/NucleusDmaBuf/DmaBufTarget": {
+  "abstract" : [
+    {
+      "text" : "Where a producer allocates frames the renderer can import.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufTarget"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufTarget",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufTarget"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufTarget",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusdmabuf\/dmabuftarget"
+},
+"doc://org.nucleus-os.NucleusDmaBuf/documentation/NucleusDmaBuf/DmaBufTarget/init(renderDevice:formats:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "renderDevice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "formats"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:13NucleusDmaBuf0bC6FormatV",
+      "text" : "DmaBufFormat"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusDmaBuf\/documentation\/NucleusDmaBuf\/DmaBufTarget\/init(renderDevice:formats:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(renderDevice:formats:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusdmabuf\/dmabuftarget\/init(renderdevice:formats:)"
+}
+}
+}

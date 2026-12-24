@@ -1,0 +1,255 @@
+{
+  "abstract" : [
+    {
+      "text" : "Receives frame demand produced by asynchronous renderer work.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusRendering\/documentation\/NucleusRendering"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusRendering\/documentation\/NucleusRendering\/AsyncRenderWakeSink"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:16NucleusRendering19AsyncRenderWakeSinkP",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "protocol"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "AsyncRenderWakeSink"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusRendering"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "AsyncRenderWakeSink"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Protocol",
+    "symbolKind" : "protocol",
+    "title" : "AsyncRenderWakeSink"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "protocol"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "AsyncRenderWakeSink"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s8SendableP",
+              "text" : "Sendable"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Implementations are owned by the platform host and must be safe to call",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "from a renderer pthread. They wake the host event loop without entering",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "main-actor render state directly.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusRendering\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusRendering\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusRendering\/documentation\/NucleusRendering\/AsyncRenderWakeSink\/signalRenderWork()"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusrendering\/asyncrenderwakesink"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusRendering/documentation/NucleusRendering": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusRendering\/documentation\/NucleusRendering",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusRendering",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusrendering"
+},
+"doc://org.nucleus-os.NucleusRendering/documentation/NucleusRendering/AsyncRenderWakeSink": {
+  "abstract" : [
+    {
+      "text" : "Receives frame demand produced by asynchronous renderer work.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AsyncRenderWakeSink"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusRendering\/documentation\/NucleusRendering\/AsyncRenderWakeSink",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AsyncRenderWakeSink"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AsyncRenderWakeSink",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusrendering\/asyncrenderwakesink"
+},
+"doc://org.nucleus-os.NucleusRendering/documentation/NucleusRendering/AsyncRenderWakeSink/signalRenderWork()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "signalRenderWork"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusRendering\/documentation\/NucleusRendering\/AsyncRenderWakeSink\/signalRenderWork()",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "signalRenderWork()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusrendering\/asyncrenderwakesink\/signalrenderwork()"
+},
+"doc://org.nucleus-os.NucleusRendering/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusRendering\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusRendering/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusRendering\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

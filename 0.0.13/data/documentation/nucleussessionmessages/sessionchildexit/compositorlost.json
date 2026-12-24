@@ -1,0 +1,271 @@
+{
+  "abstract" : [
+    {
+      "text" : "A shell exits with this status when its connection to the compositor",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "closed. The supervisor then waits for the compositor to exit and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "relaunches the compositor, rather than starting a shell against a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "compositor that is gone.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages",
+        "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/SessionChildExit"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/SessionChildExit\/compositorLost"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:22NucleusSessionMessages0B9ChildExitO14compositorLosts5Int32VvpZ",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "static"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "compositorLost"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s5Int32V",
+        "text" : "Int32"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusSessionMessages"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Type Property",
+    "symbolKind" : "property",
+    "title" : "compositorLost"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "static"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "compositorLost"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s5Int32V",
+              "text" : "Int32"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleussessionmessages\/sessionchildexit\/compositorlost"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusSessionMessages",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages/SessionChildExit": {
+  "abstract" : [
+    {
+      "text" : "Exit statuses a session’s children report to its supervisor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SessionChildExit"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/SessionChildExit",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SessionChildExit"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SessionChildExit",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages\/sessionchildexit"
+},
+"doc://org.nucleus-os.NucleusSessionMessages/documentation/NucleusSessionMessages/SessionChildExit/compositorLost": {
+  "abstract" : [
+    {
+      "text" : "A shell exits with this status when its connection to the compositor",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "closed. The supervisor then waits for the compositor to exit and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "relaunches the compositor, rather than starting a shell against a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "compositor that is gone.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "compositorLost"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusSessionMessages\/documentation\/NucleusSessionMessages\/SessionChildExit\/compositorLost",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "compositorLost",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleussessionmessages\/sessionchildexit\/compositorlost"
+}
+}
+}

@@ -1,0 +1,2269 @@
+{
+  "abstract" : [
+    {
+      "text" : "A row-major virtualized grid sharing list snapshot, revision, selection,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "focus, measurement, and retained recycling contracts.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9NucleusUI15VirtualGridViewC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "VirtualGridView"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "VirtualGridView"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "VirtualGridView"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "VirtualGridView"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    },
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Accessible"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/init()"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/acceptsFirstResponder",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/accessibilityItemProperties",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/cellSizing",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/columnGap",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/columns",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/configureCell",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/contentHeight",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/environmentDependencies",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/focusedItemID",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/itemCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/itemSearchText",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/makeCell",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/materializedCellCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/measureCellHeight",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/measurementCacheEntryCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/onActivateItem",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/onSelectionChange",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/reordering",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/resolvedCellSize",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/resolvedColumnCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/reusePoolCount",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/rowGap",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/selectedItemIDs",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/selectionMode",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/snapshot",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/snapshotGeneration",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/updateCellState"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/applySnapshot(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/cellView(at:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/cellView(forItemID:)-21l8m",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/cellView(forItemID:)-8d94y",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/environmentDidChange(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/frameForItem(at:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/handleEvent(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/hitTest(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/itemIndex(at:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/layout()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/reloadVisibleCells()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/scrollItemToVisible(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/scrollSelectionToVisible()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/selectItem(id:extendingSelection:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/setSelectedItemIDs(_:)",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/viewDidChangeBackingScaleFactor()",
+        "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/visibleItemRange()"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleusui\/virtualgridview"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusUI",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/Accessible": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/Accessible",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Accessible",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/accessible"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/ScrollView": {
+  "abstract" : [
+    {
+      "text" : "A scrolling container: a clip view, a document view, and retained indicators.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ScrollView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/ScrollView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ScrollView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ScrollView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/scrollview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView": {
+  "abstract" : [
+    {
+      "text" : "A row-major virtualized grid sharing list snapshot, revision, selection,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "focus, measurement, and retained recycling contracts.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "VirtualGridView"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "VirtualGridView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "VirtualGridView",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/acceptsFirstResponder": {
+  "abstract" : [
+    {
+      "text" : "Whether this responder will accept keyboard focus. Corresponds to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSResponder.acceptsFirstResponder",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; ",
+      "type" : "text"
+    },
+    {
+      "code" : "false",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " by default, so a plain view",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "is not focusable until it opts in.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "acceptsFirstResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/acceptsFirstResponder",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "acceptsFirstResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/acceptsfirstresponder"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/accessibilityItemProperties": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "accessibilityItemProperties"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI23AccessibilityPropertiesV",
+      "text" : "AccessibilityProperties"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/accessibilityItemProperties",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "accessibilityItemProperties",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/accessibilityitemproperties"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/applySnapshot(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "applySnapshot"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18CollectionSnapshotV",
+      "text" : "CollectionSnapshot"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/applySnapshot(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "applySnapshot(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/applysnapshot(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/cellSizing": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cellSizing"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI21VirtualGridCellSizingO",
+      "text" : "VirtualGridCellSizing"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/cellSizing",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cellSizing",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/cellsizing"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/cellView(at:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cellView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/cellView(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cellView(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/cellview(at:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/cellView(forItemID:)-21l8m": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cellView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/cellView(forItemID:)-21l8m",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cellView(forItemID:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/cellview(foritemid:)-21l8m"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/cellView(forItemID:)-8d94y": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cellView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "some"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SH",
+      "text" : "Hashable"
+    },
+    {
+      "kind" : "text",
+      "text" : " & "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s8SendableP",
+      "text" : "Sendable"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/cellView(forItemID:)-8d94y",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cellView(forItemID:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/cellview(foritemid:)-8d94y"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/columnGap": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "columnGap"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/columnGap",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "columnGap",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/columngap"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/columns": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "columns"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18VirtualGridColumnsO",
+      "text" : "VirtualGridColumns"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/columns",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "columns",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/columns"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/configureCell": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "configureCell"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/configureCell",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "configureCell",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/configurecell"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/contentHeight": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contentHeight"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/contentHeight",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contentHeight",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/contentheight"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/environmentDependencies": {
+  "abstract" : [
+    {
+      "text" : "Environment domains this view consumes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "environmentDependencies"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI20UIEnvironmentChangesV",
+      "text" : "UIEnvironmentChanges"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/environmentDependencies",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "environmentDependencies",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/environmentdependencies"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/environmentDidChange(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "environmentDidChange"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI20UIEnvironmentChangesV",
+      "text" : "UIEnvironmentChanges"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/environmentDidChange(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "environmentDidChange(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/environmentdidchange(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/focusedItemID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "focusedItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/focusedItemID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "focusedItemID",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/focuseditemid"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/frameForItem(at:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "frameForItem"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/frameForItem(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "frameForItem(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/frameforitem(at:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/handleEvent(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "handleEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI13EventHandlingO",
+      "text" : "EventHandling"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/handleEvent(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "handleEvent(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/handleevent(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/hitTest(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hitTest"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/hitTest(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hitTest(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/hittest(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/init()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/init()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/init()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/itemCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "itemCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/itemCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "itemCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/itemcount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/itemIndex(at:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "itemIndex"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/itemIndex(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "itemIndex(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/itemindex(at:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/itemSearchText": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "itemSearchText"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/itemSearchText",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "itemSearchText",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/itemsearchtext"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/layout()": {
+  "abstract" : [
+    {
+      "text" : "Positions subviews. Changes to observable values read here request layout.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layout"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/layout()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layout()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/layout()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/makeCell": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeCell"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/makeCell",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeCell",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/makecell"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/materializedCellCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "materializedCellCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/materializedCellCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "materializedCellCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/materializedcellcount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/measureCellHeight": {
+  "abstract" : [
+    {
+      "text" : "Measures each cell’s height at the resolved equal-column width. A row",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "advances by its tallest cell; shorter cells keep their own frame.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "measureCellHeight"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/measureCellHeight",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "measureCellHeight",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/measurecellheight"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/measurementCacheEntryCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "measurementCacheEntryCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/measurementCacheEntryCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "measurementCacheEntryCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/measurementcacheentrycount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/onActivateItem": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onActivateItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/onActivateItem",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onActivateItem",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/onactivateitem"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/onSelectionChange": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onSelectionChange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/onSelectionChange",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onSelectionChange",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/onselectionchange"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/reloadVisibleCells()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reloadVisibleCells"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/reloadVisibleCells()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reloadVisibleCells()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/reloadvisiblecells()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/reordering": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reordering"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI33CollectionReorderingConfigurationV",
+      "text" : "CollectionReorderingConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/reordering",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reordering",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/reordering"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/resolvedCellSize": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resolvedCellSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/resolvedCellSize",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resolvedCellSize",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/resolvedcellsize"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/resolvedColumnCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resolvedColumnCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/resolvedColumnCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resolvedColumnCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/resolvedcolumncount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/reusePoolCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reusePoolCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/reusePoolCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reusePoolCount",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/reusepoolcount"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/rowGap": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rowGap"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/rowGap",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rowGap",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/rowgap"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/scrollItemToVisible(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollItemToVisible"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/scrollItemToVisible(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollItemToVisible(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/scrollitemtovisible(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/scrollSelectionToVisible()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollSelectionToVisible"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/scrollSelectionToVisible()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollSelectionToVisible()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/scrollselectiontovisible()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/selectItem(id:extendingSelection:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectItem"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "extendingSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/selectItem(id:extendingSelection:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectItem(id:extendingSelection:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/selectitem(id:extendingselection:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/selectedItemIDs": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectedItemIDs"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/selectedItemIDs",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectedItemIDs",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/selecteditemids"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/selectionMode": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectionMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI23CollectionSelectionModeO",
+      "text" : "CollectionSelectionMode"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/selectionMode",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectionMode",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/selectionmode"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/setSelectedItemIDs(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setSelectedItemIDs"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/setSelectedItemIDs(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setSelectedItemIDs(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/setselecteditemids(_:)"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/snapshot": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "snapshot"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI18CollectionSnapshotV",
+      "text" : "CollectionSnapshot"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/snapshot",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "snapshot",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/snapshot"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/snapshotGeneration": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "snapshotGeneration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/snapshotGeneration",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "snapshotGeneration",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/snapshotgeneration"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/updateCellState": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "updateCellState"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:9NucleusUI19CollectionItemStateV",
+      "text" : "CollectionItemState"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/updateCellState",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "updateCellState",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/updatecellstate"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/viewDidChangeBackingScaleFactor()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "viewDidChangeBackingScaleFactor"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/viewDidChangeBackingScaleFactor()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "viewDidChangeBackingScaleFactor()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/viewdidchangebackingscalefactor()"
+},
+"doc://org.nucleus-os.NucleusUI/documentation/NucleusUI/VirtualGridView/visibleItemRange()": {
+  "abstract" : [
+    {
+      "text" : "The items in rows at least partly on screen.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "visibleItemRange"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusUI\/documentation\/NucleusUI\/VirtualGridView\/visibleItemRange()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "visibleItemRange()",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleusui\/virtualgridview\/visibleitemrange()"
+}
+}
+}

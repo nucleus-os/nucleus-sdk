@@ -1,0 +1,926 @@
+{
+  "abstract" : [
+    {
+      "text" : "The public Linux desktop host boundary.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:23NucleusWindowClientHost0a7DesktopD0C",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "NucleusDesktopHost"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "NucleusWindowClientHost"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "NucleusDesktopHost"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "NucleusDesktopHost"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "NucleusDesktopHost"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "This object owns one process-local Wayland connection, Linux reactor,",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "retained scene store, application host bundle, text system, and renderer.",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "Product frameworks compose policy and views around this host; they do not",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "construct client protocol or presentation implementations themselves.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/s8SendableP",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/init(configuration:asyncRenderWakeSink:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/capabilities",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/onLifecycleEvent"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/capability(for:)",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/createPopup(parent:configuration:)",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/createSubsurface(parent:configuration:)-2bzq3",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/createSubsurface(parent:configuration:)-4cgbs",
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/createWindow(configuration:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/runMainLoop(_:)"
+      ],
+      "title" : "Type Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "NucleusWindowClientHost",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost": {
+  "abstract" : [
+    {
+      "text" : "The public Linux desktop host boundary.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopHost"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "NucleusDesktopHost"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "NucleusDesktopHost",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost/capabilities": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "capabilities"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0A21DesktopCapabilityKindO",
+      "text" : "NucleusDesktopCapabilityKind"
+    },
+    {
+      "kind" : "text",
+      "text" : " : "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0A17DesktopCapabilityC",
+      "text" : "NucleusDesktopCapability"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/capabilities",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "capabilities",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/capabilities"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost/capability(for:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "capability"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "for"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0A21DesktopCapabilityKindO",
+      "text" : "NucleusDesktopCapabilityKind"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0A17DesktopCapabilityC",
+      "text" : "NucleusDesktopCapability"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/capability(for:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "capability(for:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/capability(for:)"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost/createPopup(parent:configuration:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createPopup"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "parent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26NucleusWindowClientWayland0a7DesktopB0C",
+      "text" : "NucleusDesktopWindow"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0A25DesktopPopupConfigurationV",
+      "text" : "NucleusDesktopPopupConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "NucleusDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26NucleusWindowClientWayland0A12DesktopPopupC",
+      "text" : "NucleusDesktopPopup"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/createPopup(parent:configuration:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createPopup(parent:configuration:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/createpopup(parent:configuration:)"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost/createSubsurface(parent:configuration:)-2bzq3": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createSubsurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "parent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26NucleusWindowClientWayland0a7DesktopB0C",
+      "text" : "NucleusDesktopWindow"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0A30DesktopSubsurfaceConfigurationV",
+      "text" : "NucleusDesktopSubsurfaceConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "NucleusDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26NucleusWindowClientWayland0A17DesktopSubsurfaceC",
+      "text" : "NucleusDesktopSubsurface"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/createSubsurface(parent:configuration:)-2bzq3",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createSubsurface(parent:configuration:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/createsubsurface(parent:configuration:)-2bzq3"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost/createSubsurface(parent:configuration:)-4cgbs": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createSubsurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "parent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26NucleusWindowClientWayland0A17DesktopSubsurfaceC",
+      "text" : "NucleusDesktopSubsurface"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0A30DesktopSubsurfaceConfigurationV",
+      "text" : "NucleusDesktopSubsurfaceConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "NucleusDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26NucleusWindowClientWayland0A17DesktopSubsurfaceC",
+      "text" : "NucleusDesktopSubsurface"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/createSubsurface(parent:configuration:)-4cgbs",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createSubsurface(parent:configuration:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/createsubsurface(parent:configuration:)-4cgbs"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost/createWindow(configuration:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createWindow"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB13ConfigurationV",
+      "text" : "NucleusDesktopWindowConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "NucleusDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26NucleusWindowClientWayland0a7DesktopB0C",
+      "text" : "NucleusDesktopWindow"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/createWindow(configuration:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createWindow(configuration:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/createwindow(configuration:)"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost/init(configuration:asyncRenderWakeSink:)": {
+  "abstract" : [
+    {
+      "text" : "Connect and await the initial Wayland globals before creating the renderer.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Call from the desktop main loop. Returns nil outside that loop, on",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "cancellation, connection failure, startup timeout or device failure.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "An inherited display descriptor transfers to the host on entry.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:23NucleusWindowClientHost0a7DesktopD13ConfigurationV",
+      "text" : "NucleusDesktopHostConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "asyncRenderWakeSink"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:16NucleusRendering19AsyncRenderWakeSinkP",
+      "text" : "AsyncRenderWakeSink"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/init(configuration:asyncRenderWakeSink:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(configuration:asyncRenderWakeSink:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/init(configuration:asyncrenderwakesink:)"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost/onLifecycleEvent": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onLifecycleEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28NucleusWindowClientContracts0A21DesktopLifecycleEventO",
+      "text" : "NucleusDesktopLifecycleEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/onLifecycleEvent",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onLifecycleEvent",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/onlifecycleevent"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/documentation/NucleusWindowClientHost/NucleusDesktopHost/runMainLoop(_:)": {
+  "abstract" : [
+    {
+      "text" : "Run a standalone desktop process on the main thread. Call this from",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "a synchronous entry point and construct the host inside ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "The process exits with the status returned by ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "runMainLoop"
+    },
+    {
+      "kind" : "text",
+      "text" : "(() "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5NeverO",
+      "text" : "Never"
+    }
+  ],
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/documentation\/NucleusWindowClientHost\/NucleusDesktopHost\/runMainLoop(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "runMainLoop(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/nucleuswindowclienthost\/nucleusdesktophost\/runmainloop(_:)"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://org.nucleus-os.NucleusWindowClientHost/s8SendableP": {
+  "identifier" : "doc:\/\/org.nucleus-os.NucleusWindowClientHost\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}
