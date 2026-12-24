@@ -149,8 +149,16 @@ on Linux x86_64. Keep the native SwiftPM lockfile and run
 `nucleus build --platform web --output site` with a new output directory.
 Use `--archive FILE` for a local copy of the selected download. Serve
 the full site over HTTPS or localhost with `application/wasm` for Wasm.
-The Web target supports Chromium with hardware WebGPU. Use explicit model
-updates because Swift Observation is unavailable in this browser SDK.
+The Web target supports Chromium with hardware WebGPU. On the single
+browser thread, use `import Observation`, `@Observable` and
+`withObservationTracking`. Its callback fires before the first tracked
+write. Schedule the view update after the write and track again when
+reading the new state. Stop updates when the view detaches. SDK 0.0.7
+and earlier require explicit model updates on Web.
+
+Use `import Synchronization` for 32-bit and 64-bit integer atomics on
+the browser thread. Keep state on that thread. The runtime provides
+neither shared memory across workers nor blocking waits.
 
 Use SDK 0.0.2 or later and the [Nucleus CLI](https://github.com/nucleus-os/cli) for Android.
 From a locked Swift package on Linux x86_64, run
@@ -267,6 +275,9 @@ final class RootView: View {
 - On Android, read `uiContext.services.filesDirectory` from a view for the
   app's private files. Handle a missing directory and persist relative
   names, since Android supplies the current path on attachment.
+  For a small Android package, use `FoundationEssentials` when it supplies
+  the required APIs. Import full `Foundation` when needed. The CLI packages
+  the linked runtime dependencies, including ICU for full Foundation.
 - A scene's backing store follows its content: 8-bit sRGB until something draws a color beyond
   sRGB, then half-float extended sRGB. `WindowScene.displayHeadroom` says how far above
   standard white (`1`) the display shows colors now (`current`) and at most (`potential`);
