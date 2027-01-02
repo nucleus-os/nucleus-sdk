@@ -1,0 +1,361 @@
+{
+  "abstract" : [
+    {
+      "text" : "Creates a recognizer that calls ",
+      "type" : "text"
+    },
+    {
+      "code" : "action",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " as its gesture develops.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/PinchGestureRecognizer"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/PinchGestureRecognizer\/init(action:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:11BitmeadowUI22PinchGestureRecognizerC6actionACyAA0dE0CYbScMYccSg_tcfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "action"
+      },
+      {
+        "kind" : "text",
+        "text" : ": (("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:11BitmeadowUI17GestureRecognizerC",
+        "text" : "GestureRecognizer"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s4Voida",
+        "text" : "Void"
+      },
+      {
+        "kind" : "text",
+        "text" : ")?)"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowUI"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(action:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "override"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "action"
+            },
+            {
+              "kind" : "text",
+              "text" : ": (@"
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "attribute",
+              "text" : "@Sendable"
+            },
+            {
+              "kind" : "text",
+              "text" : " ("
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/GestureRecognizer",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:11BitmeadowUI17GestureRecognizerC",
+              "text" : "GestureRecognizer"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s4Voida",
+              "text" : "Void"
+            },
+            {
+              "kind" : "text",
+              "text" : ")? = nil)"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowui\/pinchgesturerecognizer\/init(action:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowUI",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/GestureRecognizer": {
+  "abstract" : [
+    {
+      "text" : "Decides whether the pointer, touch and trackpad input over a view is one",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "particular gesture. Corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "UIGestureRecognizer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GestureRecognizer"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/GestureRecognizer",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GestureRecognizer"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GestureRecognizer",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/gesturerecognizer"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/PinchGestureRecognizer": {
+  "abstract" : [
+    {
+      "text" : "Recognizes two fingers moving apart or together, on a touch screen or a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "trackpad. Continuous. Corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "UIPinchGestureRecognizer",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PinchGestureRecognizer"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/PinchGestureRecognizer",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PinchGestureRecognizer"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PinchGestureRecognizer",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/pinchgesturerecognizer"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/PinchGestureRecognizer/init(action:)": {
+  "abstract" : [
+    {
+      "text" : "Creates a recognizer that calls ",
+      "type" : "text"
+    },
+    {
+      "code" : "action",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " as its gesture develops.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "action"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI17GestureRecognizerC",
+      "text" : "GestureRecognizer"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?)"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/PinchGestureRecognizer\/init(action:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(action:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/pinchgesturerecognizer\/init(action:)"
+}
+}
+}

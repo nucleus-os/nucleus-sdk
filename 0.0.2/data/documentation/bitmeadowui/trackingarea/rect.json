@@ -1,0 +1,357 @@
+{
+  "abstract" : [
+    {
+      "text" : "The tracked region in the owner’s bounds coordinates, or ",
+      "type" : "text"
+    },
+    {
+      "code" : "nil",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " to track",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the whole of the owner’s bounds however it is later resized.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TrackingArea"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TrackingArea\/rect"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:11BitmeadowUI12TrackingAreaC4rect0A8Geometry4RectVSgvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "rect"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:11BitmeadowUI4Recta",
+        "text" : "Rect"
+      },
+      {
+        "kind" : "text",
+        "text" : "?"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowUI"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "rect"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "rect"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Rect",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:11BitmeadowUI4Recta",
+              "text" : "Rect"
+            },
+            {
+              "kind" : "text",
+              "text" : "?"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "discussion",
+          "level" : 2,
+          "text" : "Discussion",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Tracking the whole view is overwhelmingly the common case — a bar widget",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "wants “am I hovered”, not a sub-rectangle — and spelling it as ",
+              "type" : "text"
+            },
+            {
+              "code" : "nil",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "avoids every owner having to re-set a rect from ",
+              "type" : "text"
+            },
+            {
+              "code" : "layout()",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : ".",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowui\/trackingarea\/rect"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowUI",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Rect": {
+  "abstract" : [
+    {
+      "text" : "An axis-aligned rectangle in logical units.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Rect",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Rect"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Rect",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/rect"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TrackingArea": {
+  "abstract" : [
+    {
+      "text" : "A region of a view that reports the pointer entering and leaving it, and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "that can carry a cursor and a tooltip.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TrackingArea"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TrackingArea",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TrackingArea"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TrackingArea",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/trackingarea"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TrackingArea/rect": {
+  "abstract" : [
+    {
+      "text" : "The tracked region in the owner’s bounds coordinates, or ",
+      "type" : "text"
+    },
+    {
+      "code" : "nil",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " to track",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the whole of the owner’s bounds however it is later resized.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TrackingArea\/rect",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rect",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/trackingarea\/rect"
+}
+}
+}

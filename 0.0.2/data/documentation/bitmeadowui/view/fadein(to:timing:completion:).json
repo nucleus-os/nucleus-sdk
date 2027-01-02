@@ -1,0 +1,562 @@
+{
+  "abstract" : [
+    {
+      "text" : "Fade in from transparent to an explicit target. If no target is passed,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the last nonzero opacity remembered by ",
+      "type" : "text"
+    },
+    {
+      "code" : "fadeOut",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is restored.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/View"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/View\/fadeIn(to:timing:completion:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "extendedModule" : "BitmeadowUI",
+    "externalID" : "s:11BitmeadowUI4ViewC6fadeIn2to6timing10completionAA15AnimationHandleCSdSg_AA0I6TimingVyAA0I7OutcomeOYbScMYccSgtF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "fadeIn"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "to"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : "?, "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "timing"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:11BitmeadowUI15AnimationTimingV",
+        "text" : "AnimationTiming"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "completion"
+      },
+      {
+        "kind" : "text",
+        "text" : ": (("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:11BitmeadowUI16AnimationOutcomeO",
+        "text" : "AnimationOutcome"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s4Voida",
+        "text" : "Void"
+      },
+      {
+        "kind" : "text",
+        "text" : ")?) -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:11BitmeadowUI15AnimationHandleC",
+        "text" : "AnimationHandle"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowUI"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "fadeIn(to:timing:completion:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@discardableResult"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "fadeIn"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "to"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "targetOpacity"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : "? = nil, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "timing"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/AnimationTiming",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:11BitmeadowUI15AnimationTimingV",
+              "text" : "AnimationTiming"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .standard, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "completion"
+            },
+            {
+              "kind" : "text",
+              "text" : ": (@"
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "attribute",
+              "text" : "@Sendable"
+            },
+            {
+              "kind" : "text",
+              "text" : " ("
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/AnimationOutcome",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:11BitmeadowUI16AnimationOutcomeO",
+              "text" : "AnimationOutcome"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s4Voida",
+              "text" : "Void"
+            },
+            {
+              "kind" : "text",
+              "text" : ")? = nil) -> "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/AnimationHandle",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:11BitmeadowUI15AnimationHandleC",
+              "text" : "AnimationHandle"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowui\/view\/fadein(to:timing:completion:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowUI",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/AnimationHandle": {
+  "abstract" : [
+    {
+      "text" : "Main-actor animation ownership token.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AnimationHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/AnimationHandle",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AnimationHandle"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AnimationHandle",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/animationhandle"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/AnimationOutcome": {
+  "abstract" : [
+    {
+      "text" : "Exactly one terminal result for an accepted or skipped animation request.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AnimationOutcome"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/AnimationOutcome",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AnimationOutcome"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AnimationOutcome",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/animationoutcome"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/AnimationTiming": {
+  "abstract" : [
+    {
+      "text" : "How an animation moves between its endpoints.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AnimationTiming"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/AnimationTiming",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AnimationTiming"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AnimationTiming",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/animationtiming"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/View": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/View",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "View",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/view"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/View/fadeIn(to:timing:completion:)": {
+  "abstract" : [
+    {
+      "text" : "Fade in from transparent to an explicit target. If no target is passed,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "the last nonzero opacity remembered by ",
+      "type" : "text"
+    },
+    {
+      "code" : "fadeOut",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is restored.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "fadeIn"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "timing"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI15AnimationTimingV",
+      "text" : "AnimationTiming"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "completion"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI16AnimationOutcomeO",
+      "text" : "AnimationOutcome"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI15AnimationHandleC",
+      "text" : "AnimationHandle"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/View\/fadeIn(to:timing:completion:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "fadeIn(to:timing:completion:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/view\/fadein(to:timing:completion:)"
+}
+}
+}

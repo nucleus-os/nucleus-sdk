@@ -1,0 +1,255 @@
+{
+  "abstract" : [
+    {
+      "text" : "Receives frame demand produced by asynchronous renderer work.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowRendering\/documentation\/BitmeadowRendering"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowRendering\/documentation\/BitmeadowRendering\/AsyncRenderWakeSink"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:18BitmeadowRendering19AsyncRenderWakeSinkP",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "protocol"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "AsyncRenderWakeSink"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowRendering"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "AsyncRenderWakeSink"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Protocol",
+    "symbolKind" : "protocol",
+    "title" : "AsyncRenderWakeSink"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "protocol"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "AsyncRenderWakeSink"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s8SendableP",
+              "text" : "Sendable"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Implementations are owned by the platform host and must be safe to call",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "from a renderer pthread. They wake the host event loop without entering",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "main-actor render state directly.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowRendering\/s8SendableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowRendering\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowRendering\/documentation\/BitmeadowRendering\/AsyncRenderWakeSink\/signalRenderWork()"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowrendering\/asyncrenderwakesink"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowRendering/documentation/BitmeadowRendering": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowRendering\/documentation\/BitmeadowRendering",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowRendering",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowrendering"
+},
+"doc://cloud.bitmeadow.BitmeadowRendering/documentation/BitmeadowRendering/AsyncRenderWakeSink": {
+  "abstract" : [
+    {
+      "text" : "Receives frame demand produced by asynchronous renderer work.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AsyncRenderWakeSink"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowRendering\/documentation\/BitmeadowRendering\/AsyncRenderWakeSink",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AsyncRenderWakeSink"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AsyncRenderWakeSink",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowrendering\/asyncrenderwakesink"
+},
+"doc://cloud.bitmeadow.BitmeadowRendering/documentation/BitmeadowRendering/AsyncRenderWakeSink/signalRenderWork()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "signalRenderWork"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowRendering\/documentation\/BitmeadowRendering\/AsyncRenderWakeSink\/signalRenderWork()",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "signalRenderWork()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowrendering\/asyncrenderwakesink\/signalrenderwork()"
+},
+"doc://cloud.bitmeadow.BitmeadowRendering/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowRendering\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowRendering/s8SendableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowRendering\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

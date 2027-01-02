@@ -1,0 +1,408 @@
+{
+  "abstract" : [
+    {
+      "text" : "The frontmost tracking area containing ",
+      "type" : "text"
+    },
+    {
+      "code" : "point",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", in this view’s bounds",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "coordinates. Later areas win, matching subview order: the most recently",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "added is the most specific.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/View"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/View\/trackingArea(at:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:11BitmeadowUI4ViewC12trackingArea2atAA08TrackingE0CSg0A8Geometry5PointV_tF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "trackingArea"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "at"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:11BitmeadowUI5Pointa",
+        "text" : "Point"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:11BitmeadowUI12TrackingAreaC",
+        "text" : "TrackingArea"
+      },
+      {
+        "kind" : "text",
+        "text" : "?"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowUI"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "trackingArea(at:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "trackingArea"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "at"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "point"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Point",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:11BitmeadowUI5Pointa",
+              "text" : "Point"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TrackingArea",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:11BitmeadowUI12TrackingAreaC",
+              "text" : "TrackingArea"
+            },
+            {
+              "kind" : "text",
+              "text" : "?"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowui\/view\/trackingarea(at:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowUI",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Point": {
+  "abstract" : [
+    {
+      "text" : "A position in a view’s coordinate space.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Point",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Point"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Point",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/point"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TrackingArea": {
+  "abstract" : [
+    {
+      "text" : "A region of a view that reports the pointer entering and leaving it, and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "that can carry a cursor and a tooltip.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TrackingArea"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TrackingArea",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TrackingArea"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TrackingArea",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/trackingarea"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/View": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/View",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "View",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/view"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/View/trackingArea(at:)": {
+  "abstract" : [
+    {
+      "text" : "The frontmost tracking area containing ",
+      "type" : "text"
+    },
+    {
+      "code" : "point",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", in this view’s bounds",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "coordinates. Later areas win, matching subview order: the most recently",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "added is the most specific.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "trackingArea"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI12TrackingAreaC",
+      "text" : "TrackingArea"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/View\/trackingArea(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "trackingArea(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/view\/trackingarea(at:)"
+}
+}
+}

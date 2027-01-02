@@ -1,0 +1,271 @@
+{
+  "abstract" : [
+    {
+      "text" : "DRM_FORMAT_ARGB8888 with B, G, R, A bytes on little-endian hosts.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.GPUVulkan\/documentation\/GPUVulkan",
+        "doc:\/\/cloud.bitmeadow.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/argb8888"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:9GPUVulkan12VulkanDeviceV8argb8888s6UInt32VvpZ",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "static"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "argb8888"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s6UInt32V",
+        "text" : "UInt32"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUVulkan"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Type Property",
+    "symbolKind" : "property",
+    "title" : "argb8888"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "static"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "argb8888"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s6UInt32V",
+              "text" : "UInt32"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpuvulkan\/vulkandevice\/argb8888"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.GPUVulkan/documentation/GPUVulkan": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUVulkan\/documentation\/GPUVulkan",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUVulkan",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan"
+},
+"doc://cloud.bitmeadow.GPUVulkan/documentation/GPUVulkan/VulkanDevice": {
+  "abstract" : [
+    {
+      "text" : "Direct rendering with Vulkan 1.3 to images a window shows: DMA-BUFs on",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Linux, hardware buffers on Android and shared images on Windows. On Linux",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "use the DRM device and ARGB8888 modifiers advertised by the destination.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Elsewhere a ",
+      "type" : "text"
+    },
+    {
+      "code" : "GPUView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " opens the device its window draws on. SPIR-V modules",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "use the entry point main, set zero and a shared buffer namespace across",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "stages.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "VulkanDevice"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "VulkanDevice"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "VulkanDevice",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice"
+},
+"doc://cloud.bitmeadow.GPUVulkan/documentation/GPUVulkan/VulkanDevice/argb8888": {
+  "abstract" : [
+    {
+      "text" : "DRM_FORMAT_ARGB8888 with B, G, R, A bytes on little-endian hosts.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "argb8888"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUVulkan\/documentation\/GPUVulkan\/VulkanDevice\/argb8888",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "argb8888",
+  "type" : "topic",
+  "url" : "\/documentation\/gpuvulkan\/vulkandevice\/argb8888"
+}
+}
+}

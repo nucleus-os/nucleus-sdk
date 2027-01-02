@@ -1,0 +1,739 @@
+{
+  "abstract" : [
+    {
+      "text" : "A path verb. Each consumes a fixed number of floats from the point region:",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "move",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "\/",
+      "type" : "text"
+    },
+    {
+      "code" : "line",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " two, ",
+      "type" : "text"
+    },
+    {
+      "code" : "quad",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " four, ",
+      "type" : "text"
+    },
+    {
+      "code" : "cubic",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " six, ",
+      "type" : "text"
+    },
+    {
+      "code" : "arc",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " six (oval origin, oval",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "size, start\/sweep angles in degrees), ",
+      "type" : "text"
+    },
+    {
+      "code" : "close",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " none. Mirrors",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "bitmeadow::skia::PathVerb",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Raw values are the byte discriminators encoded in ",
+      "type" : "text"
+    },
+    {
+      "code" : "PaintPayload",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:17BitmeadowGraphics13PaintPathVerbO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "PaintPathVerb"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowGraphics"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "PaintPathVerb"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "PaintPathVerb"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "PaintPathVerb"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/s8CopyableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/SQ",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/s9EscapableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/SH",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/SY",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/s8SendableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/arc",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/close",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/cubic",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/line",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/move",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/quad"
+      ],
+      "title" : "Enumeration Cases"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/floatCount",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/rawValue-swift.property"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Type-Aliases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/RawValue-swift.typealias"
+      ],
+      "title" : "Type Aliases"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/Equatable-Implementations",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/RawRepresentable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowgraphics\/paintpathverb"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowGraphics/SH": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/SQ": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/SY": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowGraphics",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb": {
+  "abstract" : [
+    {
+      "text" : "A path verb. Each consumes a fixed number of floats from the point region:",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "move",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "\/",
+      "type" : "text"
+    },
+    {
+      "code" : "line",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " two, ",
+      "type" : "text"
+    },
+    {
+      "code" : "quad",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " four, ",
+      "type" : "text"
+    },
+    {
+      "code" : "cubic",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " six, ",
+      "type" : "text"
+    },
+    {
+      "code" : "arc",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " six (oval origin, oval",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "size, start\/sweep angles in degrees), ",
+      "type" : "text"
+    },
+    {
+      "code" : "close",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " none. Mirrors",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "bitmeadow::skia::PathVerb",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Raw values are the byte discriminators encoded in ",
+      "type" : "text"
+    },
+    {
+      "code" : "PaintPayload",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PaintPathVerb"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PaintPathVerb"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintPathVerb",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb\/equatable-implementations"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb/RawRepresentable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/RawRepresentable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "RawRepresentable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb\/rawrepresentable-implementations"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb/RawValue-swift.typealias": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RawValue"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/RawValue-swift.typealias",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RawValue"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintPathVerb.RawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb\/rawvalue-swift.typealias"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb/arc": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "arc"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/arc",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PaintPathVerb.arc",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb\/arc"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb/close": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "close"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/close",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PaintPathVerb.close",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb\/close"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb/cubic": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cubic"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/cubic",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PaintPathVerb.cubic",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb\/cubic"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb/floatCount": {
+  "abstract" : [
+    {
+      "text" : "Floats this verb consumes from the point region.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "floatCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/floatCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "floatCount",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb\/floatcount"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb\/init(rawvalue:)"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb/line": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "line"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/line",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PaintPathVerb.line",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb\/line"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb/move": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "move"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/move",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PaintPathVerb.move",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb\/move"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb/quad": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "quad"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/quad",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "PaintPathVerb.quad",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb\/quad"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintPathVerb/rawValue-swift.property": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintPathVerb\/rawValue-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintpathverb\/rawvalue-swift.property"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/s8CopyableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/s8CopyableP",
+  "title" : "Swift.Copyable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/s8SendableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/s9EscapableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/s9EscapableP",
+  "title" : "Swift.Escapable",
+  "type" : "unresolvable"
+}
+}
+}

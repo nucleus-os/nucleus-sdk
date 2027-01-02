@@ -1,0 +1,402 @@
+{
+  "abstract" : [
+    {
+      "text" : "Connect and await the initial Wayland globals before creating the renderer.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Call from the desktop main loop. Returns nil outside that loop, on",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "cancellation, connection failure, startup timeout or device failure.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "An inherited display descriptor transfers to the host on entry.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/init(configuration:asyncRenderWakeSink:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:25BitmeadowWindowClientHost0a7DesktopD0C13configuration19asyncRenderWakeSinkACSgAA0aeD13ConfigurationV_0A9Rendering05AsynchiJ0_ptYacfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "?("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "configuration"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:25BitmeadowWindowClientHost0a7DesktopD13ConfigurationV",
+        "text" : "BitmeadowDesktopHostConfiguration"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "asyncRenderWakeSink"
+      },
+      {
+        "kind" : "text",
+        "text" : ": any "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:18BitmeadowRendering19AsyncRenderWakeSinkP",
+        "text" : "AsyncRenderWakeSink"
+      },
+      {
+        "kind" : "text",
+        "text" : ") "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "async"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowWindowClientHost"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(configuration:asyncRenderWakeSink:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "?("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "configuration"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHostConfiguration",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:25BitmeadowWindowClientHost0a7DesktopD13ConfigurationV",
+              "text" : "BitmeadowDesktopHostConfiguration"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .init(), "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "asyncRenderWakeSink"
+            },
+            {
+              "kind" : "text",
+              "text" : ": any "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowRendering\/documentation\/BitmeadowRendering\/AsyncRenderWakeSink",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:18BitmeadowRendering19AsyncRenderWakeSinkP",
+              "text" : "AsyncRenderWakeSink"
+            },
+            {
+              "kind" : "text",
+              "text" : ") "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "async"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/init(configuration:asyncrenderwakesink:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowRendering/documentation/BitmeadowRendering/AsyncRenderWakeSink": {
+  "abstract" : [
+    {
+      "text" : "Receives frame demand produced by asynchronous renderer work.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AsyncRenderWakeSink"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowRendering\/documentation\/BitmeadowRendering\/AsyncRenderWakeSink",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AsyncRenderWakeSink"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AsyncRenderWakeSink",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowrendering\/asyncrenderwakesink"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowWindowClientHost",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost": {
+  "abstract" : [
+    {
+      "text" : "The public Linux desktop host boundary.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopHost"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopHost"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BitmeadowDesktopHost",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost/init(configuration:asyncRenderWakeSink:)": {
+  "abstract" : [
+    {
+      "text" : "Connect and await the initial Wayland globals before creating the renderer.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Call from the desktop main loop. Returns nil outside that loop, on",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "cancellation, connection failure, startup timeout or device failure.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "An inherited display descriptor transfers to the host on entry.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:25BitmeadowWindowClientHost0a7DesktopD13ConfigurationV",
+      "text" : "BitmeadowDesktopHostConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "asyncRenderWakeSink"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18BitmeadowRendering19AsyncRenderWakeSinkP",
+      "text" : "AsyncRenderWakeSink"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/init(configuration:asyncRenderWakeSink:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(configuration:asyncRenderWakeSink:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/init(configuration:asyncrenderwakesink:)"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHostConfiguration": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopHostConfiguration"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHostConfiguration",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopHostConfiguration"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BitmeadowDesktopHostConfiguration",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophostconfiguration"
+}
+}
+}

@@ -1,0 +1,248 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup\/Scene-Implementations"
+  },
+  "kind" : "article",
+  "metadata" : {
+    "modules" : [
+      {
+        "name" : "BitmeadowApp"
+      }
+    ],
+    "role" : "collectionGroup",
+    "roleHeading" : "API Collection",
+    "title" : "Scene Implementations"
+  },
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup\/body-swift.property"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowapp\/windowgroup\/scene-implementations"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowApp",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp"
+},
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp/WindowGroup": {
+  "abstract" : [
+    {
+      "text" : "A scene presenting a window whose content is ",
+      "type" : "text"
+    },
+    {
+      "code" : "Content",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". The trailing closure builds the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "root view; an optional title names the window.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "WindowGroup"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "WindowGroup"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "WindowGroup",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp\/windowgroup"
+},
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp/WindowGroup/body-swift.property": {
+  "abstract" : [
+    {
+      "text" : "Primitive scenes (",
+      "type" : "text"
+    },
+    {
+      "code" : "Body == Never",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ") never have ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " evaluated — the walk",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "recognizes them via ",
+      "type" : "text"
+    },
+    {
+      "code" : "_PrimitiveScene",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " first. This default satisfies the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "requirement without each primitive re-declaring the trap, and (being a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "protocol-extension default, not a conforming-type witness) is not subject to the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "@SceneBuilder",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " transform.",
+      "type" : "text"
+    }
+  ],
+  "conformance" : {
+    "availabilityPrefix" : [
+      {
+        "text" : "Available when",
+        "type" : "text"
+      }
+    ],
+    "conformancePrefix" : [
+      {
+        "text" : "Conforms when",
+        "type" : "text"
+      }
+    ],
+    "constraints" : [
+      {
+        "code" : "Body",
+        "type" : "codeVoice"
+      },
+      {
+        "text" : " is ",
+        "type" : "text"
+      },
+      {
+        "code" : "Never",
+        "type" : "codeVoice"
+      },
+      {
+        "text" : ".",
+        "type" : "text"
+      }
+    ]
+  },
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "body"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5NeverO",
+      "text" : "Never"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup\/body-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "body",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp\/windowgroup\/body-swift.property"
+}
+}
+}

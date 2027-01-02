@@ -1,0 +1,304 @@
+{
+  "abstract" : [
+    {
+      "text" : "Whether the payload slice fits in a blob of ",
+      "type" : "text"
+    },
+    {
+      "code" : "count",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " bytes on this target.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/hasValidPayloadRange(count:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:17BitmeadowGraphics12PaintCommandV20hasValidPayloadRange5countSbSi_tF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "hasValidPayloadRange"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "count"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sb",
+        "text" : "Bool"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowGraphics"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "hasValidPayloadRange(count:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "hasValidPayloadRange"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "count"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sb",
+              "text" : "Bool"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowgraphics\/paintcommand\/hasvalidpayloadrange(count:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowGraphics",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand": {
+  "abstract" : [
+    {
+      "text" : "One paint draw command. Passed as a ",
+      "type" : "text"
+    },
+    {
+      "code" : "Span",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " between Swift modules in the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "same process — there is no serialization and no second implementation, so",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "kind",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is stored as the enum itself rather than a raw discriminant plus a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "lossy accessor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PaintCommand"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PaintCommand"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintCommand",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/hasValidPayloadRange(count:)": {
+  "abstract" : [
+    {
+      "text" : "Whether the payload slice fits in a blob of ",
+      "type" : "text"
+    },
+    {
+      "code" : "count",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " bytes on this target.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hasValidPayloadRange"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "count"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/hasValidPayloadRange(count:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hasValidPayloadRange(count:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/hasvalidpayloadrange(count:)"
+}
+}
+}

@@ -1,0 +1,2277 @@
+{
+  "abstract" : [
+    {
+      "text" : "A row-major virtualized grid sharing list snapshot, revision, selection,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "focus, measurement, and retained recycling contracts.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:11BitmeadowUI15VirtualGridViewC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "VirtualGridView"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "VirtualGridView"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "VirtualGridView"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "VirtualGridView"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/ScrollView"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    },
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Accessible"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/init()"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/acceptsFirstResponder",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/accessibilityItemProperties",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/cellSizing",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/columnGap",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/columns",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/configureCell",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/contentHeight",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/environmentDependencies",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/focusedItemID",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/itemCount",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/itemSearchText",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/makeCell",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/materializedCellCount",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/measureCellHeight",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/measurementCacheEntryCount",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/onActivateItem",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/onSelectionChange",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/reordering",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/resolvedCellSize",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/resolvedColumnCount",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/reusePoolCount",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/rowGap",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/selectedItemIDs",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/selectionMode",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/snapshot",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/snapshotGeneration",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/updateCellState"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/applySnapshot(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/cellView(at:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/cellView(forItemID:)-2pov0",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/cellView(forItemID:)-3bpts",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/environmentDidChange(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/frameForItem(at:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/handleEvent(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/hitTest(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/itemIndex(at:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/layout()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/reloadVisibleCells()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/scrollItemToVisible(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/scrollSelectionToVisible()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/selectItem(id:extendingSelection:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/setSelectedItemIDs(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/viewDidChangeBackingScaleFactor()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/visibleItemRange()"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowui\/virtualgridview"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowUI",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Accessible": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Accessible",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Accessible",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/accessible"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/ScrollView": {
+  "abstract" : [
+    {
+      "text" : "A scrolling container: a clip view, a document view, and retained indicators.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ScrollView"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/ScrollView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ScrollView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ScrollView",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/scrollview"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView": {
+  "abstract" : [
+    {
+      "text" : "A row-major virtualized grid sharing list snapshot, revision, selection,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "focus, measurement, and retained recycling contracts.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "VirtualGridView"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "VirtualGridView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "VirtualGridView",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/acceptsFirstResponder": {
+  "abstract" : [
+    {
+      "text" : "Whether this responder will accept keyboard focus. Corresponds to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSResponder.acceptsFirstResponder",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; ",
+      "type" : "text"
+    },
+    {
+      "code" : "false",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " by default, so a plain view",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "is not focusable until it opts in.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "acceptsFirstResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/acceptsFirstResponder",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "acceptsFirstResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/acceptsfirstresponder"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/accessibilityItemProperties": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "accessibilityItemProperties"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI23AccessibilityPropertiesV",
+      "text" : "AccessibilityProperties"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/accessibilityItemProperties",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "accessibilityItemProperties",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/accessibilityitemproperties"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/applySnapshot(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "applySnapshot"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI18CollectionSnapshotV",
+      "text" : "CollectionSnapshot"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/applySnapshot(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "applySnapshot(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/applysnapshot(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/cellSizing": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cellSizing"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI21VirtualGridCellSizingO",
+      "text" : "VirtualGridCellSizing"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/cellSizing",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cellSizing",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/cellsizing"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/cellView(at:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cellView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/cellView(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cellView(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/cellview(at:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/cellView(forItemID:)-2pov0": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cellView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/cellView(forItemID:)-2pov0",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cellView(forItemID:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/cellview(foritemid:)-2pov0"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/cellView(forItemID:)-3bpts": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cellView"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "some"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SH",
+      "text" : "Hashable"
+    },
+    {
+      "kind" : "text",
+      "text" : " & "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s8SendableP",
+      "text" : "Sendable"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/cellView(forItemID:)-3bpts",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cellView(forItemID:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/cellview(foritemid:)-3bpts"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/columnGap": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "columnGap"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/columnGap",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "columnGap",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/columngap"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/columns": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "columns"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI18VirtualGridColumnsO",
+      "text" : "VirtualGridColumns"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/columns",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "columns",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/columns"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/configureCell": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "configureCell"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/configureCell",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "configureCell",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/configurecell"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/contentHeight": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contentHeight"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/contentHeight",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contentHeight",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/contentheight"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/environmentDependencies": {
+  "abstract" : [
+    {
+      "text" : "Environment domains this view consumes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "environmentDependencies"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI20UIEnvironmentChangesV",
+      "text" : "UIEnvironmentChanges"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/environmentDependencies",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "environmentDependencies",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/environmentdependencies"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/environmentDidChange(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "environmentDidChange"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI20UIEnvironmentChangesV",
+      "text" : "UIEnvironmentChanges"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/environmentDidChange(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "environmentDidChange(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/environmentdidchange(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/focusedItemID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "focusedItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/focusedItemID",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "focusedItemID",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/focuseditemid"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/frameForItem(at:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "frameForItem"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/frameForItem(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "frameForItem(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/frameforitem(at:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/handleEvent(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "handleEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI13EventHandlingO",
+      "text" : "EventHandling"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/handleEvent(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "handleEvent(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/handleevent(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/hitTest(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hitTest"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/hitTest(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hitTest(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/hittest(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/init()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/init()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/init()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/itemCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "itemCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/itemCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "itemCount",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/itemcount"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/itemIndex(at:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "itemIndex"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "at"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI5Pointa",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/itemIndex(at:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "itemIndex(at:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/itemindex(at:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/itemSearchText": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "itemSearchText"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/itemSearchText",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "itemSearchText",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/itemsearchtext"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/layout()": {
+  "abstract" : [
+    {
+      "text" : "Positions subviews using retained state. Use ",
+      "type" : "text"
+    },
+    {
+      "code" : "ViewPropertyUpdating",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " for model reads.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layout"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/layout()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layout()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/layout()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/makeCell": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "makeCell"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/makeCell",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "makeCell",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/makecell"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/materializedCellCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "materializedCellCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/materializedCellCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "materializedCellCount",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/materializedcellcount"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/measureCellHeight": {
+  "abstract" : [
+    {
+      "text" : "Measures each cell’s height at the resolved equal-column width. A row",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "advances by its tallest cell; shorter cells keep their own frame.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "measureCellHeight"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/measureCellHeight",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "measureCellHeight",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/measurecellheight"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/measurementCacheEntryCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "measurementCacheEntryCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/measurementCacheEntryCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "measurementCacheEntryCount",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/measurementcacheentrycount"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/onActivateItem": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onActivateItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI14CollectionItemV",
+      "text" : "CollectionItem"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/onActivateItem",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onActivateItem",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/onactivateitem"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/onSelectionChange": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onSelectionChange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/onSelectionChange",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onSelectionChange",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/onselectionchange"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/reloadVisibleCells()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reloadVisibleCells"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/reloadVisibleCells()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reloadVisibleCells()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/reloadvisiblecells()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/reordering": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reordering"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI33CollectionReorderingConfigurationV",
+      "text" : "CollectionReorderingConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/reordering",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reordering",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/reordering"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/resolvedCellSize": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resolvedCellSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/resolvedCellSize",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resolvedCellSize",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/resolvedcellsize"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/resolvedColumnCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resolvedColumnCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/resolvedColumnCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resolvedColumnCount",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/resolvedcolumncount"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/reusePoolCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "reusePoolCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/reusePoolCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "reusePoolCount",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/reusepoolcount"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/rowGap": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rowGap"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/rowGap",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rowGap",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/rowgap"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/scrollItemToVisible(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollItemToVisible"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/scrollItemToVisible(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollItemToVisible(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/scrollitemtovisible(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/scrollSelectionToVisible()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollSelectionToVisible"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/scrollSelectionToVisible()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollSelectionToVisible()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/scrollselectiontovisible()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/selectItem(id:extendingSelection:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectItem"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "id"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "extendingSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/selectItem(id:extendingSelection:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectItem(id:extendingSelection:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/selectitem(id:extendingselection:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/selectedItemIDs": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectedItemIDs"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/selectedItemIDs",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectedItemIDs",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/selecteditemids"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/selectionMode": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectionMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI23CollectionSelectionModeO",
+      "text" : "CollectionSelectionMode"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/selectionMode",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectionMode",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/selectionmode"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/setSelectedItemIDs(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setSelectedItemIDs"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sh",
+      "text" : "Set"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI16CollectionItemIDV",
+      "text" : "CollectionItemID"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/setSelectedItemIDs(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setSelectedItemIDs(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/setselecteditemids(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/snapshot": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "snapshot"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI18CollectionSnapshotV",
+      "text" : "CollectionSnapshot"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/snapshot",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "snapshot",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/snapshot"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/snapshotGeneration": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "snapshotGeneration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/snapshotGeneration",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "snapshotGeneration",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/snapshotgeneration"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/updateCellState": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "updateCellState"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4ViewC",
+      "text" : "View"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI19CollectionItemStateV",
+      "text" : "CollectionItemState"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/updateCellState",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "updateCellState",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/updatecellstate"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/viewDidChangeBackingScaleFactor()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "viewDidChangeBackingScaleFactor"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/viewDidChangeBackingScaleFactor()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "viewDidChangeBackingScaleFactor()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/viewdidchangebackingscalefactor()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/VirtualGridView/visibleItemRange()": {
+  "abstract" : [
+    {
+      "text" : "The items in rows at least partly on screen.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "visibleItemRange"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/VirtualGridView\/visibleItemRange()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "visibleItemRange()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/virtualgridview\/visibleitemrange()"
+}
+}
+}

@@ -1,0 +1,885 @@
+{
+  "abstract" : [
+    {
+      "text" : "A pointer shape.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:11BitmeadowUI6CursorO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Cursor"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Cursor"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "Cursor"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Cursor"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "The set is the Wayland cursor-shape vocabulary, which is also the subset of",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "code" : "NSCursor",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " a shell actually uses. These are names, not images: the shell hands",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "the resolved cursor to the compositor, which owns the theme and the pixels.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/s12CaseIterableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/s8CopyableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/SQ",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/s9EscapableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/SH",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/SY",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/s8SendableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/arrow",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/crosshair",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/grab",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/grabbing",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/help",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/notAllowed",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/pointingHand",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/resizeLeftRight",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/resizeNorthEastSouthWest",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/resizeNorthWestSouthEast",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/resizeUpDown",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/text",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/wait"
+      ],
+      "title" : "Enumeration Cases"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/rawValue-swift.property",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/shapeName"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Type-Aliases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/AllCases-swift.typealias",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/RawValue-swift.typealias"
+      ],
+      "title" : "Type Aliases"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/allCases-swift.type.property"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/Equatable-Implementations",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/RawRepresentable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowui\/cursor"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowUI/SH": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/SQ": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/SY": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowUI",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor": {
+  "abstract" : [
+    {
+      "text" : "A pointer shape.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Cursor"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Cursor"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Cursor",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/AllCases-swift.typealias": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AllCases"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/AllCases-swift.typealias",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AllCases"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Cursor.AllCases",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/allcases-swift.typealias"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/equatable-implementations"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/RawRepresentable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/RawRepresentable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "RawRepresentable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/rawrepresentable-implementations"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/RawValue-swift.typealias": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RawValue"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/RawValue-swift.typealias",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RawValue"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Cursor.RawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/rawvalue-swift.typealias"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/allCases-swift.type.property": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "allCases"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI6CursorO",
+      "text" : "Cursor"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/allCases-swift.type.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "allCases",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/allcases-swift.type.property"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/arrow": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "arrow"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/arrow",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.arrow",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/arrow"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/crosshair": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "crosshair"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/crosshair",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.crosshair",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/crosshair"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/grab": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "grab"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/grab",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.grab",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/grab"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/grabbing": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "grabbing"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/grabbing",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.grabbing",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/grabbing"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/help": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "help"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/help",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.help",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/help"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/init(rawvalue:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/notAllowed": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "notAllowed"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/notAllowed",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.notAllowed",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/notallowed"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/pointingHand": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "pointingHand"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/pointingHand",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.pointingHand",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/pointinghand"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/rawValue-swift.property": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/rawValue-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/rawvalue-swift.property"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/resizeLeftRight": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resizeLeftRight"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/resizeLeftRight",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.resizeLeftRight",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/resizeleftright"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/resizeNorthEastSouthWest": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resizeNorthEastSouthWest"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/resizeNorthEastSouthWest",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.resizeNorthEastSouthWest",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/resizenortheastsouthwest"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/resizeNorthWestSouthEast": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resizeNorthWestSouthEast"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/resizeNorthWestSouthEast",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.resizeNorthWestSouthEast",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/resizenorthwestsoutheast"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/resizeUpDown": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resizeUpDown"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/resizeUpDown",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.resizeUpDown",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/resizeupdown"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/shapeName": {
+  "abstract" : [
+    {
+      "text" : "The name to hand a ",
+      "type" : "text"
+    },
+    {
+      "code" : "wp_cursor_shape_device_v1",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " or an X cursor theme.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "shapeName"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/shapeName",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "shapeName",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/shapename"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/text": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/text",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.text",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/text"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Cursor/wait": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "wait"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Cursor\/wait",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "Cursor.wait",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/cursor\/wait"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/s12CaseIterableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/s12CaseIterableP",
+  "title" : "Swift.CaseIterable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/s8CopyableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/s8CopyableP",
+  "title" : "Swift.Copyable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/s8SendableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/s9EscapableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/s9EscapableP",
+  "title" : "Swift.Escapable",
+  "type" : "unresolvable"
+}
+}
+}

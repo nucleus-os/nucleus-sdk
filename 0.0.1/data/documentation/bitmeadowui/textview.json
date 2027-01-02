@@ -1,0 +1,3151 @@
+{
+  "abstract" : [
+    {
+      "text" : "A retained, scrolling multiline text editor.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:11BitmeadowUI8TextViewC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "TextView"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowUI"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "TextView"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "TextView"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "TextView"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "code" : "TextView",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " owns focus, editing state, commands, and input-method lifetime.",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "Its ",
+              "type" : "text"
+            },
+            {
+              "code" : "ScrollView",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " owns viewport movement; ",
+              "type" : "text"
+            },
+            {
+              "code" : "TextContentView",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " owns document",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "paint and pointer selection. Paragraph layout is cached independently above",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "the backend, so a local edit does not reshape unrelated paragraphs.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Control"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    },
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Accessible",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextInputClient"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/init(string:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/acceptsFirstResponder",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/accessibilityValue",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/allowsHorizontalScrolling",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/allowsVerticalScrolling",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/caretColor",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/caretRect",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/contentOffset",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/contentSize",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/contentType",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/environmentDependencies",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/font",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/hasMarkedText",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/hints",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/inputLanguage",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/intrinsicContentSize",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/isCaretVisible",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/lineLayout",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/markedRange",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/maximumLength",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/minimumVisibleLineCount",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/onChange",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/onSelectionChange",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/onSubmit",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/paragraphStyle",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/placeholderColor",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/placeholderString",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/scrollView",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/selectedRange",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/selectionColor",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/showsScrollIndicators",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/stringValue",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textColor",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textInputCaretRect",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textInputContentType",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textInputHints",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textInsets",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/viewportSize"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/accessibilityRects(forUTF16Range:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/advanceCaretBlink(nowNs:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/becomeFirstResponder()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/copySelection()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/copySelection(to:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/cutSelection()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/cutSelection(to:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/deleteSurroundingText(beforeBytes:afterBytes:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/discardUndoHistory()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/environmentDidChange(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/handleEvent(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/insertText(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/layout()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/measure(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/paste()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/paste(from:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/performTextInputAction()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/resignFirstResponder()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/retainedHierarchyWillDetach()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/selectAllText()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/setMarkedText(_:selectedRange:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/setMarkedTextStyles(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/setSelectedRange(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textInputDidChangeLanguage(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textInputSurroundingContext()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/unmarkText()"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/TextInputClient-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowui\/textview"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowUI",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Accessible": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Accessible",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Accessible"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Accessible",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/accessible"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/Control": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Control"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/Control",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Control"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Control",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/control"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextInputClient": {
+  "abstract" : [
+    {
+      "text" : "A view that can receive composed text from an input method.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextInputClient"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextInputClient",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextInputClient"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextInputClient",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textinputclient"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView": {
+  "abstract" : [
+    {
+      "text" : "A retained, scrolling multiline text editor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextView"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextView"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextView",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/TextInputClient-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/TextInputClient-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "TextInputClient Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/textinputclient-implementations"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/acceptsFirstResponder": {
+  "abstract" : [
+    {
+      "text" : "Whether this responder will accept keyboard focus. Corresponds to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSResponder.acceptsFirstResponder",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; ",
+      "type" : "text"
+    },
+    {
+      "code" : "false",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " by default, so a plain view",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "is not focusable until it opts in.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "acceptsFirstResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/acceptsFirstResponder",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "acceptsFirstResponder",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/acceptsfirstresponder"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/accessibilityRects(forUTF16Range:)": {
+  "abstract" : [
+    {
+      "text" : "Text range geometry in the editor’s coordinate system. Offscreen ranges",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "remain queryable and naturally return coordinates outside the viewport.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "accessibilityRects"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "forUTF16Range"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">) -> ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4Recta",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/accessibilityRects(forUTF16Range:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "accessibilityRects(forUTF16Range:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/accessibilityrects(forutf16range:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/accessibilityValue": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "accessibilityValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/accessibilityValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "accessibilityValue",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/accessibilityvalue"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/advanceCaretBlink(nowNs:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "advanceCaretBlink"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "nowNs"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/advanceCaretBlink(nowNs:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "advanceCaretBlink(nowNs:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/advancecaretblink(nowns:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/allowsHorizontalScrolling": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "allowsHorizontalScrolling"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/allowsHorizontalScrolling",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "allowsHorizontalScrolling",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/allowshorizontalscrolling"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/allowsVerticalScrolling": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "allowsVerticalScrolling"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/allowsVerticalScrolling",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "allowsVerticalScrolling",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/allowsverticalscrolling"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/becomeFirstResponder()": {
+  "abstract" : [
+    {
+      "text" : "Called when this responder is about to become first responder. Return",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "false",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " to refuse. Corresponds to ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSResponder.becomeFirstResponder()",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "becomeFirstResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/becomeFirstResponder()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "becomeFirstResponder()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/becomefirstresponder()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/caretColor": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "caretColor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI5Colora",
+      "text" : "Color"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/caretColor",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "caretColor",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/caretcolor"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/caretRect": {
+  "abstract" : [
+    {
+      "text" : "Caret geometry in this editor’s coordinate system.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "caretRect"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4Recta",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/caretRect",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "caretRect",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/caretrect"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/contentOffset": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contentOffset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI5Pointa",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/contentOffset",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contentOffset",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/contentoffset"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/contentSize": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contentSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/contentSize",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contentSize",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/contentsize"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/contentType": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contentType"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI20TextInputContentTypeO",
+      "text" : "TextInputContentType"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/contentType",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contentType",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/contenttype"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/copySelection()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "copySelection"
+    },
+    {
+      "kind" : "text",
+      "text" : "() "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/copySelection()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "copySelection()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/copyselection()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/copySelection(to:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "copySelection"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI10PasteboardC",
+      "text" : "Pasteboard"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/copySelection(to:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "copySelection(to:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/copyselection(to:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/cutSelection()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cutSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : "() "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/cutSelection()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cutSelection()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/cutselection()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/cutSelection(to:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cutSelection"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "to"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI10PasteboardC",
+      "text" : "Pasteboard"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/cutSelection(to:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "cutSelection(to:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/cutselection(to:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/deleteSurroundingText(beforeBytes:afterBytes:)": {
+  "abstract" : [
+    {
+      "text" : "Delete around the caret, in UTF-8 bytes, at the input method’s request.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deleteSurroundingText"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "beforeBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "afterBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/deleteSurroundingText(beforeBytes:afterBytes:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "deleteSurroundingText(beforeBytes:afterBytes:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/deletesurroundingtext(beforebytes:afterbytes:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/discardUndoHistory()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "discardUndoHistory"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/discardUndoHistory()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "discardUndoHistory()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/discardundohistory()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/environmentDependencies": {
+  "abstract" : [
+    {
+      "text" : "Environment domains this view consumes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "environmentDependencies"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI20UIEnvironmentChangesV",
+      "text" : "UIEnvironmentChanges"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/environmentDependencies",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "environmentDependencies",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/environmentdependencies"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/environmentDidChange(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "environmentDidChange"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI20UIEnvironmentChangesV",
+      "text" : "UIEnvironmentChanges"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/environmentDidChange(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "environmentDidChange(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/environmentdidchange(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/font": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "font"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:19BitmeadowTypography4FontV",
+      "text" : "Font"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/font",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "font",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/font"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/handleEvent(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "handleEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI5EventV",
+      "text" : "Event"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI13EventHandlingO",
+      "text" : "EventHandling"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/handleEvent(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "handleEvent(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/handleevent(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/hasMarkedText": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hasMarkedText"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/hasMarkedText",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hasMarkedText",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/hasmarkedtext"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/hints": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hints"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI14TextInputHintsV",
+      "text" : "TextInputHints"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/hints",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hints",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/hints"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/init(string:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "string"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/init(string:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(string:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/init(string:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/inputLanguage": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "inputLanguage"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/inputLanguage",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "inputLanguage",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/inputlanguage"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/insertText(_:)": {
+  "abstract" : [
+    {
+      "text" : "Commit final text, replacing any composition and any selection.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "insertText"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/insertText(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "insertText(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/inserttext(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/intrinsicContentSize": {
+  "abstract" : [
+    {
+      "text" : "This view’s natural unconstrained size. Reading it is side-effect free.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "intrinsicContentSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/intrinsicContentSize",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "intrinsicContentSize",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/intrinsiccontentsize"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/isCaretVisible": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isCaretVisible"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/isCaretVisible",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isCaretVisible",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/iscaretvisible"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/layout()": {
+  "abstract" : [
+    {
+      "text" : "Positions subviews using retained state. Use ",
+      "type" : "text"
+    },
+    {
+      "code" : "ViewPropertyUpdating",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " for model reads.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "layout"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/layout()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "layout()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/layout()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/lineLayout": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "lineLayout"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI18TextViewLineLayoutO",
+      "text" : "TextViewLineLayout"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/lineLayout",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "lineLayout",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/linelayout"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/markedRange": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "markedRange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/markedRange",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "markedRange",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/markedrange"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/maximumLength": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "maximumLength"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/maximumLength",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "maximumLength",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/maximumlength"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/measure(_:)": {
+  "abstract" : [
+    {
+      "text" : "Measures a styled hierarchy or a manual view without publishing geometry.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "measure"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI17LayoutConstraintsV",
+      "text" : "LayoutConstraints"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/measure(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "measure(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/measure(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/minimumVisibleLineCount": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "minimumVisibleLineCount"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/minimumVisibleLineCount",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "minimumVisibleLineCount",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/minimumvisiblelinecount"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/onChange": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onChange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI8TextViewC",
+      "text" : "TextView"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/onChange",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onChange",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/onchange"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/onSelectionChange": {
+  "abstract" : [
+    {
+      "text" : "Called after the selection or caret moves, whether by an edit, a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "click, or the keyboard, as ",
+      "type" : "text"
+    },
+    {
+      "code" : "NSTextViewDelegate.textViewDidChangeSelection",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "is.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onSelectionChange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI8TextViewC",
+      "text" : "TextView"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/onSelectionChange",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onSelectionChange",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/onselectionchange"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/onSubmit": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onSubmit"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI8TextViewC",
+      "text" : "TextView"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/onSubmit",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onSubmit",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/onsubmit"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/paragraphStyle": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "paragraphStyle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:19BitmeadowTypography14ParagraphStyleV",
+      "text" : "ParagraphStyle"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/paragraphStyle",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "paragraphStyle",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/paragraphstyle"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/paste()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "paste"
+    },
+    {
+      "kind" : "text",
+      "text" : "() "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/paste()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "paste()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/paste()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/paste(from:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "paste"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "from"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI10PasteboardC",
+      "text" : "Pasteboard"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/paste(from:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "paste(from:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/paste(from:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/performTextInputAction()": {
+  "abstract" : [
+    {
+      "text" : "The input method invoked its primary action (for example Submit).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "performTextInputAction"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/performTextInputAction()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "performTextInputAction()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/performtextinputaction()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/placeholderColor": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "placeholderColor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI5Colora",
+      "text" : "Color"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/placeholderColor",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "placeholderColor",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/placeholdercolor"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/placeholderString": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "placeholderString"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/placeholderString",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "placeholderString",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/placeholderstring"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/resignFirstResponder()": {
+  "abstract" : [
+    {
+      "text" : "Called when this responder is about to lose first-responder status.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Return ",
+      "type" : "text"
+    },
+    {
+      "code" : "false",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " to refuse to give it up.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resignFirstResponder"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/resignFirstResponder()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resignFirstResponder()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/resignfirstresponder()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/retainedHierarchyWillDetach()": {
+  "abstract" : [
+    {
+      "text" : "Called before this view leaves a retained hierarchy or its owning scene",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "disconnects. Subclasses cancel work whose result must not outlive that",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "attachment. The callback runs parent-before-child.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "retainedHierarchyWillDetach"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/retainedHierarchyWillDetach()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "retainedHierarchyWillDetach()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/retainedhierarchywilldetach()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/scrollView": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrollView"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI10ScrollViewC",
+      "text" : "ScrollView"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/scrollView",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrollView",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/scrollview"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/selectAllText()": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectAllText"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/selectAllText()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectAllText()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/selectalltext()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/selectedRange": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectedRange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/selectedRange",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectedRange",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/selectedrange"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/selectionColor": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "selectionColor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI5Colora",
+      "text" : "Color"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/selectionColor",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "selectionColor",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/selectioncolor"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/setMarkedText(_:selectedRange:)": {
+  "abstract" : [
+    {
+      "text" : "Install or update provisional composition text. ",
+      "type" : "text"
+    },
+    {
+      "code" : "selectedRange",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "relative to ",
+      "type" : "text"
+    },
+    {
+      "code" : "string",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setMarkedText"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "selectedRange"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">?)"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/setMarkedText(_:selectedRange:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setMarkedText(_:selectedRange:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/setmarkedtext(_:selectedrange:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/setMarkedTextStyles(_:)": {
+  "abstract" : [
+    {
+      "text" : "Styling metadata for the current marked text.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setMarkedTextStyles"
+    },
+    {
+      "kind" : "text",
+      "text" : "(["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI20TextInputPreeditSpanV",
+      "text" : "TextInputPreeditSpan"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/setMarkedTextStyles(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setMarkedTextStyles(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/setmarkedtextstyles(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/setSelectedRange(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setSelectedRange"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sn",
+      "text" : "Range"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ">)"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/setSelectedRange(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setSelectedRange(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/setselectedrange(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/showsScrollIndicators": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "showsScrollIndicators"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI16ScrollIndicatorsV",
+      "text" : "ScrollIndicators"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/showsScrollIndicators",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "showsScrollIndicators",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/showsscrollindicators"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/stringValue": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "stringValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/stringValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "stringValue",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/stringvalue"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/textColor": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textColor"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI5Colora",
+      "text" : "Color"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textColor",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "textColor",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/textcolor"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/textInputCaretRect": {
+  "abstract" : [
+    {
+      "text" : "Where to place candidate UI, in the client’s own coordinate space. The",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "adapter converts to surface coordinates.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textInputCaretRect"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4Recta",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textInputCaretRect",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "textInputCaretRect",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/textinputcaretrect"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/textInputContentType": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textInputContentType"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI20TextInputContentTypeO",
+      "text" : "TextInputContentType"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textInputContentType",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "textInputContentType",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/textinputcontenttype"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/textInputDidChangeLanguage(_:)": {
+  "abstract" : [
+    {
+      "text" : "The input method selected a language, expressed as a BCP-47 tag.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textInputDidChangeLanguage"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textInputDidChangeLanguage(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "textInputDidChangeLanguage(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/textinputdidchangelanguage(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/textInputHints": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textInputHints"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI14TextInputHintsV",
+      "text" : "TextInputHints"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textInputHints",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "textInputHints",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/textinputhints"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/textInputSurroundingContext()": {
+  "abstract" : [
+    {
+      "text" : "Context for composition, or ",
+      "type" : "text"
+    },
+    {
+      "code" : "nil",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " when the client refuses to provide it.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "A secure field always refuses.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textInputSurroundingContext"
+    },
+    {
+      "kind" : "text",
+      "text" : "() -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI27TextInputSurroundingContextV",
+      "text" : "TextInputSurroundingContext"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textInputSurroundingContext()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "textInputSurroundingContext()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/textinputsurroundingcontext()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/textInsets": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textInsets"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI10EdgeInsetsV",
+      "text" : "EdgeInsets"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/textInsets",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "textInsets",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/textinsets"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/unmarkText()": {
+  "abstract" : [
+    {
+      "text" : "Abandon the composition without committing it.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "unmarkText"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/unmarkText()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "unmarkText()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/unmarktext()"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/TextView/viewportSize": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "viewportSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI4Sizea",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/TextView\/viewportSize",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "viewportSize",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/textview\/viewportsize"
+}
+}
+}

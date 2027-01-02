@@ -1,0 +1,255 @@
+{
+  "abstract" : [
+    {
+      "text" : "A compositor exits with this status when the user quit the session.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "The supervisor then ends the session, where it relaunches a compositor",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "that exits with any other.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages",
+        "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionChildExit"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionChildExit\/sessionEnded"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:24BitmeadowSessionMessages0B9ChildExitO12sessionEndeds5Int32VvpZ",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "static"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "sessionEnded"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s5Int32V",
+        "text" : "Int32"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowSessionMessages"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Type Property",
+    "symbolKind" : "property",
+    "title" : "sessionEnded"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "static"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "sessionEnded"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s5Int32V",
+              "text" : "Int32"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowsessionmessages\/sessionchildexit\/sessionended"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowSessionMessages/documentation/BitmeadowSessionMessages": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowSessionMessages",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowsessionmessages"
+},
+"doc://cloud.bitmeadow.BitmeadowSessionMessages/documentation/BitmeadowSessionMessages/SessionChildExit": {
+  "abstract" : [
+    {
+      "text" : "Exit statuses a session’s children report to its supervisor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SessionChildExit"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionChildExit",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SessionChildExit"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SessionChildExit",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowsessionmessages\/sessionchildexit"
+},
+"doc://cloud.bitmeadow.BitmeadowSessionMessages/documentation/BitmeadowSessionMessages/SessionChildExit/sessionEnded": {
+  "abstract" : [
+    {
+      "text" : "A compositor exits with this status when the user quit the session.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "The supervisor then ends the session, where it relaunches a compositor",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "that exits with any other.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "sessionEnded"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionChildExit\/sessionEnded",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "sessionEnded",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowsessionmessages\/sessionchildexit\/sessionended"
+}
+}
+}

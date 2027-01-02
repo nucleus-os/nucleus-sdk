@@ -1,0 +1,652 @@
+{
+  "abstract" : [
+    {
+      "text" : "One independently backed child in a synchronized Wayland surface tree.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:28BitmeadowWindowClientWayland0A17DesktopSubsurfaceC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "BitmeadowDesktopSubsurface"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowWindowClientWayland"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "BitmeadowDesktopSubsurface"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "BitmeadowDesktopSubsurface"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "BitmeadowDesktopSubsurface"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "A new ",
+              "type" : "text"
+            },
+            {
+              "code" : "wl_subsurface",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " starts synchronized. Child content and surface state",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "therefore remain cached until the root or nearest desynchronized ancestor",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "commits, providing the standard Wayland atomic subtree boundary.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/s8SendableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface\/close()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface\/commit()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface\/placeAbove(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface\/placeBelow(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface\/setOpacity(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface\/setPosition(x:y:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktopsubsurface"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowWindowClientWayland",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland/BitmeadowDesktopSubsurface": {
+  "abstract" : [
+    {
+      "text" : "One independently backed child in a synchronized Wayland surface tree.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopSubsurface"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopSubsurface"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BitmeadowDesktopSubsurface",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktopsubsurface"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland/BitmeadowDesktopSubsurface/close()": {
+  "abstract" : [
+    {
+      "text" : "Destroy the child’s role; the surface itself is destroyed when its",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "last owner releases it. Further calls do nothing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "close"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface\/close()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "close()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktopsubsurface\/close()"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland/BitmeadowDesktopSubsurface/commit()": {
+  "abstract" : [
+    {
+      "text" : "Latch this child’s pending buffer and adjacent state. Because the role is",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "synchronized, nothing becomes visible until the parent subtree commits.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "commit"
+    },
+    {
+      "kind" : "text",
+      "text" : "() "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "BitmeadowDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface\/commit()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "commit()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktopsubsurface\/commit()"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland/BitmeadowDesktopSubsurface/placeAbove(_:)": {
+  "abstract" : [
+    {
+      "text" : "Restack this child directly above ",
+      "type" : "text"
+    },
+    {
+      "code" : "sibling",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", another child of the same parent. The",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "new order applies when the parent commits.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "placeAbove"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0A17DesktopSubsurfaceC",
+      "text" : "BitmeadowDesktopSubsurface"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "BitmeadowDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface\/placeAbove(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "placeAbove(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktopsubsurface\/placeabove(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland/BitmeadowDesktopSubsurface/placeBelow(_:)": {
+  "abstract" : [
+    {
+      "text" : "Restack this child directly below ",
+      "type" : "text"
+    },
+    {
+      "code" : "sibling",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", another child of the same parent. The",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "new order applies when the parent commits.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "placeBelow"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0A17DesktopSubsurfaceC",
+      "text" : "BitmeadowDesktopSubsurface"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "BitmeadowDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface\/placeBelow(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "placeBelow(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktopsubsurface\/placebelow(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland/BitmeadowDesktopSubsurface/setOpacity(_:)": {
+  "abstract" : [
+    {
+      "text" : "Queue a compositor-side alpha multiplier. It becomes current with this",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "surface’s next synchronized commit.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setOpacity"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "BitmeadowDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface\/setOpacity(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setOpacity(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktopsubsurface\/setopacity(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland/BitmeadowDesktopSubsurface/setPosition(x:y:)": {
+  "abstract" : [
+    {
+      "text" : "Queue this child’s offset from its parent surface’s origin, in logical pixels. Like",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "other synchronized state, it applies when the parent commits.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "setPosition"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "BitmeadowDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface\/setPosition(x:y:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "setPosition(x:y:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktopsubsurface\/setposition(x:y:)"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/s8SendableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

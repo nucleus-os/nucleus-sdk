@@ -1,0 +1,455 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUCore8GPUErrorO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "GPUError"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUCore"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "GPUError"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "GPUError"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "GPUError"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.GPUCore\/s5ErrorP",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/s8SendableP",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError\/allocationFailed(label:bytes:)",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError\/deviceUnavailable(_:)",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError\/invalidResource",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError\/pipeline(name:message:)",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError\/shaderLibrary(_:)",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError\/surface(_:)"
+      ],
+      "title" : "Enumeration Cases"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpucore\/gpuerror"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUCore",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/GPUError": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "GPUError"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "GPUError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "GPUError",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpuerror"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/GPUError/allocationFailed(label:bytes:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "allocationFailed"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "label"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "bytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError\/allocationFailed(label:bytes:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "GPUError.allocationFailed(label:bytes:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpuerror\/allocationfailed(label:bytes:)"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/GPUError/deviceUnavailable(_:)": {
+  "abstract" : [
+    {
+      "text" : "No GPU, or one without the required features (Metal 4).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "deviceUnavailable"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError\/deviceUnavailable(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "GPUError.deviceUnavailable(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpuerror\/deviceunavailable(_:)"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/GPUError/invalidResource": {
+  "abstract" : [
+    {
+      "text" : "The resource is unavailable on this device or its descriptor is unsupported.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "invalidResource"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError\/invalidResource",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "GPUError.invalidResource",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpuerror\/invalidresource"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/GPUError/pipeline(name:message:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "pipeline"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "name"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "message"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError\/pipeline(name:message:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "GPUError.pipeline(name:message:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpuerror\/pipeline(name:message:)"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/GPUError/shaderLibrary(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "shaderLibrary"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError\/shaderLibrary(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "GPUError.shaderLibrary(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpuerror\/shaderlibrary(_:)"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/GPUError/surface(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "surface"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/GPUError\/surface(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "GPUError.surface(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/gpuerror\/surface(_:)"
+},
+"doc://cloud.bitmeadow.GPUCore/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUCore/s5ErrorP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/s5ErrorP",
+  "title" : "Swift.Error",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUCore/s8SendableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

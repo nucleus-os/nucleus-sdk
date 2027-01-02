@@ -1,0 +1,1781 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/ApplicationInputEvent"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/ApplicationInputEvent\/init(kind:surfaceID:seatID:deviceID:sequenceID:location:timestampNanoseconds:modifiers:button:activeButtons:pointerTool:pressure:scrollX:scrollY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:key:text:isRepeat:magnification:rotation:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:26BitmeadowApplicationEvents0B10InputEventV4kind9surfaceID04seatH006deviceH008sequenceH08location20timestampNanoseconds9modifiers6button13activeButtons11pointerTool8pressure7scrollX0V1Y0V6Source0V8DetentsX0vX1Y0V5Phase3key4text8isRepeat13magnification8rotationAcA0dE4KindO_0A9Windowing07SurfaceH0VSgAA04SeatH0VAA06DeviceH0VAA0d8SequenceH0V0A8Geometry5PointVs6UInt64VAA0D13ModifierFlagsVAA17PointerButtonCodeVAA16PointerButtonSetVAA07PointerT4KindOS3dAA0d6ScrollW0OS2dAA0d6ScrollY0O0aD011PhysicalKeyVSSSgSbS2dtcfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "kind"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:26BitmeadowApplicationEvents14InputEventKindO",
+        "text" : "InputEventKind"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "surfaceID"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:18BitmeadowWindowing9SurfaceIDV",
+        "text" : "SurfaceID"
+      },
+      {
+        "kind" : "text",
+        "text" : "?, "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "seatID"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:26BitmeadowApplicationEvents6SeatIDV",
+        "text" : "SeatID"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "deviceID"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:26BitmeadowApplicationEvents8DeviceIDV",
+        "text" : "DeviceID"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "sequenceID"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:26BitmeadowApplicationEvents15InputSequenceIDV",
+        "text" : "InputSequenceID"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "location"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:17BitmeadowGeometry5PointV",
+        "text" : "Point"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "timestampNanoseconds"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s6UInt64V",
+        "text" : "UInt64"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "modifiers"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:26BitmeadowApplicationEvents18InputModifierFlagsV",
+        "text" : "InputModifierFlags"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "button"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:26BitmeadowApplicationEvents17PointerButtonCodeV",
+        "text" : "PointerButtonCode"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "activeButtons"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:26BitmeadowApplicationEvents16PointerButtonSetV",
+        "text" : "PointerButtonSet"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "pointerTool"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:26BitmeadowApplicationEvents15PointerToolKindO",
+        "text" : "PointerToolKind"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "pressure"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollX"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollY"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollSource"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:26BitmeadowApplicationEvents17InputScrollSourceO",
+        "text" : "InputScrollSource"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollDetentsX"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollDetentsY"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "scrollPhase"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:26BitmeadowApplicationEvents16InputScrollPhaseO",
+        "text" : "InputScrollPhase"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "key"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:14BitmeadowInput11PhysicalKeyV",
+        "text" : "PhysicalKey"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "text"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:SS",
+        "text" : "String"
+      },
+      {
+        "kind" : "text",
+        "text" : "?, "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "isRepeat"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sb",
+        "text" : "Bool"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "magnification"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "rotation"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowApplicationEvents"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(kind:surfaceID:seatID:deviceID:sequenceID:location:timestampNanoseconds:modifiers:button:activeButtons:pointerTool:pressure:scrollX:scrollY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:key:text:isRepeat:magnification:rotation:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "kind"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputEventKind",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:26BitmeadowApplicationEvents14InputEventKindO",
+              "text" : "InputEventKind"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "surfaceID"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowing\/documentation\/BitmeadowWindowing\/SurfaceID",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:18BitmeadowWindowing9SurfaceIDV",
+              "text" : "SurfaceID"
+            },
+            {
+              "kind" : "text",
+              "text" : "? = nil, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "seatID"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/SeatID",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:26BitmeadowApplicationEvents6SeatIDV",
+              "text" : "SeatID"
+            },
+            {
+              "kind" : "text",
+              "text" : " = SeatID(rawValue: 0), "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "deviceID"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/DeviceID",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:26BitmeadowApplicationEvents8DeviceIDV",
+              "text" : "DeviceID"
+            },
+            {
+              "kind" : "text",
+              "text" : " = DeviceID(rawValue: 0), "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "sequenceID"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputSequenceID",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:26BitmeadowApplicationEvents15InputSequenceIDV",
+              "text" : "InputSequenceID"
+            },
+            {
+              "kind" : "text",
+              "text" : " = InputSequenceID(rawValue: 0), "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "location"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Point",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:17BitmeadowGeometry5PointV",
+              "text" : "Point"
+            },
+            {
+              "kind" : "text",
+              "text" : " = Point(), "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "timestampNanoseconds"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s6UInt64V",
+              "text" : "UInt64"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "modifiers"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputModifierFlags",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:26BitmeadowApplicationEvents18InputModifierFlagsV",
+              "text" : "InputModifierFlags"
+            },
+            {
+              "kind" : "text",
+              "text" : " = [], "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "button"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/PointerButtonCode",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:26BitmeadowApplicationEvents17PointerButtonCodeV",
+              "text" : "PointerButtonCode"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .left, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "activeButtons"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/PointerButtonSet",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:26BitmeadowApplicationEvents16PointerButtonSetV",
+              "text" : "PointerButtonSet"
+            },
+            {
+              "kind" : "text",
+              "text" : " = [], "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "pointerTool"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/PointerToolKind",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:26BitmeadowApplicationEvents15PointerToolKindO",
+              "text" : "PointerToolKind"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .unknown, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "pressure"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollX"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollY"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollSource"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputScrollSource",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:26BitmeadowApplicationEvents17InputScrollSourceO",
+              "text" : "InputScrollSource"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .unknown, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollDetentsX"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollDetentsY"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "scrollPhase"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputScrollPhase",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:26BitmeadowApplicationEvents16InputScrollPhaseO",
+              "text" : "InputScrollPhase"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .none, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "key"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowInput\/documentation\/BitmeadowInput\/PhysicalKey",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:14BitmeadowInput11PhysicalKeyV",
+              "text" : "PhysicalKey"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .unknown, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "text"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SS",
+              "text" : "String"
+            },
+            {
+              "kind" : "text",
+              "text" : "? = nil, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "isRepeat"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sb",
+              "text" : "Bool"
+            },
+            {
+              "kind" : "text",
+              "text" : " = false, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "magnification"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "rotation"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 0)"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowapplicationevents\/applicationinputevent\/init(kind:surfaceid:seatid:deviceid:sequenceid:location:timestampnanoseconds:modifiers:button:activebuttons:pointertool:pressure:scrollx:scrolly:scrollsource:scrolldetentsx:scrolldetentsy:scrollphase:key:text:isrepeat:magnification:rotation-2qla0"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowApplicationEvents",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/ApplicationInputEvent": {
+  "abstract" : [
+    {
+      "text" : "A process- and platform-neutral input record. Platform adapters resolve",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "native codes before constructing this value; UI adapters decide how to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "deliver it into their responder model.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ApplicationInputEvent"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/ApplicationInputEvent",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ApplicationInputEvent"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ApplicationInputEvent",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/applicationinputevent"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/ApplicationInputEvent/init(kind:surfaceID:seatID:deviceID:sequenceID:location:timestampNanoseconds:modifiers:button:activeButtons:pointerTool:pressure:scrollX:scrollY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:key:text:isRepeat:magnification:rotation:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "kind"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26BitmeadowApplicationEvents14InputEventKindO",
+      "text" : "InputEventKind"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "surfaceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18BitmeadowWindowing9SurfaceIDV",
+      "text" : "SurfaceID"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "seatID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26BitmeadowApplicationEvents6SeatIDV",
+      "text" : "SeatID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "deviceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26BitmeadowApplicationEvents8DeviceIDV",
+      "text" : "DeviceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "sequenceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26BitmeadowApplicationEvents15InputSequenceIDV",
+      "text" : "InputSequenceID"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "location"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry5PointV",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "timestampNanoseconds"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "modifiers"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26BitmeadowApplicationEvents18InputModifierFlagsV",
+      "text" : "InputModifierFlags"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "button"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26BitmeadowApplicationEvents17PointerButtonCodeV",
+      "text" : "PointerButtonCode"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "activeButtons"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26BitmeadowApplicationEvents16PointerButtonSetV",
+      "text" : "PointerButtonSet"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pointerTool"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26BitmeadowApplicationEvents15PointerToolKindO",
+      "text" : "PointerToolKind"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pressure"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollX"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollSource"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26BitmeadowApplicationEvents17InputScrollSourceO",
+      "text" : "InputScrollSource"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollDetentsX"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollDetentsY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "scrollPhase"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:26BitmeadowApplicationEvents16InputScrollPhaseO",
+      "text" : "InputScrollPhase"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "key"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:14BitmeadowInput11PhysicalKeyV",
+      "text" : "PhysicalKey"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "isRepeat"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "magnification"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rotation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/ApplicationInputEvent\/init(kind:surfaceID:seatID:deviceID:sequenceID:location:timestampNanoseconds:modifiers:button:activeButtons:pointerTool:pressure:scrollX:scrollY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:key:text:isRepeat:magnification:rotation:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(kind:surfaceID:seatID:deviceID:sequenceID:location:timestampNanoseconds:modifiers:button:activeButtons:pointerTool:pressure:scrollX:scrollY:scrollSource:scrollDetentsX:scrollDetentsY:scrollPhase:key:text:isRepeat:magnification:rotation:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/applicationinputevent\/init(kind:surfaceid:seatid:deviceid:sequenceid:location:timestampnanoseconds:modifiers:button:activebuttons:pointertool:pressure:scrollx:scrolly:scrollsource:scrolldetentsx:scrolldetentsy:scrollphase:key:text:isrepeat:magnification:rotation-2qla0"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/DeviceID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DeviceID"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/DeviceID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DeviceID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DeviceID",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/deviceid"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/InputEventKind": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InputEventKind"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputEventKind",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InputEventKind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InputEventKind",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/inputeventkind"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/InputModifierFlags": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InputModifierFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputModifierFlags",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InputModifierFlags"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InputModifierFlags",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/inputmodifierflags"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/InputScrollPhase": {
+  "abstract" : [
+    {
+      "text" : "Where a scroll or gesture sample falls in its touch sequence.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InputScrollPhase"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputScrollPhase",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InputScrollPhase"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InputScrollPhase",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/inputscrollphase"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/InputScrollSource": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InputScrollSource"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputScrollSource",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InputScrollSource"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InputScrollSource",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/inputscrollsource"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/InputSequenceID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InputSequenceID"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputSequenceID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InputSequenceID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InputSequenceID",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/inputsequenceid"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/PointerButtonCode": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PointerButtonCode"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/PointerButtonCode",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PointerButtonCode"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PointerButtonCode",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/pointerbuttoncode"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/PointerButtonSet": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PointerButtonSet"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/PointerButtonSet",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PointerButtonSet"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PointerButtonSet",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/pointerbuttonset"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/PointerToolKind": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PointerToolKind"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/PointerToolKind",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PointerToolKind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PointerToolKind",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/pointertoolkind"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/SeatID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SeatID"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/SeatID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SeatID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SeatID",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/seatid"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Point": {
+  "abstract" : [
+    {
+      "text" : "A location in a two-dimensional coordinate space.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Point",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Point"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Point",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/point"
+},
+"doc://cloud.bitmeadow.BitmeadowInput/documentation/BitmeadowInput/PhysicalKey": {
+  "abstract" : [
+    {
+      "text" : "A physical key position independent of the keyboard layout.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Adapters report unmapped positions as ",
+      "type" : "text"
+    },
+    {
+      "code" : ".unknown",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and deliver composed text separately.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PhysicalKey"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowInput\/documentation\/BitmeadowInput\/PhysicalKey",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PhysicalKey"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PhysicalKey",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowinput\/physicalkey"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowing/documentation/BitmeadowWindowing/SurfaceID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SurfaceID"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowing\/documentation\/BitmeadowWindowing\/SurfaceID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SurfaceID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SurfaceID",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowing\/surfaceid"
+}
+}
+}

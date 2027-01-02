@@ -1,0 +1,318 @@
+{
+  "abstract" : [
+    {
+      "text" : "This transform followed by ",
+      "type" : "text"
+    },
+    {
+      "code" : "other",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ": a point passes through ",
+      "type" : "text"
+    },
+    {
+      "code" : "self",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "first and ",
+      "type" : "text"
+    },
+    {
+      "code" : "other",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " second, as ",
+      "type" : "text"
+    },
+    {
+      "code" : "CATransform3DConcat",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " does.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Transform"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Transform\/concatenating(_:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:17BitmeadowGeometry9TransformV13concatenatingyA2CF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "concatenating"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:17BitmeadowGeometry9TransformV",
+        "text" : "Transform"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:17BitmeadowGeometry9TransformV",
+        "text" : "Transform"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowGeometry"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "concatenating(_:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "concatenating"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "_"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "other"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Transform",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:17BitmeadowGeometry9TransformV",
+              "text" : "Transform"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Transform",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:17BitmeadowGeometry9TransformV",
+              "text" : "Transform"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowgeometry\/transform\/concatenating(_:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowGeometry",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Transform": {
+  "abstract" : [
+    {
+      "text" : "A column-major 4×4 transform acting on column vectors.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Transform"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Transform",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Transform"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Transform",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/transform"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Transform/concatenating(_:)": {
+  "abstract" : [
+    {
+      "text" : "This transform followed by ",
+      "type" : "text"
+    },
+    {
+      "code" : "other",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ": a point passes through ",
+      "type" : "text"
+    },
+    {
+      "code" : "self",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "first and ",
+      "type" : "text"
+    },
+    {
+      "code" : "other",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " second, as ",
+      "type" : "text"
+    },
+    {
+      "code" : "CATransform3DConcat",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " does.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "concatenating"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry9TransformV",
+      "text" : "Transform"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry9TransformV",
+      "text" : "Transform"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Transform\/concatenating(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "concatenating(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/transform\/concatenating(_:)"
+}
+}
+}

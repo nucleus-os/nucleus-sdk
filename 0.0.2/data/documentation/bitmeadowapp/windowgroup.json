@@ -1,0 +1,520 @@
+{
+  "abstract" : [
+    {
+      "text" : "A scene presenting a window whose content is ",
+      "type" : "text"
+    },
+    {
+      "code" : "Content",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". The trailing closure builds the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "root view; an optional title names the window.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:12BitmeadowApp11WindowGroupV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "WindowGroup"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowApp"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "WindowGroup"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "WindowGroup"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "WindowGroup"
+            },
+            {
+              "kind" : "text",
+              "text" : "<"
+            },
+            {
+              "kind" : "genericParameter",
+              "text" : "Content"
+            },
+            {
+              "kind" : "text",
+              "text" : "> "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "where"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Content"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/View",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:11BitmeadowUI4ViewC",
+              "text" : "View"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "code" : [
+            "WindowGroup { RootView() }",
+            "WindowGroup(\"Inspector\") { InspectorView() }"
+          ],
+          "syntax" : null,
+          "type" : "codeListing"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/Scene",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApp\/s8SendableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApp\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup\/init(_:role:activationPolicy:content:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Type-Aliases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup\/Body"
+      ],
+      "title" : "Type Aliases"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup\/Scene-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowapp\/windowgroup"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowApp",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp"
+},
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp/Scene": {
+  "abstract" : [
+    {
+      "text" : "A part of an app’s window content. Conform a ",
+      "type" : "text"
+    },
+    {
+      "code" : "struct",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and describe your windows in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; compose scenes by returning them from another scene’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Scene"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/Scene",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Scene"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Scene",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp\/scene"
+},
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp/WindowGroup": {
+  "abstract" : [
+    {
+      "text" : "A scene presenting a window whose content is ",
+      "type" : "text"
+    },
+    {
+      "code" : "Content",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". The trailing closure builds the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "root view; an optional title names the window.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "WindowGroup"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "WindowGroup"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "WindowGroup",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp\/windowgroup"
+},
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp/WindowGroup/Body": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Body"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup\/Body",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Body"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "WindowGroup.Body",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp\/windowgroup\/body"
+},
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp/WindowGroup/Scene-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup\/Scene-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Scene Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp\/windowgroup\/scene-implementations"
+},
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp/WindowGroup/init(_:role:activationPolicy:content:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "role"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:11BitmeadowUI10WindowRoleO",
+      "text" : "WindowRole"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "activationPolicy"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:12BitmeadowApp21SceneActivationPolicyO",
+      "text" : "SceneActivationPolicy"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "content"
+    },
+    {
+      "kind" : "text",
+      "text" : ": () "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Content"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/WindowGroup\/init(_:role:activationPolicy:content:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(_:role:activationPolicy:content:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp\/windowgroup\/init(_:role:activationpolicy:content:)"
+},
+"doc://cloud.bitmeadow.BitmeadowApp/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowApp/s8SendableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowUI/documentation/BitmeadowUI/View": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowUI\/documentation\/BitmeadowUI\/View",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "View"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "View",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowui\/view"
+}
+}
+}

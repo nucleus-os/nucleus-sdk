@@ -1,0 +1,450 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "BitmeadowApplicationEvents",
+    "modules" : [
+      {
+        "name" : "BitmeadowApplicationEvents"
+      }
+    ],
+    "role" : "collection",
+    "roleHeading" : "Framework",
+    "symbolKind" : "module",
+    "title" : "BitmeadowApplicationEvents"
+  },
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Structures",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/ApplicationInputEvent",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/DeviceID",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputModifierFlags",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputSequenceID",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/PointerButtonCode",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/PointerButtonSet",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/SeatID"
+      ],
+      "title" : "Structures"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputEventKind",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputScrollPhase",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputScrollSource",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/PointerToolKind"
+      ],
+      "title" : "Enumerations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowapplicationevents"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowApplicationEvents",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/ApplicationInputEvent": {
+  "abstract" : [
+    {
+      "text" : "A process- and platform-neutral input record. Platform adapters resolve",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "native codes before constructing this value; UI adapters decide how to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "deliver it into their responder model.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ApplicationInputEvent"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/ApplicationInputEvent",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ApplicationInputEvent"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ApplicationInputEvent",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/applicationinputevent"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/DeviceID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DeviceID"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/DeviceID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DeviceID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DeviceID",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/deviceid"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/InputEventKind": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InputEventKind"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputEventKind",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InputEventKind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InputEventKind",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/inputeventkind"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/InputModifierFlags": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InputModifierFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputModifierFlags",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InputModifierFlags"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InputModifierFlags",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/inputmodifierflags"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/InputScrollPhase": {
+  "abstract" : [
+    {
+      "text" : "Where a scroll or gesture sample falls in its touch sequence.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InputScrollPhase"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputScrollPhase",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InputScrollPhase"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InputScrollPhase",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/inputscrollphase"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/InputScrollSource": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InputScrollSource"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputScrollSource",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InputScrollSource"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InputScrollSource",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/inputscrollsource"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/InputSequenceID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "InputSequenceID"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/InputSequenceID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "InputSequenceID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "InputSequenceID",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/inputsequenceid"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/PointerButtonCode": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PointerButtonCode"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/PointerButtonCode",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PointerButtonCode"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PointerButtonCode",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/pointerbuttoncode"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/PointerButtonSet": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PointerButtonSet"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/PointerButtonSet",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PointerButtonSet"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PointerButtonSet",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/pointerbuttonset"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/PointerToolKind": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PointerToolKind"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/PointerToolKind",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PointerToolKind"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PointerToolKind",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/pointertoolkind"
+},
+"doc://cloud.bitmeadow.BitmeadowApplicationEvents/documentation/BitmeadowApplicationEvents/SeatID": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SeatID"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApplicationEvents\/documentation\/BitmeadowApplicationEvents\/SeatID",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SeatID"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SeatID",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapplicationevents\/seatid"
+}
+}
+}

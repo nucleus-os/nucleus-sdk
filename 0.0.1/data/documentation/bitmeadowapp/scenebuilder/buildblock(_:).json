@@ -1,0 +1,420 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp",
+        "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/SceneBuilder"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/SceneBuilder\/buildBlock(_:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:12BitmeadowApp12SceneBuilderO10buildBlockyAA01_C4ListVAA0C0_pd_tFZ",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "static"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "buildBlock"
+      },
+      {
+        "kind" : "text",
+        "text" : "(any "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:12BitmeadowApp5SceneP",
+        "text" : "Scene"
+      },
+      {
+        "kind" : "text",
+        "text" : "...) -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "text" : "_SceneList"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowApp"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Type Method",
+    "symbolKind" : "method",
+    "title" : "buildBlock(_:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "static"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "buildBlock"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "_"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "scenes"
+            },
+            {
+              "kind" : "text",
+              "text" : ": any "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/Scene",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:12BitmeadowApp5SceneP",
+              "text" : "Scene"
+            },
+            {
+              "kind" : "text",
+              "text" : "...) -> "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "_SceneList"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowapp\/scenebuilder\/buildblock(_:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowApp",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp"
+},
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp/Scene": {
+  "abstract" : [
+    {
+      "text" : "A part of an app’s window content. Conform a ",
+      "type" : "text"
+    },
+    {
+      "code" : "struct",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " and describe your windows in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; compose scenes by returning them from another scene’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Scene"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/Scene",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Scene"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Scene",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp\/scene"
+},
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp/SceneBuilder": {
+  "abstract" : [
+    {
+      "text" : "Result builder for scene bodies (",
+      "type" : "text"
+    },
+    {
+      "code" : "@SceneBuilder var body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "). Normalizes each scene to an",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "existential and collects a block into a ",
+      "type" : "text"
+    },
+    {
+      "code" : "_SceneList",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", with the usual optional \/ either \/",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "array forms so ",
+      "type" : "text"
+    },
+    {
+      "code" : "if",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", ",
+      "type" : "text"
+    },
+    {
+      "code" : "if\/else",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", and ",
+      "type" : "text"
+    },
+    {
+      "code" : "for",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " work in a body. ",
+      "type" : "text"
+    },
+    {
+      "code" : "@MainActor",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " because the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "scenes it constructs are main-actor-isolated (",
+      "type" : "text"
+    },
+    {
+      "code" : "Scene",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is ",
+      "type" : "text"
+    },
+    {
+      "code" : "@MainActor",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ").",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SceneBuilder"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/SceneBuilder",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SceneBuilder"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SceneBuilder",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp\/scenebuilder"
+},
+"doc://cloud.bitmeadow.BitmeadowApp/documentation/BitmeadowApp/SceneBuilder/buildBlock(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "buildBlock"
+    },
+    {
+      "kind" : "text",
+      "text" : "(any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:12BitmeadowApp5SceneP",
+      "text" : "Scene"
+    },
+    {
+      "kind" : "text",
+      "text" : "...) -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "_SceneList"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowApp\/documentation\/BitmeadowApp\/SceneBuilder\/buildBlock(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "buildBlock(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowapp\/scenebuilder\/buildblock(_:)"
+}
+}
+}

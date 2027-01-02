@@ -1,0 +1,217 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "BitmeadowDmaBuf",
+    "modules" : [
+      {
+        "name" : "BitmeadowDmaBuf"
+      }
+    ],
+    "role" : "collection",
+    "roleHeading" : "Framework",
+    "symbolKind" : "module",
+    "title" : "BitmeadowDmaBuf"
+  },
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Structures",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufFormat",
+        "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufImageFrame",
+        "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufImagePlane",
+        "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufTarget"
+      ],
+      "title" : "Structures"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowdmabuf"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowDmaBuf",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf"
+},
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf/DmaBufFormat": {
+  "abstract" : [
+    {
+      "text" : "A DRM format and the layout modifier a buffer is allocated with.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufFormat"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufFormat",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufFormat"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufFormat",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf\/dmabufformat"
+},
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf/DmaBufImageFrame": {
+  "abstract" : [
+    {
+      "text" : "One frame a producer hands to an ",
+      "type" : "text"
+    },
+    {
+      "code" : "ExternalImageView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufImageFrame"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufImageFrame",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufImageFrame"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufImageFrame",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf\/dmabufimageframe"
+},
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf/DmaBufImagePlane": {
+  "abstract" : [
+    {
+      "text" : "One memory plane of a DMA-BUF frame.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufImagePlane"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufImagePlane",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufImagePlane"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufImagePlane",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf\/dmabufimageplane"
+},
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf/DmaBufTarget": {
+  "abstract" : [
+    {
+      "text" : "Where a producer allocates frames the renderer can import.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufTarget"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufTarget",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufTarget"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufTarget",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf\/dmabuftarget"
+}
+}
+}

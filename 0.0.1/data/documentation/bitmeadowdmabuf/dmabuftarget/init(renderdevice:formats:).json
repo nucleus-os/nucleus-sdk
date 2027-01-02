@@ -1,0 +1,288 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf",
+        "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufTarget"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufTarget\/init(renderDevice:formats:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15BitmeadowDmaBuf0bC6TargetV12renderDevice7formatsACs6UInt64V_SayAA0bC6FormatVGtcfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "renderDevice"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s6UInt64V",
+        "text" : "UInt64"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "formats"
+      },
+      {
+        "kind" : "text",
+        "text" : ": ["
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15BitmeadowDmaBuf0bC6FormatV",
+        "text" : "DmaBufFormat"
+      },
+      {
+        "kind" : "text",
+        "text" : "])"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowDmaBuf"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(renderDevice:formats:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "renderDevice"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s6UInt64V",
+              "text" : "UInt64"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "formats"
+            },
+            {
+              "kind" : "text",
+              "text" : ": ["
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufFormat",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15BitmeadowDmaBuf0bC6FormatV",
+              "text" : "DmaBufFormat"
+            },
+            {
+              "kind" : "text",
+              "text" : "])"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowdmabuf\/dmabuftarget\/init(renderdevice:formats:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowDmaBuf",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf"
+},
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf/DmaBufFormat": {
+  "abstract" : [
+    {
+      "text" : "A DRM format and the layout modifier a buffer is allocated with.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufFormat"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufFormat",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufFormat"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufFormat",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf\/dmabufformat"
+},
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf/DmaBufTarget": {
+  "abstract" : [
+    {
+      "text" : "Where a producer allocates frames the renderer can import.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufTarget"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufTarget",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufTarget"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufTarget",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf\/dmabuftarget"
+},
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf/DmaBufTarget/init(renderDevice:formats:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "renderDevice"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "formats"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15BitmeadowDmaBuf0bC6FormatV",
+      "text" : "DmaBufFormat"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufTarget\/init(renderDevice:formats:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(renderDevice:formats:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf\/dmabuftarget\/init(renderdevice:formats:)"
+}
+}
+}

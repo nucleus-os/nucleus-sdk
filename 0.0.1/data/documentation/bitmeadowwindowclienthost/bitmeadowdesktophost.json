@@ -1,0 +1,926 @@
+{
+  "abstract" : [
+    {
+      "text" : "The public Linux desktop host boundary.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:25BitmeadowWindowClientHost0a7DesktopD0C",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "BitmeadowDesktopHost"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowWindowClientHost"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "BitmeadowDesktopHost"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "BitmeadowDesktopHost"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "BitmeadowDesktopHost"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "This object owns one process-local Wayland connection, Linux reactor,",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "retained scene store, application host bundle, text system, and renderer.",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "Product frameworks compose policy and views around this host; they do not",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "construct client protocol or presentation implementations themselves.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/s8SendableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/init(configuration:asyncRenderWakeSink:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/capabilities",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/onLifecycleEvent"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/capability(for:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/createPopup(parent:configuration:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/createSubsurface(parent:configuration:)-2niba",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/createSubsurface(parent:configuration:)-7rdvv",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/createWindow(configuration:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/runMainLoop(_:)"
+      ],
+      "title" : "Type Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowWindowClientHost",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost": {
+  "abstract" : [
+    {
+      "text" : "The public Linux desktop host boundary.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopHost"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopHost"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BitmeadowDesktopHost",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost/capabilities": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "capabilities"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0A21DesktopCapabilityKindO",
+      "text" : "BitmeadowDesktopCapabilityKind"
+    },
+    {
+      "kind" : "text",
+      "text" : " : "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0A17DesktopCapabilityC",
+      "text" : "BitmeadowDesktopCapability"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/capabilities",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "capabilities",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/capabilities"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost/capability(for:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "capability"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "for"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0A21DesktopCapabilityKindO",
+      "text" : "BitmeadowDesktopCapabilityKind"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0A17DesktopCapabilityC",
+      "text" : "BitmeadowDesktopCapability"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/capability(for:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "capability(for:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/capability(for:)"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost/createPopup(parent:configuration:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createPopup"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "parent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0a7DesktopB0C",
+      "text" : "BitmeadowDesktopWindow"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0A25DesktopPopupConfigurationV",
+      "text" : "BitmeadowDesktopPopupConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "BitmeadowDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0A12DesktopPopupC",
+      "text" : "BitmeadowDesktopPopup"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/createPopup(parent:configuration:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createPopup(parent:configuration:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/createpopup(parent:configuration:)"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost/createSubsurface(parent:configuration:)-2niba": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createSubsurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "parent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0a7DesktopB0C",
+      "text" : "BitmeadowDesktopWindow"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0A30DesktopSubsurfaceConfigurationV",
+      "text" : "BitmeadowDesktopSubsurfaceConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "BitmeadowDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0A17DesktopSubsurfaceC",
+      "text" : "BitmeadowDesktopSubsurface"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/createSubsurface(parent:configuration:)-2niba",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createSubsurface(parent:configuration:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/createsubsurface(parent:configuration:)-2niba"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost/createSubsurface(parent:configuration:)-7rdvv": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createSubsurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "parent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0A17DesktopSubsurfaceC",
+      "text" : "BitmeadowDesktopSubsurface"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0A30DesktopSubsurfaceConfigurationV",
+      "text" : "BitmeadowDesktopSubsurfaceConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "BitmeadowDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0A17DesktopSubsurfaceC",
+      "text" : "BitmeadowDesktopSubsurface"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/createSubsurface(parent:configuration:)-7rdvv",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createSubsurface(parent:configuration:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/createsubsurface(parent:configuration:)-7rdvv"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost/createWindow(configuration:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createWindow"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB13ConfigurationV",
+      "text" : "BitmeadowDesktopWindowConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "BitmeadowDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0a7DesktopB0C",
+      "text" : "BitmeadowDesktopWindow"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/createWindow(configuration:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createWindow(configuration:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/createwindow(configuration:)"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost/init(configuration:asyncRenderWakeSink:)": {
+  "abstract" : [
+    {
+      "text" : "Connect and await the initial Wayland globals before creating the renderer.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "Call from the desktop main loop. Returns nil outside that loop, on",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "cancellation, connection failure, startup timeout or device failure.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "An inherited display descriptor transfers to the host on entry.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:25BitmeadowWindowClientHost0a7DesktopD13ConfigurationV",
+      "text" : "BitmeadowDesktopHostConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "asyncRenderWakeSink"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:18BitmeadowRendering19AsyncRenderWakeSinkP",
+      "text" : "AsyncRenderWakeSink"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/init(configuration:asyncRenderWakeSink:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(configuration:asyncRenderWakeSink:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/init(configuration:asyncrenderwakesink:)"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost/onLifecycleEvent": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onLifecycleEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0A21DesktopLifecycleEventO",
+      "text" : "BitmeadowDesktopLifecycleEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/onLifecycleEvent",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onLifecycleEvent",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/onlifecycleevent"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost/runMainLoop(_:)": {
+  "abstract" : [
+    {
+      "text" : "Run a standalone desktop process on the main thread. Call this from",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "a synchronous entry point and construct the host inside ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "The process exits with the status returned by ",
+      "type" : "text"
+    },
+    {
+      "code" : "body",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "runMainLoop"
+    },
+    {
+      "kind" : "text",
+      "text" : "(() "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5NeverO",
+      "text" : "Never"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/runMainLoop(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "runMainLoop(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/runmainloop(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/s8SendableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

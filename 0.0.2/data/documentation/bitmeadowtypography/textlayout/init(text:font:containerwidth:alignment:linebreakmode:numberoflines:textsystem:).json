@@ -1,0 +1,648 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography",
+        "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextLayout"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextLayout\/init(text:font:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:19BitmeadowTypography10TextLayoutV4text4font14containerWidth9alignment13lineBreakMode13numberOfLines0E6SystemACSS_AA4FontVSdSg0aC7Metrics0C9AlignmentOAN04LinekL0OSiAA0cP0Ctcfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "text"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:SS",
+        "text" : "String"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "font"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:19BitmeadowTypography4FontV",
+        "text" : "Font"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "containerWidth"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Sd",
+        "text" : "Double"
+      },
+      {
+        "kind" : "text",
+        "text" : "?, "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "alignment"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:20BitmeadowTextMetrics0B9AlignmentO",
+        "text" : "TextAlignment"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "lineBreakMode"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:20BitmeadowTextMetrics13LineBreakModeO",
+        "text" : "LineBreakMode"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "numberOfLines"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "textSystem"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:19BitmeadowTypography10TextSystemC",
+        "text" : "TextSystem"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowTypography"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(text:font:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "text"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SS",
+              "text" : "String"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "font"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/Font",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:19BitmeadowTypography4FontV",
+              "text" : "Font"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "containerWidth"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Sd",
+              "text" : "Double"
+            },
+            {
+              "kind" : "text",
+              "text" : "? = nil, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "alignment"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextMetrics\/documentation\/BitmeadowTextMetrics\/TextAlignment",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:20BitmeadowTextMetrics0B9AlignmentO",
+              "text" : "TextAlignment"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .leading, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "lineBreakMode"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextMetrics\/documentation\/BitmeadowTextMetrics\/LineBreakMode",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:20BitmeadowTextMetrics13LineBreakModeO",
+              "text" : "LineBreakMode"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .byClipping, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "numberOfLines"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : " = 1, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "textSystem"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextSystem",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:19BitmeadowTypography10TextSystemC",
+              "text" : "TextSystem"
+            },
+            {
+              "kind" : "text",
+              "text" : ")"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowtypography\/textlayout\/init(text:font:containerwidth:alignment:linebreakmode:numberoflines:textsystem:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowTextMetrics/documentation/BitmeadowTextMetrics/LineBreakMode": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "LineBreakMode"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextMetrics\/documentation\/BitmeadowTextMetrics\/LineBreakMode",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "LineBreakMode"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "LineBreakMode",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextmetrics\/linebreakmode"
+},
+"doc://cloud.bitmeadow.BitmeadowTextMetrics/documentation/BitmeadowTextMetrics/TextAlignment": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextAlignment"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextMetrics\/documentation\/BitmeadowTextMetrics\/TextAlignment",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextAlignment"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextAlignment",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextmetrics\/textalignment"
+},
+"doc://cloud.bitmeadow.BitmeadowTypography/documentation/BitmeadowTypography": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowTypography",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtypography"
+},
+"doc://cloud.bitmeadow.BitmeadowTypography/documentation/BitmeadowTypography/Font": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Font"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/Font",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Font"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Font",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtypography\/font"
+},
+"doc://cloud.bitmeadow.BitmeadowTypography/documentation/BitmeadowTypography/TextLayout": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextLayout"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextLayout",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextLayout"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextLayout",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtypography\/textlayout"
+},
+"doc://cloud.bitmeadow.BitmeadowTypography/documentation/BitmeadowTypography/TextLayout/init(text:font:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "font"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:19BitmeadowTypography4FontV",
+      "text" : "Font"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "containerWidth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "alignment"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:20BitmeadowTextMetrics0B9AlignmentO",
+      "text" : "TextAlignment"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "lineBreakMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:20BitmeadowTextMetrics13LineBreakModeO",
+      "text" : "LineBreakMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "numberOfLines"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "textSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:19BitmeadowTypography10TextSystemC",
+      "text" : "TextSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextLayout\/init(text:font:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(text:font:containerWidth:alignment:lineBreakMode:numberOfLines:textSystem:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtypography\/textlayout\/init(text:font:containerwidth:alignment:linebreakmode:numberoflines:textsystem:)"
+},
+"doc://cloud.bitmeadow.BitmeadowTypography/documentation/BitmeadowTypography/TextSystem": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextSystem"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextSystem",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextSystem"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextSystem",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtypography\/textsystem"
+}
+}
+}

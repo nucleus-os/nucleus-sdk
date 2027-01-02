@@ -1,0 +1,1404 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUCore13TextureFormatO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "TextureFormat"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUCore"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "TextureFormat"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "TextureFormat"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@frozen"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "TextureFormat"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.GPUCore\/s15BitwiseCopyableP",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/s12CaseIterableP",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/s8CopyableP",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/SQ",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/s9EscapableP",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/SH",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/SY",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/s8SendableP",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bc4RUnorm",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bc5RgUnorm",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bc7RgbaUnorm",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bc7RgbaUnormSrgb",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bgra8Unorm",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bgra8UnormSrgb",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/depth32Float",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/depth32FloatStencil8",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/r16Float",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/r32Float",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/r32Uint",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/r8Uint",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/r8Unorm",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rg16Float",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rg16Unorm",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rg32Float",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rg32Uint",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rgba16Float",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rgba16Uint",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rgba32Float",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rgba8Unorm",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rgba8UnormSrgb"
+      ],
+      "title" : "Enumeration Cases"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/blockBytes",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bytesPerPixel",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/hasStencil",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/isDepth",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rawValue-swift.property"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/levelBytes(width:height:)",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rowBytes(width:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Aliases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/AllCases-swift.typealias",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/RawValue-swift.typealias"
+      ],
+      "title" : "Type Aliases"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/allCases-swift.type.property"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/Equatable-Implementations",
+        "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/RawRepresentable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpucore\/textureformat"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.GPUCore/SH": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUCore/SQ": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUCore/SY": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUCore",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextureFormat"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextureFormat"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextureFormat",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/AllCases-swift.typealias": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AllCases"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/AllCases-swift.typealias",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AllCases"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextureFormat.AllCases",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/allcases-swift.typealias"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/equatable-implementations"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/RawRepresentable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/RawRepresentable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "RawRepresentable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rawrepresentable-implementations"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/RawValue-swift.typealias": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "typealias"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RawValue"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/RawValue-swift.typealias",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RawValue"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextureFormat.RawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rawvalue-swift.typealias"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/allCases-swift.type.property": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "allCases"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:7GPUCore13TextureFormatO",
+      "text" : "TextureFormat"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/allCases-swift.type.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "allCases",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/allcases-swift.type.property"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/bc4RUnorm": {
+  "abstract" : [
+    {
+      "text" : "Block-compressed, 4×4 texel blocks: BC4 (one channel, 8 bytes a block), BC5 (two, 16),",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "BC7 (RGBA, 16). Apple-silicon Macs and desktop Vulkan support all three.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bc4RUnorm"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bc4RUnorm",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.bc4RUnorm",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/bc4runorm"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/bc5RgUnorm": {
+  "abstract" : [
+    {
+      "text" : "Block-compressed, 4×4 texel blocks: BC4 (one channel, 8 bytes a block), BC5 (two, 16),",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "BC7 (RGBA, 16). Apple-silicon Macs and desktop Vulkan support all three.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bc5RgUnorm"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bc5RgUnorm",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.bc5RgUnorm",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/bc5rgunorm"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/bc7RgbaUnorm": {
+  "abstract" : [
+    {
+      "text" : "Block-compressed, 4×4 texel blocks: BC4 (one channel, 8 bytes a block), BC5 (two, 16),",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "BC7 (RGBA, 16). Apple-silicon Macs and desktop Vulkan support all three.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bc7RgbaUnorm"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bc7RgbaUnorm",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.bc7RgbaUnorm",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/bc7rgbaunorm"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/bc7RgbaUnormSrgb": {
+  "abstract" : [
+    {
+      "text" : "Block-compressed, 4×4 texel blocks: BC4 (one channel, 8 bytes a block), BC5 (two, 16),",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "BC7 (RGBA, 16). Apple-silicon Macs and desktop Vulkan support all three.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bc7RgbaUnormSrgb"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bc7RgbaUnormSrgb",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.bc7RgbaUnormSrgb",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/bc7rgbaunormsrgb"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/bgra8Unorm": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bgra8Unorm"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bgra8Unorm",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.bgra8Unorm",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/bgra8unorm"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/bgra8UnormSrgb": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bgra8UnormSrgb"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bgra8UnormSrgb",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.bgra8UnormSrgb",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/bgra8unormsrgb"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/blockBytes": {
+  "abstract" : [
+    {
+      "text" : "Bytes per block for block-compressed formats (blocks are 4×4 texels), or nil.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "blockBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/blockBytes",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "blockBytes",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/blockbytes"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/bytesPerPixel": {
+  "abstract" : [
+    {
+      "text" : "Bytes per texel of an uncompressed format (0 for block-compressed ones).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "bytesPerPixel"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/bytesPerPixel",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "bytesPerPixel",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/bytesperpixel"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/depth32Float": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "depth32Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/depth32Float",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.depth32Float",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/depth32float"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/depth32FloatStencil8": {
+  "abstract" : [
+    {
+      "text" : "Depth with an 8-bit stencil plane (the mirror’s aperture mask). Renderable and sampled as",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "depth; never CPU-written.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "depth32FloatStencil8"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/depth32FloatStencil8",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.depth32FloatStencil8",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/depth32floatstencil8"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/hasStencil": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hasStencil"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/hasStencil",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hasStencil",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/hasstencil"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/init(rawvalue:)"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/isDepth": {
+  "abstract" : [
+    {
+      "text" : "Depth formats: attached as a pass’s depth target.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isDepth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/isDepth",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isDepth",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/isdepth"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/levelBytes(width:height:)": {
+  "abstract" : [
+    {
+      "text" : "Bytes of a whole ",
+      "type" : "text"
+    },
+    {
+      "code" : "width",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " × ",
+      "type" : "text"
+    },
+    {
+      "code" : "height",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " level.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "levelBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/levelBytes(width:height:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "levelBytes(width:height:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/levelbytes(width:height:)"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/r16Float": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "r16Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/r16Float",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.r16Float",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/r16float"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/r32Float": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "r32Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/r32Float",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.r32Float",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/r32float"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/r32Uint": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "r32Uint"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/r32Uint",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.r32Uint",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/r32uint"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/r8Uint": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "r8Uint"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/r8Uint",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.r8Uint",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/r8uint"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/r8Unorm": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "r8Unorm"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/r8Unorm",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.r8Unorm",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/r8unorm"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/rawValue-swift.property": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rawValue-swift.property",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rawvalue-swift.property"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/rg16Float": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rg16Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rg16Float",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.rg16Float",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rg16float"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/rg16Unorm": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rg16Unorm"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rg16Unorm",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.rg16Unorm",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rg16unorm"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/rg32Float": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rg32Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rg32Float",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.rg32Float",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rg32float"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/rg32Uint": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rg32Uint"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rg32Uint",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.rg32Uint",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rg32uint"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/rgba16Float": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rgba16Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rgba16Float",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.rgba16Float",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rgba16float"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/rgba16Uint": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rgba16Uint"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rgba16Uint",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.rgba16Uint",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rgba16uint"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/rgba32Float": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rgba32Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rgba32Float",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.rgba32Float",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rgba32float"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/rgba8Unorm": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rgba8Unorm"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rgba8Unorm",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.rgba8Unorm",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rgba8unorm"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/rgba8UnormSrgb": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rgba8UnormSrgb"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rgba8UnormSrgb",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "TextureFormat.rgba8UnormSrgb",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rgba8unormsrgb"
+},
+"doc://cloud.bitmeadow.GPUCore/documentation/GPUCore/TextureFormat/rowBytes(width:)": {
+  "abstract" : [
+    {
+      "text" : "Bytes per row of a level ",
+      "type" : "text"
+    },
+    {
+      "code" : "width",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " texels wide (a row of blocks when compressed).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rowBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/documentation\/GPUCore\/TextureFormat\/rowBytes(width:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rowBytes(width:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpucore\/textureformat\/rowbytes(width:)"
+},
+"doc://cloud.bitmeadow.GPUCore/s12CaseIterableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/s12CaseIterableP",
+  "title" : "Swift.CaseIterable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUCore/s15BitwiseCopyableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/s15BitwiseCopyableP",
+  "title" : "Swift.BitwiseCopyable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUCore/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUCore/s8CopyableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/s8CopyableP",
+  "title" : "Swift.Copyable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUCore/s8SendableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUCore/s9EscapableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUCore\/s9EscapableP",
+  "title" : "Swift.Escapable",
+  "type" : "unresolvable"
+}
+}
+}

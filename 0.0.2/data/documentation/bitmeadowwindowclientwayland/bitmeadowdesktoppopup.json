@@ -1,0 +1,307 @@
+{
+  "abstract" : [
+    {
+      "text" : "A popup surface, such as a menu, anchored to a rectangle within a parent window.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopPopup"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:28BitmeadowWindowClientWayland0A12DesktopPopupC",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "class"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "BitmeadowDesktopPopup"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowWindowClientWayland"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "BitmeadowDesktopPopup"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Class",
+    "symbolKind" : "class",
+    "title" : "BitmeadowDesktopPopup"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "class"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "BitmeadowDesktopPopup"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/s8SendableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopPopup\/onEvent"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopPopup\/close()"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktoppopup"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowWindowClientWayland",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland/BitmeadowDesktopPopup": {
+  "abstract" : [
+    {
+      "text" : "A popup surface, such as a menu, anchored to a rectangle within a parent window.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopPopup"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopPopup",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopPopup"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BitmeadowDesktopPopup",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktoppopup"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland/BitmeadowDesktopPopup/close()": {
+  "abstract" : [
+    {
+      "text" : "Destroy the popup’s role; the surface itself is destroyed when its",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "last owner releases it. Further calls do nothing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "close"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopPopup\/close()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "close()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktoppopup\/close()"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland/BitmeadowDesktopPopup/onEvent": {
+  "abstract" : [
+    {
+      "text" : "Receives the compositor’s placement configures and the popup’s dismissal. A",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "configure is acknowledged by the next commit.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "onEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": (("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0A17DesktopPopupEventO",
+      "text" : "BitmeadowDesktopPopupEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopPopup\/onEvent",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "onEvent",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktoppopup\/onevent"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/s8SendableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

@@ -1,0 +1,1028 @@
+{
+  "abstract" : [
+    {
+      "text" : "An axis-aligned rectangle with a half-open containment rule.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:17BitmeadowGeometry4RectV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "Rect"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowGeometry"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "Rect"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "Rect"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@frozen"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "Rect"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/s15BitwiseCopyableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/s8CopyableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/SQ",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/s8SendableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Operators",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/==(_:_:)"
+      ],
+      "title" : "Operators"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/init(origin:size:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/init(x:y:width:height:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/corners",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/height",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/isEmpty",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/isFinite",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/origin",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/size",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/width",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/x",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/y"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/contains(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/insetBy(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/insetBy(dx:dy:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/union(_:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/zero"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowgeometry\/rect"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowGeometry/SQ": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowGeometry",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect": {
+  "abstract" : [
+    {
+      "text" : "An axis-aligned rectangle with a half-open containment rule.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Rect"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "Rect",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/==(_:_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "=="
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry4RectV",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry4RectV",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/==(_:_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "==(_:_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/==(_:_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/equatable-implementations"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/contains(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "contains"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry5PointV",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/contains(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "contains(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/contains(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/corners": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "corners"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry5PointV",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : "]"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/corners",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "corners",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/corners"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/height": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/height",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "height",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/height"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/init(origin:size:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "origin"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry5PointV",
+      "text" : "Point"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "size"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry4SizeV",
+      "text" : "Size"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/init(origin:size:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(origin:size:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/init(origin:size:)"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/init(x:y:width:height:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/init(x:y:width:height:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(x:y:width:height:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/init(x:y:width:height:)"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/insetBy(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "insetBy"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry4RectV",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/insetBy(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "insetBy(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/insetby(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/insetBy(dx:dy:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "insetBy"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "dx"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "dy"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry4RectV",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/insetBy(dx:dy:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "insetBy(dx:dy:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/insetby(dx:dy:)"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/isEmpty": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isEmpty"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/isEmpty",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isEmpty",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/isempty"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/isFinite": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isFinite"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/isFinite",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isFinite",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/isfinite"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/origin": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "origin"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry5PointV",
+      "text" : "Point"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/origin",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "origin",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/origin"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/size": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "size"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry4SizeV",
+      "text" : "Size"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/size",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "size",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/size"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/union(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "union"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry4RectV",
+      "text" : "Rect"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry4RectV",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/union(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "union(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/union(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/width": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/width",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "width",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/width"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/x": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/x",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "x",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/x"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/y": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sd",
+      "text" : "Double"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/y",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "y",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/y"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/documentation/BitmeadowGeometry/Rect/zero": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "zero"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGeometry4RectV",
+      "text" : "Rect"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/documentation\/BitmeadowGeometry\/Rect\/zero",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "zero",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgeometry\/rect\/zero"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/s15BitwiseCopyableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/s15BitwiseCopyableP",
+  "title" : "Swift.BitwiseCopyable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/s8CopyableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/s8CopyableP",
+  "title" : "Swift.Copyable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowGeometry/s8SendableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGeometry\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

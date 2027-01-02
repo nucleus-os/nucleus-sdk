@@ -1,0 +1,719 @@
+{
+  "abstract" : [
+    {
+      "text" : "A uniquely owned heap buffer that is zeroed before its allocation is released.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:20BitmeadowTextEditing11SecureBytesV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "SecureBytes"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowTextEditing"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "SecureBytes"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "SecureBytes"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "SecureBytes"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Swift ",
+              "type" : "text"
+            },
+            {
+              "code" : "String",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " storage cannot be scrubbed: it is copy-on-write, small values can",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "live inline, and the compiler may create copies. A credential therefore leaves",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "text storage through this type and has one statically enforced owner thereafter.",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "Moving ",
+              "type" : "text"
+            },
+            {
+              "code" : "SecureBytes",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " transfers that allocation; copying it is not permitted.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "The unsafe implementation has four invariants:",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        },
+        {
+          "items" : [
+            {
+              "content" : [
+                {
+                  "inlineContent" : [
+                    {
+                      "code" : "storage.count",
+                      "type" : "codeVoice"
+                    },
+                    {
+                      "text" : " is the requested nonnegative capacity for the owner’s lifetime.",
+                      "type" : "text"
+                    }
+                  ],
+                  "type" : "paragraph"
+                }
+              ]
+            },
+            {
+              "content" : [
+                {
+                  "inlineContent" : [
+                    {
+                      "text" : "A nonempty ",
+                      "type" : "text"
+                    },
+                    {
+                      "code" : "storage",
+                      "type" : "codeVoice"
+                    },
+                    {
+                      "text" : " has an allocation of exactly ",
+                      "type" : "text"
+                    },
+                    {
+                      "code" : "storage.count",
+                      "type" : "codeVoice"
+                    },
+                    {
+                      "text" : " initialized bytes.",
+                      "type" : "text"
+                    }
+                  ],
+                  "type" : "paragraph"
+                }
+              ]
+            },
+            {
+              "content" : [
+                {
+                  "inlineContent" : [
+                    {
+                      "text" : "No pointer to ",
+                      "type" : "text"
+                    },
+                    {
+                      "code" : "storage",
+                      "type" : "codeVoice"
+                    },
+                    {
+                      "text" : " escapes a ",
+                      "type" : "text"
+                    },
+                    {
+                      "code" : "withUnsafe*Bytes",
+                      "type" : "codeVoice"
+                    },
+                    {
+                      "text" : " call.",
+                      "type" : "text"
+                    }
+                  ],
+                  "type" : "paragraph"
+                }
+              ]
+            },
+            {
+              "content" : [
+                {
+                  "inlineContent" : [
+                    {
+                      "code" : "deinit",
+                      "type" : "codeVoice"
+                    },
+                    {
+                      "text" : " performs a non-elidable zeroization before releasing the allocation.",
+                      "type" : "text"
+                    }
+                  ],
+                  "type" : "paragraph"
+                }
+              ]
+            }
+          ],
+          "type" : "unorderedList"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/init(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/init(count:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/init(utf8:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/count",
+        "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/isEmpty"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/scrub()",
+        "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/withUnsafeBytes(_:)",
+        "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/withUnsafeMutableBytes(_:)"
+      ],
+      "title" : "Instance Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowtextediting\/securebytes"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowTextEditing",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting"
+},
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing/SecureBytes": {
+  "abstract" : [
+    {
+      "text" : "A uniquely owned heap buffer that is zeroed before its allocation is released.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SecureBytes"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SecureBytes"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SecureBytes",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting\/securebytes"
+},
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing/SecureBytes/count": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "count"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/count",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "count",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting\/securebytes\/count"
+},
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing/SecureBytes/init(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "(["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/init(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting\/securebytes\/init(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing/SecureBytes/init(count:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "count"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/init(count:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(count:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting\/securebytes\/init(count:)"
+},
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing/SecureBytes/init(utf8:)": {
+  "abstract" : [
+    {
+      "text" : "Copy ",
+      "type" : "text"
+    },
+    {
+      "code" : "string",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "’s UTF-8 into scrubable storage.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "utf8"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/init(utf8:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(utf8:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting\/securebytes\/init(utf8:)"
+},
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing/SecureBytes/isEmpty": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "isEmpty"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/isEmpty",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "isEmpty",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting\/securebytes\/isempty"
+},
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing/SecureBytes/scrub()": {
+  "abstract" : [
+    {
+      "text" : "Zero the contents now while retaining the initialized allocation.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "scrub"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/scrub()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "scrub()",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting\/securebytes\/scrub()"
+},
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing/SecureBytes/withUnsafeBytes(_:)": {
+  "abstract" : [
+    {
+      "text" : "Borrow the allocation for an operation that genuinely requires a pointer.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "withUnsafeBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">(("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SW",
+      "text" : "UnsafeRawBufferPointer"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "rethrows"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/withUnsafeBytes(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "withUnsafeBytes(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting\/securebytes\/withunsafebytes(_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing/SecureBytes/withUnsafeMutableBytes(_:)": {
+  "abstract" : [
+    {
+      "text" : "Mutably borrow the allocation for a genuine pointer boundary.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "withUnsafeMutableBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : "<"
+    },
+    {
+      "kind" : "genericParameter",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ">(("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sw",
+      "text" : "UnsafeMutableRawBufferPointer"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "rethrows"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "T"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/SecureBytes\/withUnsafeMutableBytes(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "withUnsafeMutableBytes(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting\/securebytes\/withunsafemutablebytes(_:)"
+}
+}
+}

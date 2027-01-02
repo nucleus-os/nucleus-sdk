@@ -1,0 +1,2292 @@
+{
+  "abstract" : [
+    {
+      "text" : "One paint draw command. Passed as a ",
+      "type" : "text"
+    },
+    {
+      "code" : "Span",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " between Swift modules in the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "same process — there is no serialization and no second implementation, so",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "kind",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is stored as the enum itself rather than a raw discriminant plus a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "lossy accessor.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:17BitmeadowGraphics12PaintCommandV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "PaintCommand"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowGraphics"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "PaintCommand"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "PaintCommand"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "PaintCommand"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Variable-length data (path verbs\/points, gradient stops, effect uniforms)",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "is not inlined here: it rides a parallel payload blob at",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "code" : "payloadOffset ..< payloadOffset + payloadLength",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : ". That split is by",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "inlineContent" : [
+                {
+                  "text" : "lifetime",
+                  "type" : "text"
+                }
+              ],
+              "type" : "emphasis"
+            },
+            {
+              "text" : " — per-frame data goes in the blob, while stable expensive",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "resources (images, text layouts, compiled SkSL) keep handle registrars.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/SQ",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/s8SendableP",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Operators",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/==(_:_:)"
+      ],
+      "title" : "Operators"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/init(kind:flags:shading:blend:x:y:w:h:radius:strokeWidth:fontSize:alpha:blurSigma:saturation:color:imageHandle:textLayoutHandle:effectHandle:payloadOffset:payloadLength:transformA:transformB:transformC:transformD:transformTX:transformTY:stroke:antialias:evenOddFill:tintsImage:strokeCap:strokeJoin:transform:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/alpha",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/antialias",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/blend",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/blurSigma",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/color",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/effectHandle",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/evenOddFill",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/flags",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/fontSize",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/h",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/hasValidFlags",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/imageHandle",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/kind",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/payloadLength",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/payloadOffset",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/radius",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/saturation",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/shading",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/stroke",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/strokeCap",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/strokeJoin",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/strokeWidth",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/textLayoutHandle",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/tintsImage",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transform",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transformA",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transformB",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transformC",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transformD",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transformTX",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transformTY",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/w",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/x",
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/y"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Instance-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/hasValidPayloadRange(count:)"
+      ],
+      "title" : "Instance Methods"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/Equatable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowgraphics\/paintcommand"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowGraphics/SQ": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowGraphics",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand": {
+  "abstract" : [
+    {
+      "text" : "One paint draw command. Passed as a ",
+      "type" : "text"
+    },
+    {
+      "code" : "Span",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " between Swift modules in the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "same process — there is no serialization and no second implementation, so",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "kind",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " is stored as the enum itself rather than a raw discriminant plus a",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "lossy accessor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PaintCommand"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PaintCommand"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PaintCommand",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/==(_:_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "=="
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics12PaintCommandV",
+      "text" : "PaintCommand"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics12PaintCommandV",
+      "text" : "PaintCommand"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/==(_:_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "==(_:_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/==(_:_:)"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/equatable-implementations"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/alpha": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "alpha"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/alpha",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "alpha",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/alpha"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/antialias": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "antialias"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/antialias",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "antialias",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/antialias"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/blend": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "blend"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics14PaintBlendModeO",
+      "text" : "PaintBlendMode"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/blend",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "blend",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/blend"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/blurSigma": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "blurSigma"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/blurSigma",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "blurSigma",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/blursigma"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/color": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "color"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics5ColorV",
+      "text" : "Color"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/color",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "color",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/color"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/effectHandle": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "effectHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/effectHandle",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "effectHandle",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/effecthandle"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/evenOddFill": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "evenOddFill"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/evenOddFill",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "evenOddFill",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/evenoddfill"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/flags": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "flags"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics17PaintCommandFlagsV",
+      "text" : "PaintCommandFlags"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/flags",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "flags",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/flags"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/fontSize": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "fontSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/fontSize",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "fontSize",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/fontsize"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/h": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "h"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/h",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "h",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/h"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/hasValidFlags": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hasValidFlags"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/hasValidFlags",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hasValidFlags",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/hasvalidflags"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/hasValidPayloadRange(count:)": {
+  "abstract" : [
+    {
+      "text" : "Whether the payload slice fits in a blob of ",
+      "type" : "text"
+    },
+    {
+      "code" : "count",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " bytes on this target.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "hasValidPayloadRange"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "count"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/hasValidPayloadRange(count:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "hasValidPayloadRange(count:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/hasvalidpayloadrange(count:)"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/imageHandle": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "imageHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/imageHandle",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "imageHandle",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/imagehandle"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/init(kind:flags:shading:blend:x:y:w:h:radius:strokeWidth:fontSize:alpha:blurSigma:saturation:color:imageHandle:textLayoutHandle:effectHandle:payloadOffset:payloadLength:transformA:transformB:transformC:transformD:transformTX:transformTY:stroke:antialias:evenOddFill:tintsImage:strokeCap:strokeJoin:transform:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "kind"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics16PaintCommandKindO",
+      "text" : "PaintCommandKind"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "flags"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics17PaintCommandFlagsV",
+      "text" : "PaintCommandFlags"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "shading"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics12PaintShadingO",
+      "text" : "PaintShading"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "blend"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics14PaintBlendModeO",
+      "text" : "PaintBlendMode"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "w"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "h"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "radius"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "strokeWidth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "fontSize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "alpha"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "blurSigma"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "saturation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "color"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics5ColorV",
+      "text" : "Color"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "imageHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "textLayoutHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "effectHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "payloadOffset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "payloadLength"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transformA"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transformB"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transformC"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transformD"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transformTX"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transformTY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "stroke"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "antialias"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "evenOddFill"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "tintsImage"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "strokeCap"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics14PaintStrokeCapO",
+      "text" : "PaintStrokeCap"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "strokeJoin"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics15PaintStrokeJoinO",
+      "text" : "PaintStrokeJoin"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "transform"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics14PaintTransformV",
+      "text" : "PaintTransform"
+    },
+    {
+      "kind" : "text",
+      "text" : "?)"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/init(kind:flags:shading:blend:x:y:w:h:radius:strokeWidth:fontSize:alpha:blurSigma:saturation:color:imageHandle:textLayoutHandle:effectHandle:payloadOffset:payloadLength:transformA:transformB:transformC:transformD:transformTX:transformTY:stroke:antialias:evenOddFill:tintsImage:strokeCap:strokeJoin:transform:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(kind:flags:shading:blend:x:y:w:h:radius:strokeWidth:fontSize:alpha:blurSigma:saturation:color:imageHandle:textLayoutHandle:effectHandle:payloadOffset:payloadLength:transformA:transformB:transformC:transformD:transformTX:transformTY:stroke:antialias:evenOddFill:tintsImage:strokeCap:strokeJoin:transform:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/init(kind:flags:shading:blend:x:y:w:h:radius:strokewidth:fontsize:alpha:blursigma:saturation:color:imagehandle:textlayouthandle:effecthandle:payloadoffset:payloadlength:transforma:transformb:transformc:transformd:transformtx:transformty:str-6y1jl"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/kind": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "kind"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics16PaintCommandKindO",
+      "text" : "PaintCommandKind"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/kind",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "kind",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/kind"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/payloadLength": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "payloadLength"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/payloadLength",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "payloadLength",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/payloadlength"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/payloadOffset": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "payloadOffset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt32V",
+      "text" : "UInt32"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/payloadOffset",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "payloadOffset",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/payloadoffset"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/radius": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "radius"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/radius",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "radius",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/radius"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/saturation": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "saturation"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/saturation",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "saturation",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/saturation"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/shading": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "shading"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics12PaintShadingO",
+      "text" : "PaintShading"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/shading",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "shading",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/shading"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/stroke": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "stroke"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/stroke",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "stroke",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/stroke"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/strokeCap": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "strokeCap"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics14PaintStrokeCapO",
+      "text" : "PaintStrokeCap"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/strokeCap",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "strokeCap",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/strokecap"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/strokeJoin": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "strokeJoin"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics15PaintStrokeJoinO",
+      "text" : "PaintStrokeJoin"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/strokeJoin",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "strokeJoin",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/strokejoin"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/strokeWidth": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "strokeWidth"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/strokeWidth",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "strokeWidth",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/strokewidth"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/textLayoutHandle": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textLayoutHandle"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/textLayoutHandle",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "textLayoutHandle",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/textlayouthandle"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/tintsImage": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tintsImage"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/tintsImage",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "tintsImage",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/tintsimage"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/transform": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transform"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:17BitmeadowGraphics14PaintTransformV",
+      "text" : "PaintTransform"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transform",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transform",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/transform"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/transformA": {
+  "abstract" : [
+    {
+      "text" : "An affine transform (a, b, c, d, tx, ty), meaningful only with",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : ".hasTransform",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Geometry remains local and the renderer composes this",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "matrix with backing scale.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transformA"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transformA",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transformA",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/transforma"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/transformB": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transformB"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transformB",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transformB",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/transformb"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/transformC": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transformC"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transformC",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transformC",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/transformc"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/transformD": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transformD"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transformD",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transformD",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/transformd"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/transformTX": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transformTX"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transformTX",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transformTX",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/transformtx"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/transformTY": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "transformTY"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/transformTY",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "transformTY",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/transformty"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/w": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "w"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/w",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "w",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/w"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/x": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "x"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/x",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "x",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/x"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/documentation/BitmeadowGraphics/PaintCommand/y": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "y"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sf",
+      "text" : "Float"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/documentation\/BitmeadowGraphics\/PaintCommand\/y",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "y",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowgraphics\/paintcommand\/y"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.BitmeadowGraphics/s8SendableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowGraphics\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

@@ -1,0 +1,597 @@
+{
+  "abstract" : [
+    {
+      "text" : "A floating-point scalar with the transcendental functions the math needs (the platform’s",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "libm, which is what glam calls through Rust’s std as well).",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.GPUMath\/documentation\/GPUMath"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.GPUMath\/documentation\/GPUMath\/MathScalar"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:7GPUMath10MathScalarP",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "protocol"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "MathScalar"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "GPUMath"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "MathScalar"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Protocol",
+    "symbolKind" : "protocol",
+    "title" : "MathScalar"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "protocol"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "MathScalar"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SB",
+              "text" : "BinaryFloatingPoint"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Se",
+              "text" : "Decodable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SE",
+              "text" : "Encodable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s10SIMDScalarP",
+              "text" : "SIMDScalar"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s8SendableP",
+              "text" : "Sendable"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "where"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Self"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s10SIMDScalarP12SIMD2StorageQa",
+              "text" : "SIMD2Storage"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s15BitwiseCopyableP",
+              "text" : "BitwiseCopyable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Self"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s10SIMDScalarP12SIMD2StorageQa",
+              "text" : "SIMD2Storage"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s8SendableP",
+              "text" : "Sendable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Self"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s10SIMDScalarP12SIMD4StorageQa",
+              "text" : "SIMD4Storage"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s15BitwiseCopyableP",
+              "text" : "BitwiseCopyable"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "text" : "Self"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s10SIMDScalarP12SIMD4StorageQa",
+              "text" : "SIMD4Storage"
+            },
+            {
+              "kind" : "text",
+              "text" : " : "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s8SendableP",
+              "text" : "Sendable"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.GPUMath\/s18AdditiveArithmeticP",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/SB",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/s15BitwiseCopyableP",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/SL",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/Se",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/SE",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/SQ",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/s25ExpressibleByFloatLiteralP",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/s27ExpressibleByIntegerLiteralP",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/SF",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/SH",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/Sj",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/s10SIMDScalarP",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/s8SendableP",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/s16SendableMetatypeP",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/s13SignedNumericP",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/Sx"
+      ],
+      "kind" : "relationships",
+      "title" : "Inherits From",
+      "type" : "inheritsFrom"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Type-Methods",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.GPUMath\/documentation\/GPUMath\/MathScalar\/cos(_:)",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/documentation\/GPUMath\/MathScalar\/sin(_:)",
+        "doc:\/\/cloud.bitmeadow.GPUMath\/documentation\/GPUMath\/MathScalar\/tan(_:)"
+      ],
+      "title" : "Type Methods"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/gpumath\/mathscalar"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.GPUMath/SB": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/SB",
+  "title" : "Swift.BinaryFloatingPoint",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/SE": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/SE",
+  "title" : "Swift.Encodable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/SF": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/SF",
+  "title" : "Swift.FloatingPoint",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/SH": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/SL": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/SL",
+  "title" : "Swift.Comparable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/SQ": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/Se": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/Se",
+  "title" : "Swift.Decodable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/Sj": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/Sj",
+  "title" : "Swift.Numeric",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/Sx": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/Sx",
+  "title" : "Swift.Strideable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/documentation/GPUMath": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/documentation\/GPUMath",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "GPUMath",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath"
+},
+"doc://cloud.bitmeadow.GPUMath/documentation/GPUMath/MathScalar": {
+  "abstract" : [
+    {
+      "text" : "A floating-point scalar with the transcendental functions the math needs (the platform’s",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "libm, which is what glam calls through Rust’s std as well).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "protocol"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MathScalar"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/documentation\/GPUMath\/MathScalar",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MathScalar"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MathScalar",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/mathscalar"
+},
+"doc://cloud.bitmeadow.GPUMath/documentation/GPUMath/MathScalar/cos(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "cos"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/documentation\/GPUMath\/MathScalar\/cos(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "cos(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/mathscalar\/cos(_:)"
+},
+"doc://cloud.bitmeadow.GPUMath/documentation/GPUMath/MathScalar/sin(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "sin"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/documentation\/GPUMath\/MathScalar\/sin(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "sin(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/mathscalar\/sin(_:)"
+},
+"doc://cloud.bitmeadow.GPUMath/documentation/GPUMath/MathScalar/tan(_:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "tan"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "text" : "Self"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/documentation\/GPUMath\/MathScalar\/tan(_:)",
+  "kind" : "symbol",
+  "required" : true,
+  "role" : "symbol",
+  "title" : "tan(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/gpumath\/mathscalar\/tan(_:)"
+},
+"doc://cloud.bitmeadow.GPUMath/s10SIMDScalarP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/s10SIMDScalarP",
+  "title" : "Swift.SIMDScalar",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/s13SignedNumericP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/s13SignedNumericP",
+  "title" : "Swift.SignedNumeric",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/s15BitwiseCopyableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/s15BitwiseCopyableP",
+  "title" : "Swift.BitwiseCopyable",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/s18AdditiveArithmeticP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/s18AdditiveArithmeticP",
+  "title" : "Swift.AdditiveArithmetic",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/s25ExpressibleByFloatLiteralP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/s25ExpressibleByFloatLiteralP",
+  "title" : "Swift.ExpressibleByFloatLiteral",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/s27ExpressibleByIntegerLiteralP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/s27ExpressibleByIntegerLiteralP",
+  "title" : "Swift.ExpressibleByIntegerLiteral",
+  "type" : "unresolvable"
+},
+"doc://cloud.bitmeadow.GPUMath/s8SendableP": {
+  "identifier" : "doc:\/\/cloud.bitmeadow.GPUMath\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

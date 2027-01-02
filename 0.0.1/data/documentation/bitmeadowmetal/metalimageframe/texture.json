@@ -1,0 +1,303 @@
+{
+  "abstract" : [
+    {
+      "text" : "The rendered image, created on the view’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "metalDevice",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Its size must",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "equal the view’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "pixelSize",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". It is a two-dimensional texture that",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "shaders can read, of 8 bits a channel in RGBA or BGRA order, sRGB or",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "not, of 10 bits a color channel in either order, or ",
+      "type" : "text"
+    },
+    {
+      "code" : "rgba16Float",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal",
+        "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame\/texture"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:14BitmeadowMetal0B10ImageFrameV7textureSo10MTLTexture_pvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "texture"
+      },
+      {
+        "kind" : "text",
+        "text" : ": any "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "c:objc(pl)MTLTexture",
+        "text" : "MTLTexture"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowMetal"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "texture"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "texture"
+            },
+            {
+              "kind" : "text",
+              "text" : ": any "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "c:objc(pl)MTLTexture",
+              "text" : "MTLTexture"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowmetal\/metalimageframe\/texture"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowMetal/documentation/BitmeadowMetal": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowMetal",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowmetal"
+},
+"doc://cloud.bitmeadow.BitmeadowMetal/documentation/BitmeadowMetal/MetalImageFrame": {
+  "abstract" : [
+    {
+      "text" : "One frame a producer hands to an ",
+      "type" : "text"
+    },
+    {
+      "code" : "ExternalImageView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MetalImageFrame"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MetalImageFrame"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MetalImageFrame",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowmetal\/metalimageframe"
+},
+"doc://cloud.bitmeadow.BitmeadowMetal/documentation/BitmeadowMetal/MetalImageFrame/texture": {
+  "abstract" : [
+    {
+      "text" : "The rendered image, created on the view’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "metalDevice",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Its size must",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "equal the view’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "pixelSize",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". It is a two-dimensional texture that",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "shaders can read, of 8 bits a channel in RGBA or BGRA order, sRGB or",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "not, of 10 bits a color channel in either order, or ",
+      "type" : "text"
+    },
+    {
+      "code" : "rgba16Float",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "texture"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(pl)MTLTexture",
+      "text" : "MTLTexture"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame\/texture",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "texture",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowmetal\/metalimageframe\/texture"
+}
+}
+}

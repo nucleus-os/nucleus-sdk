@@ -1,0 +1,485 @@
+{
+  "abstract" : [
+    {
+      "text" : "Replace the current receiver. Calls are synchronous, may overlap or",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "reenter, and include the prefix and newline within the UTF-8 limit.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "A truncated line ends at a scalar boundary. Without a receiver,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "native platforms use their fallback and standalone Wasm drops output.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowDiagnostics\/documentation\/BitmeadowDiagnostics",
+        "doc:\/\/cloud.bitmeadow.BitmeadowDiagnostics\/documentation\/BitmeadowDiagnostics\/BitmeadowLogging"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowDiagnostics\/documentation\/BitmeadowDiagnostics\/BitmeadowLogging\/install(maximumRecordBytes:receive:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:20BitmeadowDiagnostics0A7LoggingO7install18maximumRecordBytes7receiveAC12RegistrationCSi_ySSYbctFZ",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "static"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "install"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "maximumRecordBytes"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "receive"
+      },
+      {
+        "kind" : "text",
+        "text" : ": ("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:SS",
+        "text" : "String"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s4Voida",
+        "text" : "Void"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:20BitmeadowDiagnostics0A7LoggingO",
+        "text" : "BitmeadowLogging"
+      },
+      {
+        "kind" : "text",
+        "text" : "."
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:20BitmeadowDiagnostics0A7LoggingO12RegistrationC",
+        "text" : "Registration"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowDiagnostics"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Type Method",
+    "symbolKind" : "method",
+    "title" : "install(maximumRecordBytes:receive:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "static"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "install"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "maximumRecordBytes"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "receive"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "attribute",
+              "text" : "@escaping "
+            },
+            {
+              "kind" : "attribute",
+              "text" : "@Sendable"
+            },
+            {
+              "kind" : "text",
+              "text" : " ("
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SS",
+              "text" : "String"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s4Voida",
+              "text" : "Void"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDiagnostics\/documentation\/BitmeadowDiagnostics\/BitmeadowLogging",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:20BitmeadowDiagnostics0A7LoggingO",
+              "text" : "BitmeadowLogging"
+            },
+            {
+              "kind" : "text",
+              "text" : "."
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDiagnostics\/documentation\/BitmeadowDiagnostics\/BitmeadowLogging\/Registration",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:20BitmeadowDiagnostics0A7LoggingO12RegistrationC",
+              "text" : "Registration"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowdiagnostics\/bitmeadowlogging\/install(maximumrecordbytes:receive:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowDiagnostics/documentation/BitmeadowDiagnostics": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDiagnostics\/documentation\/BitmeadowDiagnostics",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowDiagnostics",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdiagnostics"
+},
+"doc://cloud.bitmeadow.BitmeadowDiagnostics/documentation/BitmeadowDiagnostics/BitmeadowLogging": {
+  "abstract" : [
+    {
+      "text" : "Process-wide diagnostic delivery.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowLogging"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDiagnostics\/documentation\/BitmeadowDiagnostics\/BitmeadowLogging",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowLogging"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BitmeadowLogging",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdiagnostics\/bitmeadowlogging"
+},
+"doc://cloud.bitmeadow.BitmeadowDiagnostics/documentation/BitmeadowDiagnostics/BitmeadowLogging/Registration": {
+  "abstract" : [
+    {
+      "text" : "Identifies one installation. The destination stays installed until",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "replaced or explicitly cancelled, even if this token is released.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "Registration"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDiagnostics\/documentation\/BitmeadowDiagnostics\/BitmeadowLogging\/Registration",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "Registration"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BitmeadowLogging.Registration",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdiagnostics\/bitmeadowlogging\/registration"
+},
+"doc://cloud.bitmeadow.BitmeadowDiagnostics/documentation/BitmeadowDiagnostics/BitmeadowLogging/install(maximumRecordBytes:receive:)": {
+  "abstract" : [
+    {
+      "text" : "Replace the current receiver. Calls are synchronous, may overlap or",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "reenter, and include the prefix and newline within the UTF-8 limit.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "A truncated line ends at a scalar boundary. Without a receiver,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "native platforms use their fallback and standalone Wasm drops output.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "install"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "maximumRecordBytes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "receive"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:20BitmeadowDiagnostics0A7LoggingO",
+      "text" : "BitmeadowLogging"
+    },
+    {
+      "kind" : "text",
+      "text" : "."
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:20BitmeadowDiagnostics0A7LoggingO12RegistrationC",
+      "text" : "Registration"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDiagnostics\/documentation\/BitmeadowDiagnostics\/BitmeadowLogging\/install(maximumRecordBytes:receive:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "install(maximumRecordBytes:receive:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdiagnostics\/bitmeadowlogging\/install(maximumrecordbytes:receive:)"
+}
+}
+}

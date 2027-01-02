@@ -1,0 +1,245 @@
+{
+  "abstract" : [
+    {
+      "text" : "The real text, always — masking is a presentation concern and applies to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "displayText",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", never to what is stored or edited.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing",
+        "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/TextEditorModel"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/TextEditorModel\/text"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:20BitmeadowTextEditing0B11EditorModelV4textSSvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "text"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:SS",
+        "text" : "String"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowTextEditing"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "text"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "text"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SS",
+              "text" : "String"
+            },
+            {
+              "kind" : "text",
+              "text" : " { "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "get"
+            },
+            {
+              "kind" : "text",
+              "text" : " }"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowtextediting\/texteditormodel\/text"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowTextEditing",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting"
+},
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing/TextEditorModel": {
+  "abstract" : [
+    {
+      "text" : "The editing model behind ",
+      "type" : "text"
+    },
+    {
+      "code" : "TextField",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ": text, selection, composition, and undo.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextEditorModel"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/TextEditorModel",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextEditorModel"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextEditorModel",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting\/texteditormodel"
+},
+"doc://cloud.bitmeadow.BitmeadowTextEditing/documentation/BitmeadowTextEditing/TextEditorModel/text": {
+  "abstract" : [
+    {
+      "text" : "The real text, always — masking is a presentation concern and applies to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "code" : "displayText",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", never to what is stored or edited.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextEditing\/documentation\/BitmeadowTextEditing\/TextEditorModel\/text",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "text",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextediting\/texteditormodel\/text"
+}
+}
+}

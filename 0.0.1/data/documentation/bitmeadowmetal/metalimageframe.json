@@ -1,0 +1,503 @@
+{
+  "abstract" : [
+    {
+      "text" : "One frame a producer hands to an ",
+      "type" : "text"
+    },
+    {
+      "code" : "ExternalImageView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:14BitmeadowMetal0B10ImageFrameV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "MetalImageFrame"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowMetal"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "MetalImageFrame"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "MetalImageFrame"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "MetalImageFrame"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame\/init(texture:event:readyValue:releaseValue:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame\/event",
+        "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame\/readyValue",
+        "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame\/releaseValue",
+        "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame\/texture"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowmetal\/metalimageframe"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowMetal/documentation/BitmeadowMetal": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowMetal",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowmetal"
+},
+"doc://cloud.bitmeadow.BitmeadowMetal/documentation/BitmeadowMetal/MetalImageFrame": {
+  "abstract" : [
+    {
+      "text" : "One frame a producer hands to an ",
+      "type" : "text"
+    },
+    {
+      "code" : "ExternalImageView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "MetalImageFrame"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "MetalImageFrame"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "MetalImageFrame",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowmetal\/metalimageframe"
+},
+"doc://cloud.bitmeadow.BitmeadowMetal/documentation/BitmeadowMetal/MetalImageFrame/event": {
+  "abstract" : [
+    {
+      "text" : "The event that orders the frame against composition, created on the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "same device.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "event"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(pl)MTLSharedEvent",
+      "text" : "MTLSharedEvent"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame\/event",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "event",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowmetal\/metalimageframe\/event"
+},
+"doc://cloud.bitmeadow.BitmeadowMetal/documentation/BitmeadowMetal/MetalImageFrame/init(texture:event:readyValue:releaseValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "texture"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(pl)MTLTexture",
+      "text" : "MTLTexture"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "event"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(pl)MTLSharedEvent",
+      "text" : "MTLSharedEvent"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "readyValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "releaseValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame\/init(texture:event:readyValue:releaseValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(texture:event:readyValue:releaseValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowmetal\/metalimageframe\/init(texture:event:readyvalue:releasevalue:)"
+},
+"doc://cloud.bitmeadow.BitmeadowMetal/documentation/BitmeadowMetal/MetalImageFrame/readyValue": {
+  "abstract" : [
+    {
+      "text" : "The value ",
+      "type" : "text"
+    },
+    {
+      "code" : "event",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " reaches once the producer’s render completes.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "readyValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame\/readyValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "readyValue",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowmetal\/metalimageframe\/readyvalue"
+},
+"doc://cloud.bitmeadow.BitmeadowMetal/documentation/BitmeadowMetal/MetalImageFrame/releaseValue": {
+  "abstract" : [
+    {
+      "text" : "The value the renderer signals on ",
+      "type" : "text"
+    },
+    {
+      "code" : "event",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " once no composition will",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "sample the texture again.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "releaseValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s6UInt64V",
+      "text" : "UInt64"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame\/releaseValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "releaseValue",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowmetal\/metalimageframe\/releasevalue"
+},
+"doc://cloud.bitmeadow.BitmeadowMetal/documentation/BitmeadowMetal/MetalImageFrame/texture": {
+  "abstract" : [
+    {
+      "text" : "The rendered image, created on the view’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "metalDevice",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". Its size must",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "equal the view’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "pixelSize",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ". It is a two-dimensional texture that",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "shaders can read, of 8 bits a channel in RGBA or BGRA order, sRGB or",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "not, of 10 bits a color channel in either order, or ",
+      "type" : "text"
+    },
+    {
+      "code" : "rgba16Float",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "texture"
+    },
+    {
+      "kind" : "text",
+      "text" : ": any "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:objc(pl)MTLTexture",
+      "text" : "MTLTexture"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowMetal\/documentation\/BitmeadowMetal\/MetalImageFrame\/texture",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "texture",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowmetal\/metalimageframe\/texture"
+}
+}
+}

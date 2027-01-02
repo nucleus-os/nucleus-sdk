@@ -1,0 +1,234 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowAnimation\/documentation\/BitmeadowAnimation"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "BitmeadowAnimation",
+    "modules" : [
+      {
+        "name" : "BitmeadowAnimation"
+      }
+    ],
+    "role" : "collection",
+    "roleHeading" : "Framework",
+    "symbolKind" : "module",
+    "title" : "BitmeadowAnimation"
+  },
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Structures",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowAnimation\/documentation\/BitmeadowAnimation\/BezierCurve",
+        "doc:\/\/cloud.bitmeadow.BitmeadowAnimation\/documentation\/BitmeadowAnimation\/SpringCurve"
+      ],
+      "title" : "Structures"
+    },
+    {
+      "anchor" : "Enumerations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/cloud.bitmeadow.BitmeadowAnimation\/documentation\/BitmeadowAnimation\/AnimationCurve"
+      ],
+      "title" : "Enumerations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowanimation"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowAnimation/documentation/BitmeadowAnimation": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowAnimation\/documentation\/BitmeadowAnimation",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowAnimation",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowanimation"
+},
+"doc://cloud.bitmeadow.BitmeadowAnimation/documentation/BitmeadowAnimation/AnimationCurve": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "AnimationCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowAnimation\/documentation\/BitmeadowAnimation\/AnimationCurve",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "AnimationCurve"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "AnimationCurve",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowanimation\/animationcurve"
+},
+"doc://cloud.bitmeadow.BitmeadowAnimation/documentation/BitmeadowAnimation/BezierCurve": {
+  "abstract" : [
+    {
+      "text" : "Cubic-bezier timing function. Apple ",
+      "type" : "text"
+    },
+    {
+      "code" : "CAMediaTimingFunction",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " layout:",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "two control points in [0, 1] × [0, 1] define the easing curve between",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "(0, 0) and (1, 1). The consumer evaluator solves for ",
+      "type" : "text"
+    },
+    {
+      "code" : "y(t)",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " per frame.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BezierCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowAnimation\/documentation\/BitmeadowAnimation\/BezierCurve",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BezierCurve"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BezierCurve",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowanimation\/beziercurve"
+},
+"doc://cloud.bitmeadow.BitmeadowAnimation/documentation/BitmeadowAnimation/SpringCurve": {
+  "abstract" : [
+    {
+      "text" : "Spring physics descriptor (Apple ",
+      "type" : "text"
+    },
+    {
+      "code" : "CASpringAnimation",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " semantics). The",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "consumer evaluator integrates a damped harmonic oscillator each frame",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "and seeds re-targets with the current sampled velocity.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SpringCurve"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowAnimation\/documentation\/BitmeadowAnimation\/SpringCurve",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SpringCurve"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SpringCurve",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowanimation\/springcurve"
+}
+}
+}

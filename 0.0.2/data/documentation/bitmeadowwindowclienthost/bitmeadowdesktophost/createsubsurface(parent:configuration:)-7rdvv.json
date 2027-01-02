@@ -1,0 +1,464 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost",
+        "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/createSubsurface(parent:configuration:)-7rdvv"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:25BitmeadowWindowClientHost0a7DesktopD0C16createSubsurface6parent13configuration0abC7Wayland0aeG0CAI_0abC9Contracts0aeG13ConfigurationVtAJ0aeB5ErrorOYKF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "createSubsurface"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "parent"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0A17DesktopSubsurfaceC",
+        "text" : "BitmeadowDesktopSubsurface"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "configuration"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0A30DesktopSubsurfaceConfigurationV",
+        "text" : "BitmeadowDesktopSubsurfaceConfiguration"
+      },
+      {
+        "kind" : "text",
+        "text" : ") "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "throws"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB5ErrorO",
+        "text" : "BitmeadowDesktopWindowError"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0A17DesktopSubsurfaceC",
+        "text" : "BitmeadowDesktopSubsurface"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowWindowClientHost"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "createSubsurface(parent:configuration:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "final"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "createSubsurface"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "parent"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0A17DesktopSubsurfaceC",
+              "text" : "BitmeadowDesktopSubsurface"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "configuration"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientContracts\/documentation\/BitmeadowWindowClientContracts\/BitmeadowDesktopSubsurfaceConfiguration",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0A30DesktopSubsurfaceConfigurationV",
+              "text" : "BitmeadowDesktopSubsurfaceConfiguration"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .init()) "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "throws"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientContracts\/documentation\/BitmeadowWindowClientContracts\/BitmeadowDesktopWindowError",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB5ErrorO",
+              "text" : "BitmeadowDesktopWindowError"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0A17DesktopSubsurfaceC",
+              "text" : "BitmeadowDesktopSubsurface"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/createsubsurface(parent:configuration:)-7rdvv"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowWindowClientContracts/documentation/BitmeadowWindowClientContracts/BitmeadowDesktopSubsurfaceConfiguration": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopSubsurfaceConfiguration"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientContracts\/documentation\/BitmeadowWindowClientContracts\/BitmeadowDesktopSubsurfaceConfiguration",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopSubsurfaceConfiguration"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BitmeadowDesktopSubsurfaceConfiguration",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientcontracts\/bitmeadowdesktopsubsurfaceconfiguration"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientContracts/documentation/BitmeadowWindowClientContracts/BitmeadowDesktopWindowError": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopWindowError"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientContracts\/documentation\/BitmeadowWindowClientContracts\/BitmeadowDesktopWindowError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopWindowError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BitmeadowDesktopWindowError",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientcontracts\/bitmeadowdesktopwindowerror"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowWindowClientHost",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost": {
+  "abstract" : [
+    {
+      "text" : "The public Linux desktop host boundary.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopHost"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopHost"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BitmeadowDesktopHost",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientHost/documentation/BitmeadowWindowClientHost/BitmeadowDesktopHost/createSubsurface(parent:configuration:)-7rdvv": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "createSubsurface"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "parent"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0A17DesktopSubsurfaceC",
+      "text" : "BitmeadowDesktopSubsurface"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "configuration"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0A30DesktopSubsurfaceConfigurationV",
+      "text" : "BitmeadowDesktopSubsurfaceConfiguration"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:30BitmeadowWindowClientContracts0a7DesktopB5ErrorO",
+      "text" : "BitmeadowDesktopWindowError"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:28BitmeadowWindowClientWayland0A17DesktopSubsurfaceC",
+      "text" : "BitmeadowDesktopSubsurface"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientHost\/documentation\/BitmeadowWindowClientHost\/BitmeadowDesktopHost\/createSubsurface(parent:configuration:)-7rdvv",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "createSubsurface(parent:configuration:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclienthost\/bitmeadowdesktophost\/createsubsurface(parent:configuration:)-7rdvv"
+},
+"doc://cloud.bitmeadow.BitmeadowWindowClientWayland/documentation/BitmeadowWindowClientWayland/BitmeadowDesktopSubsurface": {
+  "abstract" : [
+    {
+      "text" : "One independently backed child in a synchronized Wayland surface tree.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopSubsurface"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowWindowClientWayland\/documentation\/BitmeadowWindowClientWayland\/BitmeadowDesktopSubsurface",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "BitmeadowDesktopSubsurface"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "BitmeadowDesktopSubsurface",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowwindowclientwayland\/bitmeadowdesktopsubsurface"
+}
+}
+}

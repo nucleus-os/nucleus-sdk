@@ -1,0 +1,560 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf",
+        "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufImageFrame"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufImageFrame\/init(width:height:format:planes:acquireFence:onRelease:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:15BitmeadowDmaBuf0bC10ImageFrameV5width6height6format6planes12acquireFence9onReleaseACSi_SiAA0bC6FormatVSayAA0bcD5PlaneVGs5Int32VSgyyYbScMYcctcfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "width"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "height"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "format"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15BitmeadowDmaBuf0bC6FormatV",
+        "text" : "DmaBufFormat"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "planes"
+      },
+      {
+        "kind" : "text",
+        "text" : ": ["
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:15BitmeadowDmaBuf0bC10ImagePlaneV",
+        "text" : "DmaBufImagePlane"
+      },
+      {
+        "kind" : "text",
+        "text" : "], "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "acquireFence"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s5Int32V",
+        "text" : "Int32"
+      },
+      {
+        "kind" : "text",
+        "text" : "?, "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "onRelease"
+      },
+      {
+        "kind" : "text",
+        "text" : ": () -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s4Voida",
+        "text" : "Void"
+      },
+      {
+        "kind" : "text",
+        "text" : ")"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowDmaBuf"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(width:height:format:planes:acquireFence:onRelease:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "width"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "height"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "format"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufFormat",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15BitmeadowDmaBuf0bC6FormatV",
+              "text" : "DmaBufFormat"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "planes"
+            },
+            {
+              "kind" : "text",
+              "text" : ": ["
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufImagePlane",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:15BitmeadowDmaBuf0bC10ImagePlaneV",
+              "text" : "DmaBufImagePlane"
+            },
+            {
+              "kind" : "text",
+              "text" : "], "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "acquireFence"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s5Int32V",
+              "text" : "Int32"
+            },
+            {
+              "kind" : "text",
+              "text" : "?, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "onRelease"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "attribute",
+              "text" : "@escaping "
+            },
+            {
+              "kind" : "text",
+              "text" : "@"
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "attribute",
+              "text" : "@Sendable"
+            },
+            {
+              "kind" : "text",
+              "text" : " () -> "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s4Voida",
+              "text" : "Void"
+            },
+            {
+              "kind" : "text",
+              "text" : ")"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowdmabuf\/dmabufimageframe\/init(width:height:format:planes:acquirefence:onrelease:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowDmaBuf",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf"
+},
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf/DmaBufFormat": {
+  "abstract" : [
+    {
+      "text" : "A DRM format and the layout modifier a buffer is allocated with.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufFormat"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufFormat",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufFormat"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufFormat",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf\/dmabufformat"
+},
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf/DmaBufImageFrame": {
+  "abstract" : [
+    {
+      "text" : "One frame a producer hands to an ",
+      "type" : "text"
+    },
+    {
+      "code" : "ExternalImageView",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufImageFrame"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufImageFrame",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufImageFrame"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufImageFrame",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf\/dmabufimageframe"
+},
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf/DmaBufImageFrame/init(width:height:format:planes:acquireFence:onRelease:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "format"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15BitmeadowDmaBuf0bC6FormatV",
+      "text" : "DmaBufFormat"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "planes"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:15BitmeadowDmaBuf0bC10ImagePlaneV",
+      "text" : "DmaBufImagePlane"
+    },
+    {
+      "kind" : "text",
+      "text" : "], "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "acquireFence"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "onRelease"
+    },
+    {
+      "kind" : "text",
+      "text" : ": () -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s4Voida",
+      "text" : "Void"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufImageFrame\/init(width:height:format:planes:acquireFence:onRelease:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(width:height:format:planes:acquireFence:onRelease:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf\/dmabufimageframe\/init(width:height:format:planes:acquirefence:onrelease:)"
+},
+"doc://cloud.bitmeadow.BitmeadowDmaBuf/documentation/BitmeadowDmaBuf/DmaBufImagePlane": {
+  "abstract" : [
+    {
+      "text" : "One memory plane of a DMA-BUF frame.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufImagePlane"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowDmaBuf\/documentation\/BitmeadowDmaBuf\/DmaBufImagePlane",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "DmaBufImagePlane"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "DmaBufImagePlane",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowdmabuf\/dmabufimageplane"
+}
+}
+}

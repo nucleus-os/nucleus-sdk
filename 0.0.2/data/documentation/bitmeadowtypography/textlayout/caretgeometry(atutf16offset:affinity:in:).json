@@ -1,0 +1,479 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography",
+        "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextLayout"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextLayout\/caretGeometry(atUTF16Offset:affinity:in:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:19BitmeadowTypography10TextLayoutV13caretGeometry13atUTF16Offset8affinity2inAA0c5CaretF0VSgSi_0aC7Metrics0C8AffinityOAA0C6SystemCtF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "caretGeometry"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "atUTF16Offset"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "affinity"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:20BitmeadowTextMetrics0B8AffinityO",
+        "text" : "TextAffinity"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "in"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:19BitmeadowTypography10TextSystemC",
+        "text" : "TextSystem"
+      },
+      {
+        "kind" : "text",
+        "text" : ") -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:19BitmeadowTypography17TextCaretGeometryV",
+        "text" : "TextCaretGeometry"
+      },
+      {
+        "kind" : "text",
+        "text" : "?"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowTypography"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "caretGeometry(atUTF16Offset:affinity:in:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux",
+            "Windows",
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "caretGeometry"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "atUTF16Offset"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "offset"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "affinity"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextMetrics\/documentation\/BitmeadowTextMetrics\/TextAffinity",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:20BitmeadowTextMetrics0B8AffinityO",
+              "text" : "TextAffinity"
+            },
+            {
+              "kind" : "text",
+              "text" : " = .downstream, "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "in"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "textSystem"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextSystem",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:19BitmeadowTypography10TextSystemC",
+              "text" : "TextSystem"
+            },
+            {
+              "kind" : "text",
+              "text" : ") -> "
+            },
+            {
+              "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextCaretGeometry",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:19BitmeadowTypography17TextCaretGeometryV",
+              "text" : "TextCaretGeometry"
+            },
+            {
+              "kind" : "text",
+              "text" : "?"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowtypography\/textlayout\/caretgeometry(atutf16offset:affinity:in:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowTextMetrics/documentation/BitmeadowTextMetrics/TextAffinity": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextAffinity"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTextMetrics\/documentation\/BitmeadowTextMetrics\/TextAffinity",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextAffinity"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextAffinity",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtextmetrics\/textaffinity"
+},
+"doc://cloud.bitmeadow.BitmeadowTypography/documentation/BitmeadowTypography": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowTypography",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtypography"
+},
+"doc://cloud.bitmeadow.BitmeadowTypography/documentation/BitmeadowTypography/TextCaretGeometry": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextCaretGeometry"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextCaretGeometry",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextCaretGeometry"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextCaretGeometry",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtypography\/textcaretgeometry"
+},
+"doc://cloud.bitmeadow.BitmeadowTypography/documentation/BitmeadowTypography/TextLayout": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextLayout"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextLayout",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextLayout"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextLayout",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtypography\/textlayout"
+},
+"doc://cloud.bitmeadow.BitmeadowTypography/documentation/BitmeadowTypography/TextLayout/caretGeometry(atUTF16Offset:affinity:in:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "caretGeometry"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "atUTF16Offset"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "affinity"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:20BitmeadowTextMetrics0B8AffinityO",
+      "text" : "TextAffinity"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "in"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:19BitmeadowTypography10TextSystemC",
+      "text" : "TextSystem"
+    },
+    {
+      "kind" : "text",
+      "text" : ") -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:19BitmeadowTypography17TextCaretGeometryV",
+      "text" : "TextCaretGeometry"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextLayout\/caretGeometry(atUTF16Offset:affinity:in:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "caretGeometry(atUTF16Offset:affinity:in:)",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtypography\/textlayout\/caretgeometry(atutf16offset:affinity:in:)"
+},
+"doc://cloud.bitmeadow.BitmeadowTypography/documentation/BitmeadowTypography/TextSystem": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextSystem"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowTypography\/documentation\/BitmeadowTypography\/TextSystem",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextSystem"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextSystem",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowtypography\/textsystem"
+}
+}
+}

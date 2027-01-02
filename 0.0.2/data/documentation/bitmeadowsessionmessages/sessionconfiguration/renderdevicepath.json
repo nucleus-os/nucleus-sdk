@@ -1,0 +1,283 @@
+{
+  "abstract" : [
+    {
+      "text" : "The DRM render node of the GPU that renders for display devices",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "without a GPU of their own, such as a virtual display or a USB dock,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "or nil to take the boot GPU among those driving a display. Every",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "other display renders on the GPU that drives it, and a session",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "without such a display device refuses one named here.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages",
+        "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionConfiguration"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionConfiguration\/renderDevicePath"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:24BitmeadowSessionMessages0B13ConfigurationV16renderDevicePathSSSgvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "let"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "renderDevicePath"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:SS",
+        "text" : "String"
+      },
+      {
+        "kind" : "text",
+        "text" : "?"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowSessionMessages"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "renderDevicePath"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "let"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "renderDevicePath"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:SS",
+              "text" : "String"
+            },
+            {
+              "kind" : "text",
+              "text" : "?"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowsessionmessages\/sessionconfiguration\/renderdevicepath"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowSessionMessages/documentation/BitmeadowSessionMessages": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowSessionMessages",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowsessionmessages"
+},
+"doc://cloud.bitmeadow.BitmeadowSessionMessages/documentation/BitmeadowSessionMessages/SessionConfiguration": {
+  "abstract" : [
+    {
+      "text" : "Immutable launch configuration created once by the session entry point and",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "inherited by both native children over a private descriptor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SessionConfiguration"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionConfiguration",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SessionConfiguration"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SessionConfiguration",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowsessionmessages\/sessionconfiguration"
+},
+"doc://cloud.bitmeadow.BitmeadowSessionMessages/documentation/BitmeadowSessionMessages/SessionConfiguration/renderDevicePath": {
+  "abstract" : [
+    {
+      "text" : "The DRM render node of the GPU that renders for display devices",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "without a GPU of their own, such as a virtual display or a USB dock,",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "or nil to take the boot GPU among those driving a display. Every",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "other display renders on the GPU that drives it, and a session",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "without such a display device refuses one named here.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "renderDevicePath"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionConfiguration\/renderDevicePath",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "renderDevicePath",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowsessionmessages\/sessionconfiguration\/renderdevicepath"
+}
+}
+}

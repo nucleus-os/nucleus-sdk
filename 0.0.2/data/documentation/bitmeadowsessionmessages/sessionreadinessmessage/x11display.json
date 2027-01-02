@@ -1,0 +1,323 @@
+{
+  "abstract" : [
+    {
+      "text" : "For ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionMilestone\/compositorReady",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ", the number of the X11",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "display the compositor’s Xwayland serves, which the session gives the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "applications it launches as ",
+      "type" : "text"
+    },
+    {
+      "code" : "DISPLAY",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; nil when the compositor serves",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "no X11 display, and for every other milestone.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages",
+        "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionReadinessMessage"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionReadinessMessage\/x11Display"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:24BitmeadowSessionMessages0B16ReadinessMessageV10x11Displays5Int32VSgvp",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "var"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "x11Display"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s5Int32V",
+        "text" : "Int32"
+      },
+      {
+        "kind" : "text",
+        "text" : "?"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "BitmeadowSessionMessages"
+      }
+    ],
+    "role" : "symbol",
+    "roleHeading" : "Instance Property",
+    "symbolKind" : "property",
+    "title" : "x11Display"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "Linux"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "var"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "x11Display"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s5Int32V",
+              "text" : "Int32"
+            },
+            {
+              "kind" : "text",
+              "text" : "? { "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "get"
+            },
+            {
+              "kind" : "text",
+              "text" : " }"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/bitmeadowsessionmessages\/sessionreadinessmessage\/x11display"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://cloud.bitmeadow.BitmeadowSessionMessages/documentation/BitmeadowSessionMessages": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "BitmeadowSessionMessages",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowsessionmessages"
+},
+"doc://cloud.bitmeadow.BitmeadowSessionMessages/documentation/BitmeadowSessionMessages/SessionMilestone/compositorReady": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "compositorReady"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionMilestone\/compositorReady",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "SessionMilestone.compositorReady",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowsessionmessages\/sessionmilestone\/compositorready"
+},
+"doc://cloud.bitmeadow.BitmeadowSessionMessages/documentation/BitmeadowSessionMessages/SessionReadinessMessage": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "SessionReadinessMessage"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionReadinessMessage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "SessionReadinessMessage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "SessionReadinessMessage",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowsessionmessages\/sessionreadinessmessage"
+},
+"doc://cloud.bitmeadow.BitmeadowSessionMessages/documentation/BitmeadowSessionMessages/SessionReadinessMessage/x11Display": {
+  "abstract" : [
+    {
+      "text" : "For ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionMilestone\/compositorReady",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ", the number of the X11",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "display the compositor’s Xwayland serves, which the session gives the",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "applications it launches as ",
+      "type" : "text"
+    },
+    {
+      "code" : "DISPLAY",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "; nil when the compositor serves",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "no X11 display, and for every other milestone.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "x11Display"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5Int32V",
+      "text" : "Int32"
+    },
+    {
+      "kind" : "text",
+      "text" : "?"
+    }
+  ],
+  "identifier" : "doc:\/\/cloud.bitmeadow.BitmeadowSessionMessages\/documentation\/BitmeadowSessionMessages\/SessionReadinessMessage\/x11Display",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "x11Display",
+  "type" : "topic",
+  "url" : "\/documentation\/bitmeadowsessionmessages\/sessionreadinessmessage\/x11display"
+}
+}
+}
