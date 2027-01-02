@@ -43,6 +43,21 @@ the closure. An ordinary `App` already enters the loop through `App.main()`.
   bounded log lines. Keep the registration and call `cancel()` to remove
   it. Receivers can overlap and in-flight calls can finish after cancellation.
 
+`GraphicsContext` transforms follow Core Graphics. `translateBy`, `scaleBy`,
+`rotateBy` and `concatenate` each change the coordinate system that later
+calls and drawing use, so `translateBy(x: 10, y: 0)` then `scaleBy(x: 2, y: 2)`
+draws x 3 at x 16. `AffineTransform.concatenating` applies the receiver first,
+and `translatedBy`, `scaledBy` and `rotatedBy` put the new step before it.
+
+For a picture the application computes, such as pixel art or a chart, make an
+image from its pixels: `ImageResource(pixels:width:height:context: uiContext)`
+takes packed RGBA bytes, and `rowStride`, `order` and `isPremultiplied` cover
+other layouts. Show it with `imageView.resource = image`, and set `imageSize`
+to its size in points. The image is immutable, like a `CGImage`. To show a new
+frame, make another and assign it. Set `imageView.interpolationQuality = .none`,
+or `context.interpolationQuality = .none` before `context.draw(image.handle,
+in:)`, to enlarge pixels as flat squares. No shader or `GPUView` is needed.
+
 Use `Shader(sksl:arguments:)` and `.shader(shader, bounds: bounds)` in
 `GraphicsContext.fill` or `stroke` for procedural local-point shading.
 Load the UTF-8 source once from a copied package resource. Bind floating
@@ -50,6 +65,9 @@ point arguments in declaration order. Use `BackdropView(effect:
 .gaussianBlur(sigma: 8))` below controls for a clear within-window filter.
 Use `VisualEffectView` for semantic materials. Call `window.toggleFullScreen()`
 from a gesture and observe `isFullScreen` or `onFullScreenChange` for confirmation.
+To open in fullscreen, call `window.requestPresentation(.fullScreen)` while
+building the window: a request made before the window is shown applies when
+it is. A browser still needs a gesture.
 For an immersive workspace, check `window.supportsImmersivePresentation`
 and call `window.requestPresentation(.immersive)` from a gesture. A true
 result can mean the request is pending. Observe `presentationMode` or
@@ -135,7 +153,9 @@ let package = Package(
 With a CLI that lists desktop platforms in `bitmeadow --help`, run
 `bitmeadow doctor`, `bitmeadow build` or `bitmeadow run` at the Swift package
 root. The desktop host is the default. Use `--product NAME` for a package
-with multiple executable products. For this SDK's desktop hosts,
+with multiple executable products. Builds are for debugging. Add
+`-c release` to `build` or `run` for an optimized one, with a CLI whose
+`--help` lists it, and measure only that one. For this SDK's desktop hosts,
 `bitmeadow run --check --capture frame.png --json` opens a window, verifies
 presentation, writes its content to a new PNG and closes the application.
 
@@ -147,7 +167,7 @@ newest build tools installed.
 Windows draws with Vulkan and needs a graphics driver with Vulkan 1.3 or
 later. Run with `bitmeadow run --platform windows`. On Linux x86_64, add `--proton`
 and inspect prerequisites with `bitmeadow doctor --platform windows --proton`.
-With CLI v0.0.4 or later, add `--yes` to provision the Windows toolchain
+Add `--yes` to provision the Windows toolchain
 and verified GE-Proton runner without Steam. For ambiguous GPU selection,
 set `BITMEADOW_TEST_DRM_RENDER_NODE` to the NVIDIA display GPU's render node.
 Only set `XWIN_ACCEPT_LICENSE=1` for installation after the user accepts
